@@ -20,8 +20,8 @@
 .archive-ipap a.folio-brand { color: var(--ink, #132e2b); }
 .archive-ipap a:focus-visible { outline: 2px solid var(--orange, #c5522a); outline-offset: 6px; }
 .archive-ipap section[id] { scroll-margin-top: 100px; }
-.archive-ipap .skip-link { position: fixed; left: 20px; top: -80px; z-index: 1001; padding: 10px 18px; background: var(--ink, #132e2b); color: white; }
-.archive-ipap .skip-link:focus { top: 12px; }
+.archive-ipap .skip-link { position: fixed; left: 20px; top: 12px; z-index: 1001; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; background: var(--ink, #132e2b); color: white; }
+.archive-ipap .skip-link:focus { width: auto; height: auto; padding: 10px 18px; overflow: visible; clip-path: none; }
 .archive-ipap .breadcrumb { position: relative; background: transparent; backdrop-filter: none; padding: 25px 0; border-bottom: 1px solid var(--line, #d7dfd9); }
 .archive-ipap .breadcrumb .container { display: flex; align-items: center; justify-content: space-between; gap: 25px; }
 .archive-ipap .archive-nav { display: flex; align-items: center; gap: 28px; font-size: 12px; }

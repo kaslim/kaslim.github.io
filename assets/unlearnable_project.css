@@ -1238,8 +1238,8 @@ body {
 .archive-unlearnable a { color: var(--teal, #006c60); text-underline-offset: .22em; }
 .archive-unlearnable a:focus-visible, .archive-unlearnable button:focus-visible { outline: 2px solid var(--orange, #c5522a); outline-offset: 5px; }
 .archive-unlearnable [id] { scroll-margin-top: 24px; }
-.archive-unlearnable .skip-link { position: fixed; top: -80px; left: 20px; padding: 10px 18px; background: var(--ink, #132e2b); color: white; z-index: 1001; }
-.archive-unlearnable .skip-link:focus { top: 12px; }
+.archive-unlearnable .skip-link { position: fixed; top: 12px; left: 20px; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; background: var(--ink, #132e2b); color: white; z-index: 1001; }
+.archive-unlearnable .skip-link:focus { width: auto; height: auto; padding: 10px 18px; overflow: visible; clip-path: none; }
 .archive-unlearnable .unlearnable-nav { position: relative; background: none; backdrop-filter: none; border-bottom: 1px solid var(--line, #d7dfd9); padding: 25px 0; }
 .archive-unlearnable .unlearnable-nav .container { display: flex; align-items: center; justify-content: space-between; gap: 25px; }
 .archive-unlearnable .archive-navigation { display: flex; align-items: center; gap: 28px; font-size: 12px; }
