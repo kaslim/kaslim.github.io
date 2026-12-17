@@ -12,11 +12,13 @@
   <meta name="twitter:card" content="summary_large_image">
   <title>TS-RaMIA · Symbolic Music Membership Auditing</title>
   <link rel="stylesheet" href="css/site-v2.css?v=20260905d">
+  <link rel="stylesheet" href="../assets/folio.css?v=1217">
+  <link rel="stylesheet" href="css/folio-research.css?v=1217">
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to content</a>
   <header class="site-header" id="site-header">
-    <a class="brand" href="../" aria-label="Back to Yuxuan Liu's portfolio" data-i18n-aria-label="a11y.back_portfolio"><span class="brand-mark" aria-hidden="true">TS</span><span>TS-RaMIA</span></a>
+    <a class="folio-brand" href="../" aria-label="Back to Yuxuan Liu's portfolio" data-i18n-aria-label="a11y.back_portfolio">Yuxuan Liu</a>
     <nav class="primary-nav" id="section-menu" aria-label="Primary navigation" data-i18n-aria-label="a11y.primary_nav">
       <a href="#overview" data-i18n="nav.overview">Overview</a><a href="#audit-question" data-i18n="nav.audit">Audit question</a><a href="#threat-model" data-i18n="nav.threat">Threat model</a><a class="nav-detail" href="#evaluation-trap" data-i18n="nav.trap">Evaluation trap</a><a class="nav-detail" href="#core-insight" data-i18n="nav.insight">Core insight</a><a href="#pipeline" data-i18n="nav.method">Method</a><a href="#evidence" data-i18n="nav.evidence">Evidence</a><a class="nav-detail" href="#low-fpr" data-i18n="nav.lowfpr">Low-FPR</a><a class="nav-detail" href="#ablations" data-i18n="nav.ablations">Falsification</a><a class="nav-detail" href="#transfer" data-i18n="nav.transfer">Transfer</a><a class="nav-detail" href="#checkpoint-scan" data-i18n="nav.checkpoint">Checkpoint scan</a><a href="#limitations" data-i18n="nav.limits">Limits</a><a href="#agent-safety" data-i18n="nav.agent">Agent safety</a><a href="#resources" data-i18n="nav.resources">Resources</a>
     </nav>
@@ -25,7 +27,18 @@
   <main id="main-content">
     <section class="hero section-shell" id="overview" aria-labelledby="hero-title">
       <div class="hero-copy"><p class="venue-line" data-i18n="hero.venue">EAIM @ AAAI 2026 · PMLR 303:1–15</p><p class="method-name">TS-RaMIA</p><h1 id="hero-title">TS-RaMIA: Membership Inference Attacks for Symbolic Music Generation Models</h1><p class="hero-deck" data-i18n="hero.deck">A structure-aware, debiased audit that asks whether a symbolic music work was used to train a generation model—without turning confounders into false evidence.</p><p class="authors" id="paper-authors">Yuxuan Liu, Rui Sang, Peihong Zhang, Zhixin Li, Kunyang Zhang, Shengyuan He, Ye Li, Kaiyi Xu, Shengchen Li</p><p class="first-author" data-i18n="hero.first_author">First author: Yuxuan Liu</p><div class="hero-actions"><a class="button button-primary" href="https://proceedings.mlr.press/v303/liu26a.html" target="_blank" rel="noreferrer" data-i18n="controls.read_paper">Read paper</a><a class="button button-secondary" href="https://github.com/kaslim/TS-RaMIA" target="_blank" rel="noreferrer" data-i18n="controls.view_code">View code</a><button class="button button-quiet" type="button" id="hero-focus" data-i18n="controls.focus">Focus View</button></div></div>
-      <aside class="hero-panel" aria-label="Method characteristics" data-i18n-aria-label="a11y.method_characteristics"><p class="panel-label" data-i18n="hero.positioning">Research positioning</p><ul class="tag-list"><li data-i18n="hero.tag1">Structure-aware audit</li><li data-i18n="hero.tag2">Debiased evaluation</li><li data-i18n="hero.tag3">Low-FPR membership inference</li><li data-i18n="hero.tag4">Forward-pass only</li></ul><p class="hero-boundary" data-i18n="hero.boundary">The page separates the research question, method, controlled evidence, negative results, and deployment limits before presenting headline numbers.</p></aside>
+      <aside class="hero-panel" aria-label="Method characteristics" data-i18n-aria-label="a11y.method_characteristics">
+        <figure class="folio-token-plate">
+          <figcaption><span>TS-RaMIA / 01</span><span data-i18n="folio.schematic">Structural audit · schematic</span></figcaption>
+          <p class="folio-sequence-label" data-i18n="folio.sequence">A symbolic music sequence</p>
+          <div class="folio-token-score" aria-hidden="true"><span class="structural">Bar</span><span class="structural">Pos</span><span>Pitch</span><span>Vel</span><span class="structural">Tempo</span><span>Pitch</span><span class="structural">Bar</span><span>Vel</span></div>
+          <div class="folio-mask-line" aria-hidden="true"><span></span><span></span><span class="off"></span><span class="off"></span><span></span><span class="off"></span><span></span><span class="off"></span></div>
+          <div class="folio-mask-caption"><span data-i18n="folio.mask">Structural mask</span><span>M<sub>struct</sub>(x)</span></div>
+          <div class="folio-hypothesis"><span>H<sub>0</sub> : x ∉ D<sub>train</sub></span><span>H<sub>1</sub> : x ∈ D<sub>train</sub></span></div>
+          <p class="folio-plate-note" data-i18n="folio.note">Test membership. Control structural confounders. Keep false positives visible.</p>
+        </figure>
+        <p class="panel-label" data-i18n="hero.positioning">Research positioning</p><ul class="tag-list"><li data-i18n="hero.tag1">Structure-aware audit</li><li data-i18n="hero.tag2">Debiased evaluation</li><li data-i18n="hero.tag3">Low-FPR membership inference</li><li data-i18n="hero.tag4">Forward-pass only</li></ul><p class="hero-boundary" data-i18n="hero.boundary">The page separates the research question, method, controlled evidence, negative results, and deployment limits before presenting headline numbers.</p>
+      </aside>
     </section>
     <section class="content-section section-shell" id="audit-question" aria-labelledby="audit-title">
       <div class="section-heading"><p class="section-number">01</p><div><p class="eyebrow" data-i18n="audit.kicker">Membership auditing</p><h2 id="audit-title" data-i18n="audit.title">Can a creator test whether a piece was used to train a music generation model?</h2></div></div>
@@ -84,6 +97,6 @@
   <footer class="site-footer section-shell"><p>TS-RaMIA · Yuxuan Liu · PMLR 303 · 2026</p><a href="../" data-i18n="footer.portfolio">Back to portfolio</a></footer>
   <div class="focus-controls" id="focus-controls" hidden><button class="button button-quiet" id="focus-prev" type="button" data-i18n="controls.previous">Previous</button><p aria-live="polite" aria-atomic="true"><span id="focus-current">1</span> / 8 · <span id="focus-label">The audit question</span></p><button class="button button-primary" id="focus-next" type="button" data-i18n="controls.next">Next</button></div>
   <dialog class="image-dialog" id="image-dialog" aria-labelledby="image-dialog-title"><h2 class="sr-only" id="image-dialog-title" data-i18n="a11y.figure_dialog">Enlarged paper figure</h2><button class="button button-quiet dialog-close" id="dialog-close" type="button" data-i18n="controls.close">Close</button><img id="dialog-image" alt=""></dialog>
-  <script src="js/i18n-v2.js?v=20260905b" defer></script><script src="js/app-v2.js?v=20260905f" defer></script>
+  <script src="js/i18n-v2.js?v=1217" defer></script><script src="js/app-v2.js?v=20260905f" defer></script>
 </body>
 </html>

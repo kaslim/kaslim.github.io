@@ -52,34 +52,18 @@ function renderVisual(containerId, visualConfig) {
 
 // ========== Slide 1: Hero Token Stream ==========
 function renderHeroTokenStream(container, config) {
-    const wrapper = document.createElement('div');
-    wrapper.style.cssText = 'position: relative; width: 100%; height: 350px; display: flex; align-items: center; justify-content: center;';
-    
-    // Particle background
-    const particles = document.createElement('div');
-    particles.style.cssText = 'position: absolute; width: 100%; height: 100%; opacity: 0.12; overflow: hidden;';
-    particles.innerHTML = Array.from({length: 30}, (_, i) => 
-        `<div style="position: absolute; width: 6px; height: 6px; background: #DE8F05; border-radius: 50%; 
-        left: ${Math.random() * 100}%; top: ${Math.random() * 100}%; 
-        animation: float-particle ${3 + Math.random() * 4}s ease-in-out infinite ${Math.random() * 2}s;"></div>`
-    ).join('');
-    
-    wrapper.appendChild(particles);
-    container.appendChild(wrapper);
-    
-    // Keyframes
-    if (!document.getElementById('particle-anim')) {
-        const style = document.createElement('style');
-        style.id = 'particle-anim';
-        style.textContent = `
-            @keyframes float-particle {
-                0%, 100% { transform: translateY(0) translateX(0); }
-                33% { transform: translateY(-25px) translateX(15px); }
-                66% { transform: translateY(25px) translateX(-15px); }
-            }
-        `;
-        document.head.appendChild(style);
-    }
+    // A deterministic mechanism schematic, not an empirical score or music sample.
+    const labels = ['Bar', 'Position', 'Pitch', 'Velocity', 'Tempo', 'Pitch', 'Bar', 'Velocity'];
+    const structural = new Set([0, 1, 4, 6]);
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 960 185');
+    svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', 'Illustrative symbolic sequence and structural-token mask; not measured data');
+    svg.innerHTML = `<text x="0" y="20" fill="#52645e" font-size="13" font-family="monospace" letter-spacing="2">STRUCTURE-AWARE MEMBERSHIP AUDIT</text>` + labels.map((label, i) => {
+        const x = i * 120;
+        return `<rect x="${x}" y="47" width="110" height="61" fill="${structural.has(i) ? '#e4eee3' : '#f1f2eb'}" stroke="${structural.has(i) ? '#719c8c' : '#d7dfd9'}"/><text x="${x + 55}" y="83" text-anchor="middle" fill="${structural.has(i) ? '#006c60' : '#67766d'}" font-size="15" font-family="monospace">${label}</text><rect x="${x}" y="122" width="110" height="5" fill="${structural.has(i) ? '#006c60' : '#d7dfd9'}"/>`;
+    }).join('') + `<text x="0" y="164" fill="#52645e" font-size="13" font-family="monospace">Structural token mask</text><text x="950" y="164" text-anchor="end" fill="#c5522a" font-size="13" font-family="monospace">SCHEMATIC · NOT MEASURED DATA</text>`;
+    container.appendChild(svg);
 }
 
 // ========== Slide 2: Creator Pipeline ==========

@@ -9,18 +9,16 @@
     
     <title>TS-RaMIA AAAI Oral Slides</title>
     
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
     <!-- Styles -->
     <link rel="stylesheet" href="css/slides.css">
+    <link rel="stylesheet" href="../assets/folio.css?v=1217">
+    <link rel="stylesheet" href="css/folio-slides.css?v=1217">
     
     <!-- D3.js for visualizations -->
-    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="vendor/d3-7.9.2.min.js"></script>
 </head>
 <body>
+    <header class="folio-deck-header"><a class="folio-brand" href="../">Yuxuan Liu</a><a class="folio-deck-return" href="./">TS-RaMIA <span aria-hidden="true">↗</span></a><span class="folio-deck-label">EAIM @ AAAI 2026 · Research presentation</span></header>
     <!-- Main Slide Deck Container -->
     <div id="slide-deck">
         <div class="slide-container">
@@ -69,10 +67,11 @@
     <div class="nav-hint">
         Use arrow keys or space to navigate
     </div>
+    <nav class="folio-deck-controls" aria-label="Presentation controls"><button id="deck-toc" type="button">Contents</button><button id="deck-prev" type="button" aria-label="Previous slide">← Previous</button><span id="deck-position" aria-live="polite">1 / 18</span><button id="deck-next" type="button" aria-label="Next slide">Next →</button><button id="deck-notes" type="button">Notes</button></nav>
     
     <!-- Scripts -->
     <script src="js/slides-data.js"></script>
-    <script src="js/slides-charts.js"></script>
-    <script src="js/slides.js"></script>
+    <script src="js/slides-charts.js?v=1217"></script>
+    <script src="js/slides.js?v=1217"></script>
 </body>
 </html>

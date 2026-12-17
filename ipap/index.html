@@ -9,38 +9,54 @@
     <title>IPAP - PhD Research Journey | Yuxuan Liu</title>
     <link rel="icon" type="image/svg+xml" href="../favicon.svg">
     
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
     <!-- Styles -->
     <link rel="stylesheet" href="css/ipap.css">
+    <link rel="stylesheet" href="../assets/folio.css?v=1217">
+    <link rel="stylesheet" href="css/editorial.css?v=1217">
 </head>
-<body>
+<body class="archive-ipap" id="top">
+    <a class="skip-link" href="#narrative">Skip to the research narrative</a>
     <!-- Breadcrumb Navigation -->
     <nav class="breadcrumb">
         <div class="container">
-            <a href="../" class="breadcrumb-link">← Home</a>
-            <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">IPAP</span>
+            <a href="../" class="folio-brand">Yuxuan Liu</a>
+            <div class="archive-nav">
+                <span class="archive-label">Research archive / IPAP</span>
+                <a href="#progression">Research map</a>
+                <a href="#publications">Publications</a>
+            </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
     <section class="hero">
-        <div class="container">
-            <div class="hero-badge">PhD Annual Report 2024-2025</div>
-            <h1 class="hero-title">PhD Research Journey</h1>
-            <h2 class="hero-subtitle">AI Security in Music Generation</h2>
-            <p class="hero-description">
-                A comprehensive research trajectory exploring the security landscape of music generation models—from understanding vulnerabilities through adversarial attacks, to developing defense mechanisms, to analyzing privacy implications through membership inference.
-            </p>
+        <div class="container hero-layout">
+            <div class="hero-copy">
+                <div class="hero-badge">PhD annual report · 2024—2025</div>
+                <h1 class="hero-title">PhD Research<br><em>Journey.</em></h1>
+                <h2 class="hero-subtitle">AI Security in Music Generation</h2>
+                <p class="hero-description">A research trajectory through adversarial attacks, perceptual evaluation, and training-data privacy in music AI.</p>
+                <a class="hero-link" href="#progression">Explore the research map <span aria-hidden="true">↘</span></a>
+            </div>
+            <figure class="research-score" aria-labelledby="score-caption">
+                <div class="score-meta"><span>IPAP / 2024—25</span><span>Three connected phases</span></div>
+                <svg class="score-wave" viewBox="0 0 420 100" role="img" aria-label="An abstract sound waveform connecting the three research phases">
+                    <path class="score-axis" d="M0 50H420M70 12V88M210 12V88M350 12V88"/>
+                    <path class="score-signal" d="M0 50H14L18 44L22 57L27 34L32 68L37 20L42 82L47 11L52 90L57 25L62 74L67 37L72 61L77 46L82 52H130L135 39L140 65L145 25L150 79L155 14L160 89L165 24L170 75L175 36L180 63L185 44L190 54H265L270 44L275 58L280 33L285 72L290 21L295 84L300 13L305 89L310 28L315 74L320 39L325 60L330 46L335 52H420"/>
+                </svg>
+                <ol class="score-phases">
+                    <li><span>01</span><div><strong>Attack</strong><small>Locate the vulnerability</small></div><span class="score-symbol" aria-hidden="true">↗</span></li>
+                    <li><span>02</span><div><strong>Perception</strong><small>Evaluate what we hear</small></div><span class="score-symbol" aria-hidden="true">≈</span></li>
+                    <li><span>03</span><div><strong>Privacy</strong><small>Audit what models learn</small></div><span class="score-symbol" aria-hidden="true">⊙</span></li>
+                </ol>
+                <figcaption id="score-caption">A connected research programme, across waveform and symbolic music.</figcaption>
+            </figure>
         </div>
     </section>
+    <div class="archive-context container"><span>Archive note</span><p>This annual-report page preserves the 2024–2025 research narrative and publication statuses as recorded at the time.</p></div>
 
     <!-- Research Narrative Section -->
-    <section class="narrative-section">
+    <section class="narrative-section" id="narrative">
         <div class="container">
             <h2 class="section-title">Research Narrative</h2>
             <div class="narrative-content">
@@ -62,11 +78,16 @@
     </section>
 
     <!-- Visual Flowchart Section -->
-    <section class="flowchart-section">
+    <section class="flowchart-section" id="progression">
         <div class="container">
             <h2 class="section-title">Research Progression</h2>
             <div class="flowchart-wrapper">
-                <svg class="flowchart" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                <ol class="research-route" aria-label="Three research phases and their connected projects">
+                    <li class="route-phase"><span class="route-number">01 / Attack</span><h3>Understanding vulnerabilities</h3><p>MAIA reveals the attack surface and motivates the next phase.</p><a href="../maia/">MAIA <span>ISMIR 2025 · Accepted ↗</span></a></li>
+                    <li class="route-phase"><span class="route-number">02 / Evaluation</span><h3>Connecting models to perception</h3><p>Perceptual evaluation connects attack impact to human auditory similarity.</p><span class="route-reference">Perceptual Model <span>CMMR 2025 · Accepted</span></span></li>
+                    <li class="route-phase"><span class="route-number">03 / Privacy</span><h3>Following the training data</h3><p>Membership inference extends the investigation across two music representations.</p><div class="route-branches"><a href="../lsa-probe/">LSA-Probe <span>Waveform · ICASSP under review ↗</span></a><a href="../ts-ramia/">TS-RaMIA <span>Symbolic · AAAI Workshop under review ↗</span></a></div></li>
+                </ol>
+                <svg class="flowchart legacy-flowchart" aria-hidden="true" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
                     <!-- Phase 1: Understanding Vulnerabilities -->
                     <g class="phase-node" data-phase="1">
                         <rect x="250" y="20" width="300" height="100" rx="10" class="node-box phase1"/>
@@ -144,7 +165,7 @@
     </section>
 
     <!-- Papers Detail Section -->
-    <section class="papers-section">
+    <section class="papers-section" id="publications">
         <div class="container">
             <h2 class="section-title">Research Publications</h2>
             
@@ -187,7 +208,7 @@
                         <div class="paper-role">
                             <strong>Role in Thesis:</strong> Directly motivated by MAIA findings, develops defense capability by enabling accurate perceptual assessment of attack impact, completing the attack-defense cycle.
                         </div>
-                        <a href="#" class="btn-paper btn-disabled" title="Demo coming soon">Paper →</a>
+                        <span class="btn-paper btn-disabled" aria-label="Paper demo not available in this archive">Demo not available</span>
                     </div>
                 </div>
 
@@ -237,7 +258,7 @@
     </section>
 
     <!-- Connection Summary Section -->
-    <section class="connection-section">
+    <section class="connection-section" id="coherence">
         <div class="container">
             <h2 class="section-title">Thesis Coherence</h2>
             <div class="connection-content">
@@ -282,12 +303,13 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Yuxuan Liu. All rights reserved.</p>
+            <div class="footer-top"><a href="../" class="folio-brand">Yuxuan Liu</a><a href="#top" class="back-top">Back to top ↑</a></div>
+            <p>&copy; 2025 Yuxuan Liu. Annual-report archive.</p>
             <p class="footer-affiliation">Xi'an Jiaotong-Liverpool University</p>
         </div>
     </footer>
 
-    <script src="js/ipap.js"></script>
+    <script src="js/ipap.js?v=1217"></script>
 </body>
 </html>
 

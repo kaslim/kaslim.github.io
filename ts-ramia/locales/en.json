@@ -1,4 +1,8 @@
 {
+  "folio.schematic": "Structural audit · schematic",
+  "folio.sequence": "A symbolic music sequence",
+  "folio.mask": "Structural mask",
+  "folio.note": "Test membership. Control structural confounders. Keep false positives visible.",
   "meta.title": "TS-RaMIA · Symbolic Music Membership Auditing",
   "meta.description": "Evidence-first research page for TS-RaMIA, a structure-aware membership auditing method for symbolic music generation models.",
   "a11y.skip": "Skip to content",

@@ -63,6 +63,9 @@
         
         // Initial render
         updateVisualization();
+
+        // The archive includes a separate concept animation with its own controls.
+        initConceptAnimation();
         
         console.log('✓ Music Unlearnable visualization initialized');
     }
@@ -470,6 +473,26 @@
             ctx.clearRect(0, 0, width, height);
             
             const progress = frame / animationState.totalFrames;
+            const compact = width < 800;
+            const upperY = compact ? 115 : height / 2 - 50;
+            const lowerY = compact ? 240 : upperY;
+            const positions = compact ? {
+                music: width * 0.18, perturbation: width * 0.5,
+                protected: width * 0.82, model: width * 0.27, result: width * 0.73
+            } : {
+                music: 50 + (width - 100) * 0.15,
+                perturbation: 50 + (width - 100) * 0.35,
+                protected: 50 + (width - 100) * 0.5,
+                model: 50 + (width - 100) * 0.6,
+                result: 50 + (width - 100) * 0.85
+            };
+            ctx.fillStyle = '#f8f8f3';
+            ctx.font = compact ? '16px Georgia' : '22px Georgia';
+            ctx.textAlign = 'left';
+            ctx.fillText('A training pair, deliberately changed.', compact ? 20 : 35, 38);
+            ctx.fillStyle = 'rgba(248, 248, 243, 0.55)';
+            ctx.font = '8px monospace';
+            ctx.fillText('CONCEPTUAL ANIMATION / NOT A MEASUREMENT', compact ? 20 : 35, 57);
             
             // Draw timeline
             const timelineY = height - 50;
@@ -482,10 +505,10 @@
             
             // Timeline markers
             const stages = [
-                { label: 'Music x', x: 0.15, icon: '🎵' },
-                { label: 'Add δ', x: 0.35, icon: '🛡️' },
-                { label: 'Training', x: 0.6, icon: '🤖' },
-                { label: 'Result', x: 0.85, icon: '🎨' }
+                { label: 'Music x', x: 0.15, icon: '01' },
+                { label: 'Add δ', x: 0.35, icon: '02' },
+                { label: 'Training', x: 0.6, icon: '03' },
+                { label: 'Result', x: 0.85, icon: '04' }
             ];
             
             stages.forEach((stage, i) => {
@@ -493,24 +516,24 @@
                 const isActive = progress >= stage.x;
                 
                 // Draw marker
-                ctx.fillStyle = isActive ? '#9B59B6' : 'rgba(255, 255, 255, 0.3)';
+                ctx.fillStyle = isActive ? '#83c9ad' : 'rgba(255, 255, 255, 0.3)';
                 ctx.beginPath();
                 ctx.arc(x, timelineY, isActive ? 8 : 5, 0, Math.PI * 2);
                 ctx.fill();
                 
                 // Draw label
                 ctx.fillStyle = isActive ? '#ffffff' : 'rgba(255, 255, 255, 0.5)';
-                ctx.font = 'bold 14px Inter';
+                ctx.font = '10px monospace';
                 ctx.textAlign = 'center';
                 ctx.fillText(stage.icon, x, timelineY - 25);
-                ctx.font = '12px Inter';
+                ctx.font = '11px sans-serif';
                 ctx.fillText(stage.label, x, timelineY + 25);
             });
             
             // Draw progress indicator
             if (progress > 0) {
                 const progressX = 50 + (width - 100) * progress;
-                ctx.strokeStyle = '#9B59B6';
+                ctx.strokeStyle = '#83c9ad';
                 ctx.lineWidth = 3;
                 ctx.beginPath();
                 ctx.moveTo(50, timelineY);
@@ -518,60 +541,66 @@
                 ctx.stroke();
                 
                 // Progress circle
-                ctx.fillStyle = '#9B59B6';
+                ctx.fillStyle = '#83c9ad';
                 ctx.beginPath();
                 ctx.arc(progressX, timelineY, 10, 0, Math.PI * 2);
                 ctx.fill();
             }
             
             // Draw main visualization
-            const centerY = height / 2 - 50;
-            const centerX = width / 2;
-            
             // Music sample visualization
-            if (progress >= 0.1) {
-                const musicX = 50 + (width - 100) * 0.15;
-                drawMusicWaveform(ctx, musicX, centerY, 80, 60, progress < 0.35);
+            if (progress >= 0) {
+                drawMusicWaveform(ctx, positions.music, upperY, 80, 60, progress < 0.35);
             }
             
             // Perturbation visualization
             if (progress >= 0.35) {
-                const pertX = 50 + (width - 100) * 0.35;
                 const pertProgress = (progress - 0.35) / 0.25;
-                drawPerturbation(ctx, pertX, centerY, 40, pertProgress);
+                drawPerturbation(ctx, positions.perturbation, upperY, compact ? 16 : 25, pertProgress);
             }
             
             // Protected sample
             if (progress >= 0.4) {
-                const protX = 50 + (width - 100) * 0.5;
-                drawMusicWaveform(ctx, protX, centerY, 80, 60, false, true);
+                drawMusicWaveform(ctx, positions.protected, upperY, 80, 60, false, true);
             }
             
             // Model training visualization
             if (progress >= 0.6) {
-                const modelX = 50 + (width - 100) * 0.6;
                 const trainProgress = (progress - 0.6) / 0.25;
-                drawModelTraining(ctx, modelX, centerY, trainProgress);
+                drawModelTraining(ctx, positions.model, lowerY, trainProgress);
             }
             
             // Result visualization
             if (progress >= 0.85) {
-                const resultX = 50 + (width - 100) * 0.85;
-                drawResult(ctx, resultX, centerY, 80, 60);
+                drawResult(ctx, positions.result, lowerY, 80, 60);
             }
             
             // Draw connecting arrows
             if (progress > 0.15) {
-                drawArrow(ctx, 50 + (width - 100) * 0.15 + 40, centerY, 
-                         50 + (width - 100) * 0.35 - 20, centerY, progress >= 0.35);
+                drawArrow(ctx, positions.music + 40, upperY,
+                         positions.perturbation - 20, upperY, progress >= 0.35);
             }
             if (progress > 0.35) {
-                drawArrow(ctx, 50 + (width - 100) * 0.5 + 40, centerY,
-                         50 + (width - 100) * 0.6 - 30, centerY, progress >= 0.6);
+                if (compact) {
+                    drawArrow(ctx, positions.perturbation + 20, upperY, positions.protected - 40, upperY, true);
+                    if (progress >= 0.6) {
+                        ctx.strokeStyle = '#83c9ad';
+                        ctx.lineWidth = 1;
+                        ctx.beginPath();
+                        ctx.moveTo(positions.protected, upperY + 62);
+                        ctx.lineTo(positions.protected, 190);
+                        ctx.lineTo(positions.model, 190);
+                        ctx.stroke();
+                        drawArrow(ctx, positions.model, 190, positions.model, lowerY - 32, true);
+                    }
+                } else {
+                    drawArrow(ctx, positions.protected + 40, upperY,
+                             positions.model - 30, lowerY, progress >= 0.6);
+                }
             }
             if (progress > 0.6) {
-                drawArrow(ctx, 50 + (width - 100) * 0.6 + 30, centerY,
-                         50 + (width - 100) * 0.85 - 40, centerY, progress >= 0.85);
+                drawArrow(ctx, positions.model + 30, lowerY,
+                         positions.result - 40, lowerY, progress >= 0.85);
             }
         }
         
@@ -584,7 +613,7 @@
             const barWidth = width / numBars;
             const maxHeight = height / 2;
             
-            ctx.fillStyle = isProtected ? '#9B59B6' : '#ffffff';
+            ctx.fillStyle = isProtected ? '#83c9ad' : '#f8f8f3';
             for (let i = 0; i < numBars; i++) {
                 const barHeight = (Math.sin(i * 0.5) * 0.5 + 0.5) * maxHeight;
                 const xPos = (i - numBars / 2) * barWidth;
@@ -593,7 +622,7 @@
             
             // Draw label
             ctx.fillStyle = '#ffffff';
-            ctx.font = '12px Inter';
+            ctx.font = '12px sans-serif';
             ctx.textAlign = 'center';
             ctx.fillText(isProtected ? "x'" : 'x', 0, maxHeight + 20);
             
@@ -605,9 +634,9 @@
             ctx.translate(x, y);
             
             // Draw δ symbol
-            ctx.strokeStyle = '#E74C3C';
+            ctx.strokeStyle = '#efa57d';
             ctx.lineWidth = 3;
-            ctx.font = 'bold 24px Inter';
+            ctx.font = '24px Georgia';
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
             ctx.strokeText('δ', 0, 0);
@@ -615,7 +644,7 @@
             // Animated effect
             if (progress < 1) {
                 const alpha = 1 - progress;
-                ctx.fillStyle = `rgba(231, 76, 60, ${alpha * 0.3})`;
+                ctx.fillStyle = `rgba(239, 165, 125, ${alpha * 0.2})`;
                 ctx.beginPath();
                 ctx.arc(0, 0, size * (1 + progress), 0, Math.PI * 2);
                 ctx.fill();
@@ -630,14 +659,14 @@
             
             // Draw model icon (simplified neural network)
             const radius = 25;
-            ctx.strokeStyle = '#9B59B6';
+            ctx.strokeStyle = '#83c9ad';
             ctx.lineWidth = 2;
             ctx.beginPath();
             ctx.arc(0, 0, radius, 0, Math.PI * 2);
             ctx.stroke();
             
             // Draw training progress
-            ctx.strokeStyle = '#9B59B6';
+            ctx.strokeStyle = '#83c9ad';
             ctx.lineWidth = 3;
             ctx.beginPath();
             ctx.arc(0, 0, radius, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * progress);
@@ -645,7 +674,7 @@
             
             // Draw label
             ctx.fillStyle = '#ffffff';
-            ctx.font = '12px Inter';
+            ctx.font = '12px sans-serif';
             ctx.textAlign = 'center';
             ctx.fillText('Training...', 0, radius + 20);
             
@@ -657,7 +686,7 @@
             ctx.translate(x, y);
             
             // Draw cross mark (cannot imitate)
-            ctx.strokeStyle = '#2ECC71';
+            ctx.strokeStyle = '#83c9ad';
             ctx.lineWidth = 4;
             const size = 30;
             ctx.beginPath();
@@ -668,8 +697,8 @@
             ctx.stroke();
             
             // Draw label
-            ctx.fillStyle = '#2ECC71';
-            ctx.font = 'bold 12px Inter';
+            ctx.fillStyle = '#83c9ad';
+            ctx.font = '12px sans-serif';
             ctx.textAlign = 'center';
             ctx.fillText('Protected', 0, size + 20);
             
@@ -678,7 +707,8 @@
         
         function drawArrow(ctx, x1, y1, x2, y2, isActive) {
             ctx.save();
-            ctx.strokeStyle = isActive ? '#9B59B6' : 'rgba(155, 89, 182, 0.3)';
+            ctx.strokeStyle = isActive ? '#83c9ad' : 'rgba(131, 201, 173, 0.3)';
+            ctx.fillStyle = ctx.strokeStyle;
             ctx.lineWidth = isActive ? 3 : 2;
             ctx.setLineDash(isActive ? [] : [5, 5]);
             
@@ -724,6 +754,12 @@
         if (playBtn) {
             playBtn.addEventListener('click', () => {
                 if (!animationState.isPlaying) {
+                    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                        animationState.frame = animationState.totalFrames;
+                        drawFrame(ctx, canvas.width / dpr, 400, animationState.frame);
+                        if (statusEl) statusEl.textContent = 'Complete sequence shown with reduced motion.';
+                        return;
+                    }
                     animationState.isPlaying = true;
                     animationState.frame = 0;
                     playBtn.textContent = '⏸ Pause';

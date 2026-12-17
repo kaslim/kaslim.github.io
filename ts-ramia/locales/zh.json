@@ -1,4 +1,8 @@
 {
+  "folio.schematic": "结构感知审计 · 机制示意",
+  "folio.sequence": "一段符号音乐序列",
+  "folio.mask": "结构 token 掩码",
+  "folio.note": "检验训练成员关系，控制结构混杂因素，并明确展示误报边界。",
   "meta.title": "TS-RaMIA · 符号音乐成员审计",
   "meta.description": "TS-RaMIA 证据优先型研究页面：面向符号音乐生成模型的结构感知成员审计方法。",
   "a11y.skip": "跳至正文",

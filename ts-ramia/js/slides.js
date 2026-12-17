@@ -369,6 +369,12 @@ class SlidesController {
             const progress = (this.currentSlide / this.totalSlides) * 100;
             progressBar.style.width = `${progress}%`;
         }
+        const position = document.getElementById('deck-position');
+        if (position) position.textContent = `${this.currentSlide} / ${this.totalSlides}`;
+        const previous = document.getElementById('deck-prev');
+        const next = document.getElementById('deck-next');
+        if (previous) previous.disabled = this.currentSlide === 1;
+        if (next) next.disabled = this.currentSlide === this.totalSlides;
     }
     
     setupTOC() {
@@ -488,6 +494,10 @@ let slidesController;
 
 document.addEventListener('DOMContentLoaded', () => {
     slidesController = new SlidesController();
+    document.getElementById('deck-prev')?.addEventListener('click', () => slidesController.prevSlide());
+    document.getElementById('deck-next')?.addEventListener('click', () => slidesController.nextSlide());
+    document.getElementById('deck-toc')?.addEventListener('click', () => slidesController.tocVisible ? slidesController.hideTOC() : slidesController.showTOC());
+    document.getElementById('deck-notes')?.addEventListener('click', () => slidesController.toggleNotes());
 });
 
 // Handle browser back/forward

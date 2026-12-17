@@ -8,42 +8,58 @@
     <title>Music Unlearnable | Training-time Protection</title>
     <link rel="icon" type="image/svg+xml" href="../favicon.svg">
     
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
-    
     <!-- Styles -->
-    <link rel="stylesheet" href="../assets/unlearnable_project.css">
+    <link rel="stylesheet" href="../assets/unlearnable_project.css?v=1217">
+    <link rel="stylesheet" href="../assets/folio.css?v=1217">
     <style>
         /* Inline styles for immediate loading */
         body { margin: 0; padding: 0; }
     </style>
 </head>
-<body>
+<body class="archive-unlearnable" id="top">
+    <a class="skip-link" href="#what-is-unlearnable">Skip to the research concept</a>
     <!-- Navigation -->
     <nav class="unlearnable-nav">
         <div class="container">
-            <a href="../" class="nav-brand">
-                <span>← </span><span>Back to Homepage</span>
-            </a>
+            <a href="../" class="folio-brand">Yuxuan Liu</a>
+            <div class="archive-navigation"><span>Research archive / Music Unlearnable</span><a href="#system-relationship">Interactive model</a><a href="#method">Method</a></div>
         </div>
     </nav>
-
+    <main>
     <!-- Hero Section -->
     <section class="unlearnable-hero">
-        <div class="container">
-            <div class="hero-badge">Training-time Protection</div>
-            <h1 class="hero-title">Music Unlearnable for MusicLDM</h1>
-            <p class="hero-subtitle">
-                Adversarial perturbations that prevent diffusion models from learning your music style
-            </p>
-            <p class="hero-description">
-                Protect your music from being learned and imitated by diffusion models through training-time adversarial perturbations 
-                that systematically misalign CLAP embeddings, breaking the condition-sample association in latent diffusion models.
-            </p>
+        <div class="container unlearnable-cover">
+            <div class="cover-copy">
+                <div class="hero-badge">Archived research concept · Training-time protection</div>
+                <h1 class="hero-title">Music Unlearnable<br><em>for MusicLDM.</em></h1>
+                <p class="hero-subtitle">Changing what a model learns,<br>while preserving what we hear.</p>
+                <p class="hero-description">Training-time adversarial perturbations systematically misalign CLAP embeddings, breaking the condition–sample association in latent diffusion models.</p>
+                <a class="cover-link" href="#system-relationship">Explore the interactive model <span aria-hidden="true">↘</span></a>
+            </div>
+            <figure class="protection-study" aria-labelledby="protection-caption">
+                <svg viewBox="0 0 460 350" role="img" aria-label="Conceptual diagram: a perturbed music sample changes frozen CLAP embeddings before diffusion-model training">
+                    <defs><marker id="cover-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="currentColor"/></marker></defs>
+                    <path class="study-grid" d="M26 55H434M26 105H434M26 155H434M26 205H434M26 255H434M26 305H434M78 40V320M154 40V320M230 40V320M306 40V320M382 40V320"/>
+                    <text class="study-kicker" x="26" y="25">CONDITIONING / BEFORE TRAINING</text>
+                    <path class="study-wave" d="M27 85H50L55 75L60 97L65 63L70 109L75 51L80 121L85 65L90 105L95 76L100 93L105 82H164L169 75L174 97L179 61L184 110L189 48L194 122L199 62L204 107L209 72L214 96L219 82H288L293 71L298 100L303 57L308 116L313 46L318 124L323 60L328 110L333 71L338 98L343 83H433"/>
+                    <text class="study-label" x="27" y="125">Music sample x</text>
+                    <path class="study-arrow" d="M230 104V153" marker-end="url(#cover-arrow)"/>
+                    <rect class="study-delta" x="244" y="123" width="45" height="25"/>
+                    <text class="study-delta-label" x="266" y="140">+ δ</text>
+                    <rect class="study-encoder" x="154" y="163" width="152" height="49"/>
+                    <text class="study-encoder-label" x="230" y="193">CLAP · frozen</text>
+                    <path class="study-arrow" d="M230 212V235H112V259M230 235H348V259" marker-end="url(#cover-arrow)"/>
+                    <circle class="study-clean" cx="112" cy="283" r="18"/><circle class="study-clean-dot" cx="112" cy="283" r="4"/>
+                    <circle class="study-shift" cx="348" cy="283" r="18"/><circle class="study-shift-dot" cx="348" cy="283" r="4"/>
+                    <text class="study-pair" x="112" y="330">e = CLAP(x)</text>
+                    <text class="study-pair" x="348" y="330">e′ = CLAP(x + δ)</text>
+                </svg>
+                <figcaption id="protection-caption"><span>Fig. 01 / Concept</span>Perturb the sample. Shift the conditioning.</figcaption>
+            </figure>
         </div>
     </section>
+    <div class="archive-note container"><span>Archive note</span><p>An exploratory project, preserved with its original scientific explanation. The evaluation plan contains proposed targets, not reported experimental results.</p></div>
+    <nav class="contents-nav container" aria-label="On this page"><a href="#what-is-unlearnable"><span>01</span> Concept</a><a href="#why-works"><span>02</span> Mechanism</a><a href="#system-relationship"><span>03</span> Interactive model</a><a href="#method"><span>04</span> Method</a><a href="#evaluation"><span>05</span> Evaluation</a><a href="#limitations"><span>06</span> Limitations</a></nav>
 
     <!-- What is Unlearnable Section -->
     <section id="what-is-unlearnable" class="unlearnable-section section-alt">
@@ -60,7 +76,7 @@
                 <!-- Without Protection -->
                 <div class="comparison-panel">
                     <div class="panel-header">
-                        <h3 class="panel-title">❌ Without Protection (Learnable)</h3>
+                        <h3 class="panel-title">Without protection</h3>
                         <div class="panel-badge learnable">Model Can Learn</div>
                     </div>
                     <div class="comparison-visualization">
@@ -93,7 +109,7 @@
                 <!-- With Protection -->
                 <div class="comparison-panel">
                     <div class="panel-header">
-                        <h3 class="panel-title">✅ With Protection (Unlearnable)</h3>
+                        <h3 class="panel-title">With protection</h3>
                         <div class="panel-badge unlearnable">Model Cannot Learn</div>
                     </div>
                     <div class="comparison-visualization">
@@ -132,7 +148,7 @@
             
             <!-- Animated Explanation -->
             <div class="animated-explanation">
-                <div class="explanation-title">How It Works (Animated)</div>
+                <div class="explanation-heading"><span>Fig. 02 / Animated explanation</span><h3 class="explanation-title">A protection mechanism, step by step.</h3></div>
                 <div class="animation-container">
                     <canvas id="unlearnable-concept-canvas" class="concept-canvas"
                             aria-label="Animated visualization of unlearnable concept"></canvas>
@@ -144,7 +160,7 @@
                             ↺ Reset
                         </button>
                     </div>
-                    <div class="animation-status" id="animation-status">
+                    <div class="animation-status" id="animation-status" role="status" aria-live="polite">
                         Click "Play Animation" to see how unlearnable protection works
                     </div>
                 </div>
@@ -248,6 +264,7 @@
                 Interactive visualization showing how adversarial perturbations affect the CLAP embedding space 
                 and disrupt the learning process in MusicLDM.
             </p>
+            <p class="figure-note">Illustrative model: the slider and risk meter explain the proposed mechanism; they are not measured protection scores.</p>
             
             <!-- Interactive Visualization Container -->
             <div id="unlearnable-viz" class="viz-container">
@@ -569,17 +586,17 @@ Optimization Strategy:
             
             <div class="resources-grid">
                 <div class="resource-card">
-                    <div class="resource-icon">💻</div>
+                    <div class="resource-icon" aria-hidden="true">💻</div>
                     <h3>GitHub</h3>
                     <p>Code repository (Coming Soon)</p>
-                    <a href="#" class="btn-resource" aria-label="GitHub repository">View Code</a>
+                    <span class="btn-resource is-unavailable">Code not yet available</span>
                 </div>
                 
                 <div class="resource-card">
                     <div class="resource-icon">📄</div>
                     <h3>Paper</h3>
                     <p>Full paper (Coming Soon)</p>
-                    <a href="#" class="btn-resource" aria-label="Research paper">Read Paper</a>
+                    <span class="btn-resource is-unavailable">Paper not yet available</span>
                 </div>
                 
                 <div class="resource-card">
@@ -592,10 +609,12 @@ Optimization Strategy:
         </div>
     </section>
 
+    </main>
     <!-- Footer -->
     <footer class="unlearnable-footer">
         <div class="container">
-            <p>&copy; 2025 Yuxuan Liu. All rights reserved.</p>
+            <div class="footer-signature"><a href="../" class="folio-brand">Yuxuan Liu</a><a href="#top">Back to top ↑</a></div>
+            <p>&copy; 2025 Yuxuan Liu. Research concept archive.</p>
             <div class="footer-links">
                 <a href="../">Back to Homepage</a>
             </div>
@@ -603,7 +622,7 @@ Optimization Strategy:
     </footer>
 
     <!-- Scripts -->
-    <script src="../assets/unlearnable_project.js"></script>
+    <script src="../assets/unlearnable_project.js?v=1217"></script>
 </body>
 </html>
 

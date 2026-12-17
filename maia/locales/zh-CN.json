@@ -1,4 +1,5 @@
 {
+  "folio": {"plateLabel": "有边界的局部干预", "locate": "定位", "regenerate": "再生成", "evaluate": "评测", "plateCaption": "上方是论文中的重要性热图，下方的橙色方块示意 MAIA 对录音进行局部编辑的位置。"},
   "meta": {"title": "MAIA — 音乐对抗性局部再生成", "description": "MAIA 研究展示页：基于重要区域的音乐对抗攻击、经过核验的 GACELA 局部再生成、论文证据与局限性。"},
   "accessibility": {"skip": "跳到主要内容"},
   "nav": {"aria": "主导航", "sectionsAria": "页面章节", "portfolio": "刘宇轩 / 个人主页", "question": "研究问题", "method": "方法", "demo": "真实 Demo", "evidence": "实验证据", "robustness": "鲁棒性", "resources": "论文资源"},

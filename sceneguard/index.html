@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>SceneGuard · Yuxuan Liu</title>
   <meta name="description" content="A source-backed research demo of SceneGuard, a training-time voice protection method using scene-consistent audible background noise.">
-  <link rel="stylesheet" href="../assets/research-page.css?v=20260831a">
-</head>
-<body>
+  <link rel="stylesheet" href="../assets/research-page.css?v=1217">
+<link rel="stylesheet" href="../assets/folio.css?v=1217"></head>
+<body class="folio-research project-sceneguard">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="nav">
   <div class="shell nav-inner">
-    <a class="nav-home" href="../">Yuxuan Liu</a>
+    <a class="nav-home folio-brand" href="../">Yuxuan Liu</a>
     <div class="nav-actions"><a href="../#demos">All demos</a><a href="https://arxiv.org/abs/2511.16114" target="_blank" rel="noopener">Read paper ↗</a></div>
   </div>
 </nav>
@@ -19,13 +19,13 @@
 <main class="shell" id="main">
   <header class="hero">
     <div>
-      <span class="eyebrow">AAAI Workshop 2026 · Voice protection</span>
+      <div class="project-ident"><span class="project-code">SceneGuard</span><span class="project-series">RESEARCH / 05</span></div><span class="eyebrow">AAAI Workshop 2026 · Voice protection</span>
       <h1>Keep a public voice from becoming free training data.</h1>
       <p class="lede">A widely recorded public figure can be imitated from collected speech clips and repurposed into misleading synthetic audio. SceneGuard protects recordings before release by adding audible background sound that fits the scene and is difficult to remove cleanly.</p>
       <p class="authors">Rui Sang · Yuxuan Liu</p>
     </div>
     <aside class="hero-visual" aria-label="SceneGuard method overview">
-      <p class="visual-title">From public recording to protected release</p>
+      <p class="visual-title">From public recording to protected release</p><figure class="hero-illustration"><svg viewBox="0 0 500 286" role="img" aria-labelledby="sceneguard-folio-title sceneguard-folio-desc"><title id="sceneguard-folio-title">SceneGuard scene-consistent audible protection</title><desc id="sceneguard-folio-desc">Speech and scene-consistent audible background sound are combined with an optimized temporal mask and gain before release.</desc><text x="30" y="30" class="diagram-micro" >PROTECTION THAT BELONGS IN THE SCENE.</text><text x="30" y="70" class="diagram-label green" >Speech</text><text x="30" y="137" class="diagram-label orange" >Scene sound</text><text x="30" y="220" class="diagram-label green" >Protected release</text><path d="M220,67.00 L221,69.64 L222,71.15 L223,70.87 L224,68.91 L225,66.11 L226,63.65 L227,62.61 L228,63.47 L229,65.88 L230,68.84 L231,71.06 L232,71.58 L233,70.10 L234,67.21 L235,64.14 L236,62.22 L237,62.33 L238,64.50 L239,67.86 L240,70.97 L241,72.46 L242,71.60 L243,68.67 L244,64.88 L245,61.86 L246,60.98 L247,62.72 L248,66.43 L249,70.57 L250,73.31 L251,73.39 L252,70.64 L253,66.16 L254,61.84 L255,59.61 L256,60.55 L257,64.39 L258,69.55 L259,73.82 L260,75.26 L261,73.10 L262,68.16 L263,62.49 L264,58.57 L265,58.22 L266,61.73 L267,67.71 L268,73.62 L269,76.84 L270,75.84 L271,70.91 L272,64.06 L273,58.26 L274,56.10 L275,58.67 L276,64.99 L277,72.41 L278,77.70 L279,78.46 L280,74.20 L281,66.64 L282,59.01 L283,54.66 L284,55.60 L285,61.57 L286,70.09 L287,77.49 L288,80.48 L289,77.64 L290,70.07 L291,60.97 L292,54.30 L293,53.04 L294,57.85 L295,66.77 L296,75.98 L297,81.44 L298,80.70 L299,73.96 L300,64.07 L301,55.28 L302,51.46 L303,54.36 L304,62.81 L305,73.21 L306,81.04 L307,82.86 L308,77.80 L309,67.98 L310,57.63 L311,51.24 L312,51.65 L313,58.73 L314,69.46 L315,79.20 L316,83.71 L317,81.00 L318,72.20 L319,61.10 L320,52.52 L321,50.18 L322,55.12 L323,65.22 L324,76.10 L325,83.05 L326,83.06 L327,76.12 L328,65.25 L329,55.16 L330,50.21 L331,52.53 L332,61.09 L333,72.16 L334,80.94 L335,83.66 L336,79.18 L337,69.48 L338,58.79 L339,51.73 L340,51.31 L341,57.65 L342,67.95 L343,77.72 L344,82.76 L345,80.96 L346,73.19 L347,62.87 L348,54.47 L349,51.58 L350,55.36 L351,64.07 L352,73.88 L353,80.56 L354,81.31 L355,75.91 L356,66.80 L357,57.97 L358,53.19 L359,54.43 L360,61.02 L361,70.01 L362,77.49 L363,80.30 L364,77.36 L365,70.07 L366,61.67 L367,55.77 L368,54.83 L369,59.11 L370,66.63 L371,74.07 L372,78.27 L373,77.54 L374,72.34 L375,65.04 L376,58.82 L377,56.29 L378,58.41 L379,64.10 L380,70.82 L381,75.67 L382,76.65 L383,73.50 L384,67.71 L385,61.85 L386,58.40 L387,58.74 L388,62.57 L389,68.12 L390,72.97 L391,75.08 L392,73.68 L393,69.51 L394,64.46 L395,60.70 L396,59.77 L397,61.94 L398,66.16 L399,70.55 L400,73.24 L401,73.18 L402,70.50 L403,66.45 L404,62.82 L405,61.11 L406,61.97 L407,64.92 L408,68.63 L409,71.50 L410,72.35 L411,70.89 L412,67.85 L413,64.55 L414,62.42 L415,62.30 L416,64.18 L417,67.20 L418,70.05 L419,71.51 L420,71.02 L421,68.82 L422,65.90 L423,63.50 L424,62.65 L425,63.67 L426,66.10 L427,68.90 L428,70.85 L429,71.14 L430,69.64" class="diagram-signal green" /><path d="M220,136.00 L221,137.24 L222,137.95 L223,137.82 L224,136.90 L225,135.58 L226,134.42 L227,133.93 L228,134.34 L229,135.47 L230,136.86 L231,137.91 L232,138.15 L233,137.46 L234,136.10 L235,134.66 L236,133.75 L237,133.80 L238,134.82 L239,136.40 L240,137.87 L241,138.57 L242,138.16 L243,136.79 L244,135.00 L245,133.58 L246,133.17 L247,133.98 L248,135.73 L249,137.68 L250,138.97 L251,139.01 L252,137.71 L253,135.60 L254,133.57 L255,132.52 L256,132.96 L257,134.77 L258,137.20 L259,139.21 L260,139.89 L261,138.87 L262,136.55 L263,133.88 L264,132.03 L265,131.87 L266,133.52 L267,136.33 L268,139.11 L269,140.63 L270,140.16 L271,137.84 L272,134.62 L273,131.89 L274,130.87 L275,132.08 L276,135.05 L277,138.55 L278,141.04 L279,141.39 L280,139.39 L281,135.83 L282,132.24 L283,130.19 L284,130.64 L285,133.45 L286,137.45 L287,140.93 L288,142.34 L289,141.01 L290,137.44 L291,133.16 L292,130.02 L293,129.43 L294,131.70 L295,135.89 L296,140.22 L297,142.80 L298,142.45 L299,139.28 L300,134.62 L301,130.48 L302,128.69 L303,130.05 L304,134.03 L305,138.92 L306,142.61 L307,143.47 L308,141.08 L309,136.46 L310,131.59 L311,128.58 L312,128.78 L313,132.11 L314,137.16 L315,141.74 L316,143.86 L317,142.59 L318,138.45 L319,133.22 L320,129.18 L321,128.08 L322,130.41 L323,135.16 L324,140.28 L325,143.55 L326,143.56 L327,140.29 L328,135.18 L329,130.43 L330,128.10 L331,129.19 L332,133.22 L333,138.43 L334,142.56 L335,143.84 L336,141.73 L337,137.17 L338,132.14 L339,128.81 L340,128.62 L341,131.60 L342,136.45 L343,141.04 L344,143.42 L345,142.57 L346,138.91 L347,134.05 L348,130.10 L349,128.75 L350,130.52 L351,134.62 L352,139.24 L353,142.38 L354,142.73 L355,140.19 L356,135.91 L357,131.75 L358,129.50 L359,130.09 L360,133.19 L361,137.42 L362,140.94 L363,142.26 L364,140.88 L365,137.45 L366,133.49 L367,130.72 L368,130.27 L369,132.29 L370,135.82 L371,139.33 L372,141.30 L373,140.96 L374,138.51 L375,135.08 L376,132.15 L377,130.96 L378,131.96 L379,134.64 L380,137.80 L381,140.08 L382,140.54 L383,139.06 L384,136.33 L385,133.57 L386,131.95 L387,132.11 L388,133.92 L389,136.53 L390,138.81 L391,139.80 L392,139.14 L393,137.18 L394,134.80 L395,133.03 L396,132.60 L397,133.62 L398,135.61 L399,137.67 L400,138.94 L401,138.91 L402,137.65 L403,135.74 L404,134.03 L405,133.23 L406,133.63 L407,135.02 L408,136.77 L409,138.12 L410,138.52 L411,137.83 L412,136.40 L413,134.85 L414,133.84 L415,133.79 L416,134.67 L417,136.10 L418,137.43 L419,138.12 L420,137.89 L421,136.86 L422,135.48 L423,134.35 L424,133.95 L425,134.43 L426,135.58 L427,136.89 L428,137.81 L429,137.95 L430,137.24" class="diagram-signal orange" /><path d="M220,220.00 L221,227.32 L222,220.86 L223,221.50 L224,226.87 L225,217.99 L226,212.48 L227,219.66 L228,217.79 L229,213.90 L230,224.01 L231,227.51 L232,219.97 L233,222.88 L234,224.97 L235,214.02 L236,212.67 L237,220.25 L238,216.59 L239,216.57 L240,227.89 L241,226.98 L242,219.60 L243,223.66 L244,221.48 L245,210.35 L246,213.55 L247,220.53 L248,216.47 L249,220.83 L250,231.19 L251,225.69 L252,219.25 L253,222.94 L254,216.57 L255,207.61 L256,215.33 L257,221.13 L258,218.14 L259,226.18 L260,233.12 L261,223.32 L262,218.25 L263,220.32 L264,211.09 L265,206.73 L266,218.37 L267,222.64 L268,221.62 L269,231.42 L270,232.72 L271,219.59 L272,216.21 L273,216.18 L274,206.50 L275,208.58 L276,222.76 L277,225.14 L278,226.12 L279,234.95 L280,229.32 L281,214.66 L282,213.39 L283,211.67 L284,204.40 L285,213.51 L286,228.04 L287,228.07 L288,230.23 L289,235.34 L290,223.01 L291,209.31 L292,210.63 L293,208.35 L294,205.89 L295,220.95 L296,233.12 L297,230.36 L298,232.43 L299,231.94 L300,214.84 L301,204.87 L302,209.09 L303,207.52 L304,211.08 L305,229.38 L306,236.55 L307,230.93 L308,231.77 L309,225.23 L310,206.67 L311,202.77 L312,209.64 L313,209.69 L314,218.90 L315,236.74 L316,237.08 L317,229.20 L318,228.20 L319,216.79 L320,200.62 L321,203.93 L322,212.48 L323,214.40 L324,227.42 L325,241.05 L326,234.22 L327,225.41 L328,222.69 L329,208.74 L330,198.35 L331,208.36 L332,216.95 L333,220.32 L334,234.49 L335,241.12 L336,228.50 L337,220.60 L338,216.79 L339,203.09 L340,200.47 L341,215.00 L342,221.74 L343,225.82 L344,238.41 L345,237.00 L346,221.40 L347,216.19 L348,212.03 L349,201.05 L350,206.29 L351,222.06 L352,225.44 L353,229.58 L354,238.54 L355,229.91 L356,214.86 L357,213.44 L358,209.40 L359,202.71 L360,214.13 L361,227.65 L362,227.11 L363,231.04 L364,235.33 L365,221.84 L366,210.56 L367,212.89 L368,209.05 L369,207.15 L370,221.91 L371,230.44 L372,226.63 L373,230.44 L374,230.05 L375,214.82 L376,209.37 L377,214.24 L378,210.39 L379,212.88 L380,227.81 L381,230.09 L382,224.66 L383,228.59 L384,224.23 L385,210.28 L386,211.09 L387,216.52 L388,212.52 L389,218.48 L390,230.87 L391,227.27 L392,222.35 L393,226.37 L394,219.08 L395,208.70 L396,214.66 L397,218.61 L398,214.69 L399,223.03 L400,231.08 L401,223.30 L402,220.68 L403,224.31 L404,215.22 L405,209.67 L406,218.68 L407,219.74 L408,216.63 L409,226.19 L410,229.16 L411,219.52 L412,220.11 L413,222.44 L414,212.72 L415,212.31 L416,221.99 L417,219.82 L418,218.52 L419,228.08 L420,226.04 L421,216.83 L422,220.39 L423,220.45 L424,211.39 L425,215.72 L426,224.03 L427,219.38 L428,220.69 L429,228.88 L430,222.47" class="diagram-signal green" /><path d="M325 88V109M325 156V185" class="diagram-guide" /><text x="325" y="174" class="diagram-label" text-anchor="middle">+</text><rect x="212" y="193" width="228" height="53" class="diagram-window green"/><text x="250" y="276" class="diagram-caption" text-anchor="middle">Scene-aware noise + optimized mask and gain</text></svg><figcaption>METHOD SKETCH <span>Illustrative, not measured data</span></figcaption></figure>
       <div class="pipeline">
         <div class="pipe"><strong>Recognize the acoustic scene</strong><span>Airport, street, park, and related contexts</span></div>
         <div class="pipe"><strong>Sample consistent noise</strong><span>Match rather than disguise the environment</span></div>
@@ -50,8 +50,8 @@
       <svg viewBox="0 0 960 520" role="img" aria-labelledby="sg-story-title sg-story-desc">
         <title id="sg-story-title">SceneGuard illustrated through a public-figure voice-cloning scenario</title>
         <desc id="sg-story-desc">Donald Trump is used only as an illustrative example of a widely recorded public figure. Unprotected recordings can be collected for unauthorized voice cloning and fabricated messages. SceneGuard instead mixes scene-consistent audible noise using an optimized temporal mask and gain, preserving intelligibility while weakening speaker identity learned from protected recordings.</desc>
-        <defs><pattern id="sg-story-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#e3e2dc"/></pattern></defs>
-        <rect width="960" height="520" fill="#f5f4ed"/>
+        <defs><pattern id="sg-story-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d7dfd9"/></pattern></defs>
+        <rect width="960" height="520" fill="#f8f8f3"/>
         <rect width="960" height="520" fill="url(#sg-story-dots)" opacity=".55"/>
 
         <text x="64" y="40" class="micro-svg accent-svg">ILLUSTRATIVE PUBLIC-FIGURE SCENARIO</text>
@@ -60,12 +60,12 @@
 
         <rect x="64" y="80" width="184" height="360" rx="8" class="node"/>
         <text x="88" y="108" class="micro-svg accent-svg">PUBLIC VOICE SOURCE</text>
-        <circle cx="156" cy="148" r="25" fill="#eef2f7" stroke="#1b365d" stroke-width="1.5"/>
-        <path d="M134 142 Q144 120 176 128 Q166 119 146 122 Q136 126 134 142" fill="#1b365d" opacity=".82"/>
-        <path d="M146 172 L138 196 L174 196 L166 172 M156 173 L156 196" fill="none" stroke="#504e49" stroke-width="1.5" stroke-linecap="round"/>
-        <rect x="108" y="196" width="96" height="64" rx="4" fill="#eae9e2" stroke="#504e49"/>
-        <line x1="188" y1="196" x2="196" y2="177" stroke="#504e49" stroke-width="1.5"/>
-        <circle cx="198" cy="174" r="3" fill="#1b365d" class="pulse"/>
+        <circle cx="156" cy="148" r="25" fill="#e7efea" stroke="#006c60" stroke-width="1.5"/>
+        <path d="M134 142 Q144 120 176 128 Q166 119 146 122 Q136 126 134 142" fill="#006c60" opacity=".82"/>
+        <path d="M146 172 L138 196 L174 196 L166 172 M156 173 L156 196" fill="none" stroke="#48605a" stroke-width="1.5" stroke-linecap="round"/>
+        <rect x="108" y="196" width="96" height="64" rx="4" fill="#edf0e9" stroke="#48605a"/>
+        <line x1="188" y1="196" x2="196" y2="177" stroke="#48605a" stroke-width="1.5"/>
+        <circle cx="198" cy="174" r="3" fill="#006c60" class="pulse"/>
         <text x="156" y="292" class="label-svg" text-anchor="middle">Donald Trump</text>
         <text x="156" y="312" class="micro-svg" text-anchor="middle">PUBLIC-FIGURE EXAMPLE</text>
         <text x="156" y="340" class="small-svg" text-anchor="middle">Speeches · interviews</text>
@@ -78,9 +78,9 @@
         <text x="312" y="138" class="label-svg">Open clip archive</text>
         <text x="312" y="160" class="small-svg">Collected from public media</text>
         <g class="fade-cycle" style="--delay:.2s">
-          <rect x="312" y="184" width="104" height="12" rx="3" fill="#eae9e2" stroke="#b2b1ac"/>
-          <rect x="320" y="202" width="112" height="12" rx="3" fill="#faf9f5" stroke="#b2b1ac"/>
-          <rect x="328" y="220" width="104" height="12" rx="3" fill="#eae9e2" stroke="#b2b1ac"/>
+          <rect x="312" y="184" width="104" height="12" rx="3" fill="#edf0e9" stroke="#a5b8ad"/>
+          <rect x="320" y="202" width="112" height="12" rx="3" fill="#f8f8f3" stroke="#a5b8ad"/>
+          <rect x="328" y="220" width="104" height="12" rx="3" fill="#edf0e9" stroke="#a5b8ad"/>
         </g>
         <path d="M464 176 H500" class="connector-dashed dash-flow"/>
         <circle cx="470" cy="176" r="5" class="dot-neutral travel" style="--dx:24px;--dy:0;--delay:.6s"/>
@@ -88,8 +88,8 @@
         <rect x="500" y="108" width="164" height="136" rx="8" class="node"/>
         <text x="524" y="138" class="label-svg">Unauthorized</text>
         <text x="524" y="158" class="label-svg">voice cloning</text>
-        <rect x="524" y="184" width="116" height="36" rx="5" fill="#eae9e2" stroke="#504e49"/>
-        <path d="M540 202 H552 M560 194 V210 M568 190 V214 M576 198 V206 M584 192 V212 M592 196 V208 M600 202 H624" fill="none" stroke="#504e49" stroke-width="1.4" stroke-linecap="round"/>
+        <rect x="524" y="184" width="116" height="36" rx="5" fill="#edf0e9" stroke="#48605a"/>
+        <path d="M540 202 H552 M560 194 V210 M568 190 V214 M576 198 V206 M584 192 V212 M592 196 V208 M600 202 H624" fill="none" stroke="#48605a" stroke-width="1.4" stroke-linecap="round"/>
         <path d="M664 176 H700" class="connector-dashed dash-flow"/>
         <circle cx="670" cy="176" r="5" class="dot-neutral travel" style="--dx:24px;--dy:0;--delay:1.2s"/>
 
@@ -106,19 +106,19 @@
         <rect x="288" y="300" width="376" height="140" rx="8" class="node-focal"/>
         <text x="312" y="330" class="label-svg accent-svg">Scene-consistent audible protection</text>
         <g transform="translate(312 348)">
-          <rect width="88" height="28" rx="14" fill="#1b365d"/>
-          <text x="44" y="18" fill="#faf9f5" font-size="10" text-anchor="middle">1 · scene label</text>
-          <rect x="96" width="112" height="28" rx="14" fill="#faf9f5" stroke="#b2b1ac"/>
+          <rect width="88" height="28" rx="14" fill="#006c60"/>
+          <text x="44" y="18" fill="#f8f8f3" font-size="10" text-anchor="middle">1 · scene label</text>
+          <rect x="96" width="112" height="28" rx="14" fill="#f8f8f3" stroke="#a5b8ad"/>
           <text x="152" y="18" class="micro-svg" text-anchor="middle">2 · matching ambience</text>
-          <rect x="216" width="128" height="28" rx="14" fill="#faf9f5" stroke="#b2b1ac"/>
+          <rect x="216" width="128" height="28" rx="14" fill="#f8f8f3" stroke="#a5b8ad"/>
           <text x="280" y="18" class="micro-svg" text-anchor="middle">3 · optimize m(t) + γ</text>
         </g>
         <g transform="translate(312 392)">
           <line x1="0" y1="18" x2="272" y2="18" class="axis"/>
           <path d="M0 18 L12 12 L24 26 L36 8 L48 30 L60 10 L72 24 L84 6 L96 32 L108 14 L120 26 L132 8 L144 30 L156 12 L168 24 L180 4 L192 34 L204 10 L216 26 L228 12 L240 20 L252 14 L272 18" class="signal-muted draw"/>
-          <rect x="44" y="0" width="164" height="36" rx="4" fill="#eef2f7" opacity=".62" class="mask-band"/>
-          <path d="M294 4 L310 10 V22 C310 30 302 35 294 39 C286 35 278 30 278 22 V10 Z" fill="none" stroke="#1b365d" stroke-width="1.7" class="pulse"/>
-          <path d="M286 21 L292 27 L303 15" fill="none" stroke="#1b365d" stroke-width="1.7" stroke-linecap="round"/>
+          <rect x="44" y="0" width="164" height="36" rx="4" fill="#e7efea" opacity=".62" class="mask-band"/>
+          <path d="M294 4 L310 10 V22 C310 30 302 35 294 39 C286 35 278 30 278 22 V10 Z" fill="none" stroke="#006c60" stroke-width="1.7" class="pulse"/>
+          <path d="M286 21 L292 27 L303 15" fill="none" stroke="#006c60" stroke-width="1.7" stroke-linecap="round"/>
         </g>
 
         <path d="M248 370 H288" class="connector-focal dash-flow"/>
@@ -131,7 +131,7 @@
         <text x="724" y="354" class="label-svg">Identity match weakens</text>
         <text x="724" y="382" class="small-svg">Speaker SIM</text>
         <line x1="792" y1="378" x2="872" y2="378" class="axis"/>
-        <line x1="792" y1="378" x2="836" y2="378" stroke="#1b365d" stroke-width="5" stroke-linecap="round"/>
+        <line x1="792" y1="378" x2="836" y2="378" stroke="#006c60" stroke-width="5" stroke-linecap="round"/>
         <circle cx="836" cy="378" r="6" class="dot shift"/>
         <text x="724" y="406" class="small-svg accent-svg">1.000 → 0.945</text>
         <text x="724" y="426" class="micro-svg">STOI 0.986 · CLEAR SPEECH</text>
@@ -142,7 +142,7 @@
     </figure>
   </section>
 
-  <section>
+  <section class="question-section">
     <div class="section-head"><span class="label">01 · Question</span><div><h2>What if the protection sounds like it belongs?</h2><p>Imperceptible perturbations can be removed by compression or denoising. Scene-consistent audible sound is harder to separate because it behaves like a plausible part of the recording.</p></div></div>
     <div class="problem-grid">
       <article class="panel"><span class="label">Threat</span><h3>Unauthorized training</h3><p>An attacker collects protected recordings and fine-tunes or conditions a voice-cloning system.</p></article>
@@ -151,7 +151,7 @@
     </div>
   </section>
 
-  <section>
+  <section class="method-section">
     <div class="section-head"><span class="label">02 · Method</span><div><h2>Optimize a scene-aware mixture, not a generic noise floor.</h2></div></div>
     <div class="method-grid">
       <article class="step"><span class="step-no">Select</span><h3>Scene-conditioned library</h3><p>PANNs provides an acoustic-scene label, which indexes a library built from ten urban scene classes.</p></article>
@@ -160,7 +160,7 @@
     </div>
   </section>
 
-  <section>
+  <section class="evidence-section">
     <div class="section-head"><span class="label">03 · Evidence</span><div><h2>Protection survives the preprocessing tested in the paper.</h2></div></div>
     <div class="evidence-grid">
       <article class="evidence"><span class="label">Training attack</span><h3>1.000 → 0.945</h3><p>Speaker similarity after training on protected rather than clean data; p &lt; 10⁻¹⁵ and Cohen’s d = 2.18.</p></article>
@@ -170,7 +170,7 @@
     <p class="note">Training Table 1 reports WER 2.77%, PESQ 2.22, and STOI 0.99. The separate protected-speech quality evaluation reports WER 3.60%, PESQ 2.034, and STOI 0.986; these protocols are intentionally not conflated here.</p>
   </section>
 
-  <section>
+  <section class="boundary-section">
     <div class="section-head"><span class="label">04 · Boundary</span><div><h2>The limitation is part of the design, not fine print.</h2></div></div>
     <div class="boundary">
       <div><h3>Evaluation frame</h3><ul><li>LibriTTS: 100 training and 40 test samples for training-attack evaluation.</li><li>Noise library: 50,000 three-second clips from TAU Urban Acoustic Scenes 2022.</li><li>MP3, spectral subtraction, low-pass filtering, and downsampling countermeasures.</li></ul></div>
@@ -178,7 +178,7 @@
     </div>
   </section>
 
-  <section class="paper-method" aria-labelledby="sceneguard-paper-title"><div class="section-head"><span class="label">Method figure · original paper</span><div><h2 id="sceneguard-paper-title">Follow the defense from the scene label to the attacker’s training loop.</h2><p>The published figure begins with a contextual noise asset, then uses direct mixing or an optimized temporal mask and strength. Its objective makes the trade-off explicit: weaken speaker similarity while preserving signal quality and temporal smoothness.</p></div></div><figure class="paper-figure" data-source="Original paper · Fig. 1"><img src="../assets/portfolio/sceneguard-method-paper.png" alt="Published SceneGuard Figure 1 showing scene-aware audible-noise generation and evaluation against training-time and zero-shot voice cloning." loading="eager"><figcaption><span>Figure 1 · SceneGuard method overview, reproduced from the paper.</span><span>The upper band builds usable protected speech; the lower branches evaluate two cloning settings.</span></figcaption></figure><div class="paper-reading" aria-label="How to read the SceneGuard figure"><span><strong>Scenes &amp; assets</strong> contextual noise library</span><span><strong>Defense generation</strong> direct mix or optimized mask + strength</span><span><strong>Evaluation</strong> training-time and zero-shot cloning</span></div></section>
+  <section class="paper-method" aria-labelledby="sceneguard-paper-title"><div class="section-head"><span class="label">Method figure · original paper</span><div><h2 id="sceneguard-paper-title">Follow the defense from the scene label to the attacker’s training loop.</h2><p>The published figure begins with a contextual noise asset, then uses direct mixing or an optimized temporal mask and strength. Its objective makes the trade-off explicit: weaken speaker similarity while preserving signal quality and temporal smoothness.</p></div></div><figure class="paper-figure" data-source="Original paper · Fig. 1"><a class="figure-zoom" href="../assets/portfolio/sceneguard-method-paper.png" target="_blank" rel="noopener" aria-label="Open the method figure at full size"><img src="../assets/portfolio/sceneguard-method-paper.png" alt="Published SceneGuard Figure 1 showing scene-aware audible-noise generation and evaluation against training-time and zero-shot voice cloning." loading="eager"></a><figcaption><span>Figure 1 · SceneGuard method overview, reproduced from the paper.</span><span>The upper band builds usable protected speech; the lower branches evaluate two cloning settings.</span></figcaption></figure><div class="paper-reading" aria-label="How to read the SceneGuard figure"><span><strong>Scenes &amp; assets</strong> contextual noise library</span><span><strong>Defense generation</strong> direct mix or optimized mask + strength</span><span><strong>Evaluation</strong> training-time and zero-shot cloning</span></div></section>
   <div class="cta"><h2>Review the threat model, trade-offs, and ablations.</h2><div class="buttons"><a class="button primary" href="https://arxiv.org/abs/2511.16114" target="_blank" rel="noopener">Open paper</a><a class="button" href="https://github.com/richael-sang/SceneGuard" target="_blank" rel="noopener">View code</a></div></div>
 </main>
 <footer class="shell"><span>SceneGuard · source-backed research page</span><span>© 2026 Yuxuan Liu</span></footer>

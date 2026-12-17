@@ -32,6 +32,9 @@
 
   function apply() {
     document.documentElement.lang = current === "zh" ? "zh-CN" : "en";
+    document.querySelectorAll('a.folio-brand, a[data-i18n="footer.portfolio"]').forEach(link => {
+      link.href = current === "zh" ? "../?lang=zh-CN" : "../";
+    });
     document.title = t("meta.title");
     document.querySelector('meta[name="description"]')?.setAttribute("content", t("meta.description"));
     document.querySelector('meta[property="og:title"]')?.setAttribute("content", t("meta.title"));

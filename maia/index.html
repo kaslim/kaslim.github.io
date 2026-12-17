@@ -5,20 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="MAIA research page: importance-driven music adversarial attacks, verified GACELA regeneration, paper evidence, and limitations.">
     <meta name="keywords" content="Music Information Retrieval, Adversarial Attacks, Music Inpainting, GACELA, MIR Security">
-    <meta name="theme-color" content="#172a46">
+    <meta name="theme-color" content="#f8f8f3">
     <title>MAIA — Music Adversarial Inpainting</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/responsive.css?v=20260904-2">
     <link rel="stylesheet" href="css/research-page.css?v=20260905-5">
+    <link rel="stylesheet" href="../assets/folio.css?v=1217">
+    <link rel="stylesheet" href="css/folio-research.css?v=1217">
 </head>
 <body>
     <a class="skip-link" href="#main" data-i18n="accessibility.skip">Skip to main content</a>
     <nav class="navbar" id="navbar" aria-label="Primary navigation" data-i18n-attr="aria-label:nav.aria">
         <div class="container nav-shell">
-            <a href="../" class="nav-brand" data-i18n="nav.portfolio">Yuxuan Liu / Portfolio</a>
+            <a href="../" class="folio-brand" aria-label="Yuxuan Liu — home">Yuxuan Liu</a>
             <div class="nav-center" aria-label="Page sections" data-i18n-attr="aria-label:nav.sectionsAria">
                 <a href="#question" data-i18n="nav.question">Question</a>
                 <a href="#method" data-i18n="nav.method">Method</a>
@@ -36,7 +35,8 @@
 
     <main id="main">
         <header id="hero" class="hero-section research-hero">
-            <div class="container hero-content">
+            <div class="container hero-content folio-hero-grid">
+                <div class="folio-hero-copy">
                 <div class="hero-kicker-row"><span class="venue">ISMIR 2025</span><span class="evidence-label" data-i18n="hero.peerReviewed">Peer-reviewed research</span></div>
                 <h1 class="hero-title">MAIA</h1>
                 <p class="hero-subtitle" data-i18n="hero.subtitle">Music Adversarial Inpainting Attack</p>
@@ -46,6 +46,14 @@
                     <a class="primary-link" href="#demo" data-i18n="hero.demoCta">Open verified regeneration demo</a>
                     <a class="secondary-link" href="assets/MAIA_ISMIR_2025.pdf" target="_blank" rel="noopener" data-i18n="hero.paperCta">Read the paper</a>
                 </div>
+                </div>
+                <figure class="folio-maia-plate">
+                    <div class="folio-plate-heading"><span>MAIA / 01</span><span data-i18n="folio.plateLabel">A localized intervention</span></div>
+                    <div class="folio-heatmap"><img src="assets/figures/2.png" width="792" height="407" alt="Grad-CAM heatmap from the MAIA paper" data-i18n-attr="alt:method.figure2Alt"></div>
+                    <div class="folio-edit-strip" aria-hidden="true"><span></span><span></span><span class="is-selected"></span><span></span><span></span><span class="is-selected"></span><span></span><span></span></div>
+                    <ol class="folio-plate-steps"><li><span>01</span><strong data-i18n="folio.locate">Locate</strong></li><li><span>02</span><strong data-i18n="folio.regenerate">Regenerate</strong></li><li><span>03</span><strong data-i18n="folio.evaluate">Evaluate</strong></li></ol>
+                    <figcaption data-i18n="folio.plateCaption">The heatmap comes from the paper. The orange blocks illustrate where MAIA edits a recording.</figcaption>
+                </figure>
             </div>
         </header>
 
@@ -305,7 +313,7 @@
 
     <div id="focus-controls" class="focus-controls" hidden aria-label="Focus view navigation" data-i18n-attr="aria-label:focus.controlsAria"><button id="focus-prev" type="button" data-i18n="focus.previous">Previous</button><span id="focus-progress" aria-live="polite">1 / 9</span><button id="focus-next" type="button" data-i18n="focus.next">Next</button></div>
     <footer class="footer research-footer"><div class="container footer-grid"><p>© 2025–2026 Yuxuan Liu · MAIA</p><p data-i18n="footer.note">Research evidence is separated from the verified interactive sample.</p></div></footer>
-    <script src="js/i18n.js?v=20260905-1"></script>
+    <script src="js/i18n.js?v=1217"></script>
     <script src="js/app.js?v=20260905-4"></script>
 </body>
 </html>

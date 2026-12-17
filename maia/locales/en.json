@@ -1,4 +1,5 @@
 {
+  "folio": {"plateLabel": "A localized intervention", "locate": "Locate", "regenerate": "Regenerate", "evaluate": "Evaluate", "plateCaption": "The heatmap comes from the paper. The orange blocks illustrate where MAIA edits a recording."},
   "meta": {"title": "MAIA — Music Adversarial Inpainting", "description": "MAIA research page: importance-driven music adversarial attacks, verified GACELA regeneration, paper evidence, and limitations."},
   "accessibility": {"skip": "Skip to main content"},
   "nav": {"aria": "Primary navigation", "sectionsAria": "Page sections", "portfolio": "Yuxuan Liu / Portfolio", "question": "Question", "method": "Method", "demo": "Verified Demo", "evidence": "Evidence", "robustness": "Robustness", "resources": "Resources"},

@@ -243,7 +243,7 @@ Each slide has speaker notes with suggested talking points for 45-90 seconds.
 
 ### Visualizations Not Rendering
 - Check browser console for D3.js errors
-- Ensure D3.js CDN is accessible: `https://d3js.org/d3.v7.min.js`
+- Check that the bundled chart library at `vendor/d3-7.9.2.min.js` is present alongside the slides.
 - Clear browser cache and reload
 
 ### Keyboard Controls Not Working

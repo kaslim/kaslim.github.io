@@ -38,6 +38,11 @@
         });
         document.querySelectorAll('[data-i18n-attr]').forEach(translateAttributes);
         document.documentElement.lang = currentLanguage;
+        const portfolio = document.querySelector('a.folio-brand');
+        if (portfolio) {
+            portfolio.href = currentLanguage === 'zh-CN' ? '../?lang=zh-CN' : '../';
+            portfolio.setAttribute('aria-label', currentLanguage === 'zh-CN' ? '刘宇轩 · 个人主页' : 'Yuxuan Liu — home');
+        }
         document.title = getValue('meta.title') || document.title;
         const description = document.querySelector('meta[name="description"]');
         if (description && getValue('meta.description')) description.content = getValue('meta.description');

@@ -3,161 +3,237 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yuxuan Liu · Trustworthy Audio &amp; Music AI</title>
+  <title>Yuxuan Liu · Trustworthy Speech &amp; Music AI</title>
   <meta name="description" content="Yuxuan Liu is a Ph.D. candidate building trustworthy machine learning systems for audio and music. Available from March 2027.">
   <link rel="canonical" href="https://kaslim.github.io/">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="assets/portfolio/home.css?v=20260907">
-  <meta property="og:title" content="Yuxuan Liu · Trustworthy Audio &amp; Music AI">
+  <link rel="icon" type="image/svg+xml" href="assets/folio-mark.svg">
+  <link rel="stylesheet" href="assets/folio.css?v=1217">
+  <link rel="stylesheet" href="assets/portfolio/home.css?v=1217">
+  <meta property="og:title" content="Yuxuan Liu · Trustworthy Speech &amp; Music AI">
   <meta property="og:description" content="Research, publications, and product work across audio understanding, generative music, and trustworthy AI.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://kaslim.github.io/">
   <meta property="og:image" content="https://kaslim.github.io/assets/portfolio/yuxuan-liu.png">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Yuxuan Liu","url":"https://kaslim.github.io/","image":"https://kaslim.github.io/assets/portfolio/yuxuan-liu.png","email":"mailto:yuxuan.liu2204@student.xjtlu.edu.cn","jobTitle":"Ph.D. Candidate","affiliation":{"@type":"CollegeOrUniversity","name":"Xi'an Jiaotong-Liverpool University"},"sameAs":["https://github.com/kaslim","https://scholar.google.com/citations?user=00WQZLYAAAAJ"]}
+  {"@context":"https://schema.org","@type":"Person","name":"Yuxuan Liu","url":"https://kaslim.github.io/","image":"https://kaslim.github.io/assets/portfolio/yuxuan-liu.png","email":"mailto:yuxuan.liu2204@student.xjtlu.edu.cn","jobTitle":"Ph.D. Candidate","affiliation":[{"@type":"CollegeOrUniversity","name":"University of Liverpool"},{"@type":"CollegeOrUniversity","name":"Xi'an Jiaotong-Liverpool University"}],"sameAs":["https://github.com/kaslim","https://scholar.google.com/citations?user=00WQZLYAAAAJ"]}
   </script>
-  <script src="assets/portfolio/home.js?v=20261005" defer></script>
+  <script src="assets/portfolio/home.js?v=1217" defer></script>
+  <script src="assets/portfolio/study.js?v=1217" defer></script>
 </head>
-<body>
-  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
-  <nav class="site-nav" aria-label="Primary" data-i18n-aria="nav.primary">
-    <div class="shell nav-inner">
-      <a class="wordmark" href="#top">Yuxuan Liu</a>
-      <div class="nav-links">
-        <a class="nav-optional" href="#experience" data-i18n="nav.experience">Experience</a>
-        <a class="nav-optional" href="#research" data-i18n="nav.research">Research</a>
-        <a class="nav-optional" href="#publications" data-i18n="nav.publications">Publications</a>
-        <a class="nav-optional" href="#demos" data-i18n="nav.demos">Demos</a>
-        <a class="nav-resume" href="assets/Yuxuan_Liu_CV.pdf" target="_blank" rel="noopener" data-i18n="nav.resume">Resume ↗</a>
-        <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to Chinese" aria-live="polite">中文</button>
+<body id="top">
+  <a data-zh="跳到正文" class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <nav class="shell navigation" aria-label="Main navigation" data-zh-aria="主导航">
+      <a class="folio-brand" href="#top">Yuxuan Liu</a>
+      <div id="site-links">
+          <a data-zh="研究项目" href="#research">Research</a>
+          <a data-zh="论文" href="#publications">Publications</a>
+          <a data-zh="经历" href="#experience">Experience</a>
+          <a data-zh="联系" href="#contact">Contact</a>
       </div>
+      <div class="tools">
+        <button id="language-toggle" type="button" aria-label="Switch to Chinese"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M2 12a10 10 0 1 0 20 0 10 10 0 0 0-20 0M2 12h20M12 2c-5 5-5 15 0 20 5-5 5-15 0-20Z"/></svg><span>中文</span></button>
+        <a class="cv" href="assets/Yuxuan_Liu_CV.pdf" target="_blank" rel="noopener"><span data-zh="查看简历">View CV</span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <button type="button" id="menu-toggle" aria-controls="site-links" aria-label="Menu" data-zh-aria="菜单" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="shell hero" id="focus">
+      <div class="intro">
+        <div class="byline">
+          <img src="assets/portfolio/yuxuan-liu.png" width="777" height="1000" alt="Yuxuan Liu" fetchpriority="high">
+          <div><p class="byline-name" data-zh-html="刘宇轩 &lt;span&gt;Yuxuan Liu&lt;/span&gt;">Yuxuan Liu <span lang="zh-CN">刘宇轩</span></p>
+          <p data-zh="利物浦大学博士研究生">PhD candidate, University of Liverpool</p></div>
+        </div>
+        <h1> <span data-zh="语音与音乐的">Trustworthy AI for</span><br><em data-zh="可信 AI 研究">speech &amp; music.</em></h1>
+        <p data-zh="我研究如何保护个人声音免遭克隆、追溯音乐作品在模型训练中的使用情况，以及如何让音频评测反映听众的真实感受。" class="bio">I study how to protect voices from cloning, trace how music is used to train AI, and measure what listeners hear.</p>
+        <div class="social"><a href="mailto:yuxuan.liu2204@student.xjtlu.edu.cn"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg><span data-zh="邮箱">Email</span></a><a href="https://scholar.google.com/citations?user=00WQZLYAAAAJ" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M2 9l10-5 10 5-10 5z M6 11v5q6 6 12 0v-5 M22 9v7"/></svg>Google Scholar</a><a href="https://github.com/kaslim" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="currentColor"><path d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.57.1.78-.25.78-.55v-2.2c-3.2.7-3.88-1.35-3.88-1.35-.52-1.34-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.27-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.3-.51-1.47.11-3.05 0 0 .97-.31 3.16 1.18a10.98 10.98 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.05a4.46 4.46 0 0 1 1.18 3.08c0 4.42-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.2c0 .3.2.66.79.55A11.5 11.5 0 0 0 12 .8Z"/></svg>GitHub</a></div>
+        <p class="availability"><i></i><span data-zh="预计 2027 年 3 月毕业，寻求研究与算法岗位">Open to research roles from March 2027</span></p>
+      </div>
+      <figure class="study" aria-label="Interactive sound illustrations" data-zh-aria="声音主题动态图形">
+        <canvas id="sound-study" width="620" height="430" aria-hidden="true"></canvas>
+        <figcaption>
+          <div aria-live="polite" aria-atomic="true"><span id="study-count">01 / 03</span><span id="study-name">Voiceprint</span></div>
+          <div class="study-controls">
+            <button type="button" data-step="-1" aria-label="Previous illustration" data-zh-aria="上一幅图"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M20 12H4m7 7-7-7 7-7"/></svg></button>
+            <button type="button" id="study-motion" aria-label="Pause animation"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pause-icon"><path d="M8 6v12M16 6v12"/></svg><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="play-icon"><path d="m7 5 11 7-11 7Z"/></svg></button>
+            <button type="button" data-step="1" aria-label="Next illustration" data-zh-aria="下一幅图"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+          </div>
+        </figcaption>
+      </figure>
     </div>
-  </nav>
-
-  <main id="main" class="shell">
-    <header class="hero" id="top">
-      <div>
-        <p class="eyebrow" data-i18n="hero.eyebrow">Machine learning research portfolio</p>
-        <h1>Yuxuan Liu</h1>
-        <p class="tagline" data-i18n="hero.tagline">I build trustworthy machine learning systems for audio and music.</p>
-        <p class="availability" data-i18n-html="hero.availability"><strong>Ph.D. Candidate at XJTLU · Expected Mar 2027</strong> · Suzhou, China · Open to 2027 research scientist and machine-learning engineer roles</p>
-        <div class="cta-row"><a class="button ghost" href="#research" data-i18n="hero.viewResearch">View Research</a><a class="button primary" href="assets/Yuxuan_Liu_CV.pdf" target="_blank" rel="noopener" data-i18n="hero.downloadResume">Download Resume</a></div>
+    <section class="shell chapter" id="research" aria-labelledby="research-heading">
+      <div class="section-top" id="demos">
+        <h2 id="research-heading"><span data-zh="研究项目">Selected research</span></h2>
+        <div class="filters" role="group" aria-label="Filter research projects" data-zh-aria="筛选研究项目"><button type="button" data-filter="all" aria-pressed="true"><span data-zh="全部">All</span></button><button type="button" data-filter="speech" aria-pressed="false"><span data-zh="语音">Speech</span></button><button type="button" data-filter="music" aria-pressed="false"><span data-zh="音乐">Music</span></button><button type="button" data-filter="privacy" aria-pressed="false"><span data-zh="隐私">Privacy</span></button><button type="button" data-filter="audio" aria-pressed="false"><span data-zh="识别">Recognition</span></button></div>
       </div>
-      <div class="portrait-wrap"><img class="portrait" src="assets/portfolio/yuxuan-liu.png" alt="Portrait of Yuxuan Liu" data-i18n-alt="hero.portraitAlt" width="777" height="1000"></div>
-    </header>
-
-    <div class="proof-strip" aria-label="Profile highlights" data-i18n-aria="proof.label">
-      <div class="proof"><div class="proof-value">11</div><div class="proof-label" data-i18n="proof.publications">Publications</div></div>
-      <div class="proof"><div class="proof-value">5</div><div class="proof-label" data-i18n="proof.firstPapers">First/co-first papers</div></div>
-      <div class="proof"><div class="proof-value">TRL 5</div><div class="proof-label" data-i18n="proof.poc">PoC as Principal Investigator</div></div>
-      <div class="proof"><div class="proof-value" data-i18n="proof.months">8 mo.</div><div class="proof-label" data-i18n="proof.internship">Changba audio internship</div></div>
-    </div>
-
-    <section id="focus">
-      <div class="section-head"><p class="section-num" data-i18n="focus.number">00 · Focus</p><div><h2 class="section-title" data-i18n="focus.title">Research questions with measurable boundaries.</h2><p class="section-lede" data-i18n="focus.lede">My work spans audio understanding, generative music, privacy auditing, and the path from a research method to a creator-facing system.</p></div></div>
-      <div class="focus-list">
-        <article class="focus-item"><h3 data-i18n-html="focus.audioTitle">Audio Understanding<span>Listen for structure before making a prediction.</span></h3><p data-i18n="focus.audioBody">I study music information retrieval, acoustic scene classification, and perceptually aligned audio evaluation. My work connects signal-level evidence with robust experimental methodology.</p></article>
-        <article class="focus-item"><h3 data-i18n-html="focus.genTitle">Generative Audio<span>Treat generation as a system that can be measured.</span></h3><p data-i18n="focus.genBody">I work with diffusion and symbolic-music generation models, including MusicXML-to-audio expressive rendering. The focus is controllable generation and evaluation rather than generation alone.</p></article>
-        <article class="focus-item"><h3 data-i18n-html="focus.trustTitle">Trustworthy AI<span>Turn privacy and copyright questions into testable methods.</span></h3><p data-i18n="focus.trustBody">I develop membership-inference, adversarial, and voice-protection methods for generative audio. Membership inference asks whether a particular work was used to train a model.</p></article>
-        <article class="focus-item"><h3 data-i18n-html="focus.productTitle">Research to Product<span>Carry an idea from method to usable proof of concept.</span></h3><p data-i18n="focus.productBody">As Principal Investigator of a Suzhou concept-verification project, I own model development, macOS product requirements, evaluation design, and user trials for a creator-facing music tool.</p></article>
+      <div class="project-grid" id="project-grid">
+        <article class="project" data-categories="music">
+          <a href="maia/">
+            <div class="plate"><img src="assets/portfolio/plates/maia.webp" alt="" width="1200" height="700" ></div>
+            <div class="project-top"><span class="venue">ISMIR 2025 · <span data-zh="第一作者">First author</span></span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+            <h3>MAIA</h3>
+            <p data-zh="改动一小段音乐，会怎样影响模型的判断？对比原曲与局部重生成后的听感。">How much can a short edit change what a model hears? Compare the original music with a locally regenerated passage.</p>
+          </a>
+        </article>
+        <article class="project" data-categories="music privacy">
+          <a href="lsa-probe/">
+            <div class="plate"><img src="assets/portfolio/plates/lsa.webp" alt="" width="1200" height="700" ></div>
+            <div class="project-top"><span class="venue">ICASSP 2026 · <span data-zh="第一作者">First author</span></span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+            <h3>LSA-Probe</h3>
+            <p data-zh="追踪扩散模型的去噪过程，判断一段录音是否可能被用于模型训练。">Trace a diffusion model’s denoising steps to investigate whether a recording was part of its training data.</p>
+          </a>
+        </article>
+        <article class="project" data-categories="music privacy">
+          <a href="ts-ramia/">
+            <div class="plate"><img src="assets/portfolio/plates/tokens.webp" alt="" width="1200" height="700" ></div>
+            <div class="project-top"><span class="venue">EAIM @ AAAI 2026 · <span data-zh="第一作者">First author</span></span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+            <h3>TS-RaMIA</h3>
+            <p data-zh="观察符号音乐模型对乐谱结构变化的反应，寻找作品参与训练的证据。">Examine how a symbolic music model responds to changes in a score to identify signs of training membership.</p>
+          </a>
+        </article>
+        <article class="project" data-categories="speech privacy">
+          <a href="cloneblock-rt/">
+            <div class="plate"><img src="assets/portfolio/plates/voice.webp" alt="" width="1200" height="700" loading="lazy"></div>
+            <div class="project-top"><span class="venue"><span data-zh="研究手稿">Research manuscript</span></span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+            <h3>CloneBlock</h3>
+            <p data-zh="怎样让录音听起来自然，又让语音克隆系统难以模仿说话人的声音？">Can a recording sound natural to people while making it harder for a voice cloning system to imitate the speaker?</p>
+          </a>
+        </article>
+        <article class="project" data-categories="music">
+          <a href="https://kaslim.github.io/music-render-alpha/" target="_blank" rel="noopener">
+            <div class="plate"><img src="assets/portfolio/plates/piano.webp" alt="" width="1200" height="700" loading="lazy"></div>
+            <div class="project-top"><span class="venue"><span data-zh="研究原型 · 项目负责人">Prototype · Principal investigator</span></span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+            <h3>Music Render Alpha</h3>
+            <p data-zh="探索演奏时序与力度如何让同一份 MusicXML 乐谱呈现出不同的钢琴演奏风格。">Explore how timing and dynamics turn the same MusicXML score into different piano performances.</p>
+          </a>
+        </article>
+        <article class="project" data-categories="audio">
+          <a href="ddsc/">
+            <div class="plate"><img src="assets/portfolio/plates/ddsc.webp" alt="" width="1200" height="700" loading="lazy"></div>
+            <div class="project-top"><span class="venue">ICASSP 2026</span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+            <h3>DDSC</h3>
+            <p data-zh="查看两个训练信号如何决定声场景分类器下一步学习哪些录音。">See how two training signals change which recordings an acoustic scene classifier learns from next.</p>
+          </a>
+        </article>
+        <article class="project" data-categories="audio">
+          <a href="entropy-curriculum/">
+            <div class="plate"><img src="assets/portfolio/plates/entropy.webp" alt="" width="1200" height="700" loading="lazy"></div>
+            <div class="project-top"><span class="venue">DCASE 2025 · <span data-zh="共同第一作者">Co-first author</span></span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+            <h3><span data-zh="熵引导课程学习">Entropy-guided curriculum</span></h3>
+            <p data-zh="让分类器学会辨别周围的声场景，减少对录音设备特征的依赖。">Teach a classifier to recognize its surroundings without relying on cues from the recording device.</p>
+          </a>
+        </article>
+        <article class="project" data-categories="audio">
+          <a href="topseg/">
+            <div class="plate"><img src="assets/portfolio/plates/heart.webp" alt="" width="1200" height="700" loading="lazy"></div>
+            <div class="project-top"><span class="venue">ICASSP 2026</span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+            <h3>TopSeg</h3>
+            <p data-zh="从三个时间尺度观察心跳，了解心动周期的结构如何帮助定位心音。">Follow a heartbeat across three time scales to see how its structure helps locate individual heart sounds.</p>
+          </a>
+        </article>
+        <article class="project" data-categories="speech privacy">
+          <a href="sceneguard/">
+            <div class="plate"><img src="assets/portfolio/plates/scene.webp" alt="" width="1200" height="700" loading="lazy"></div>
+            <div class="project-top"><span class="venue">AAAI Workshop 2026</span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+            <h3>SceneGuard</h3>
+            <p data-zh="了解与环境相符的背景声如何保护公开语音，降低被未经授权用于模型训练的风险。">Explore how background sound that fits a scene can protect public speech from unauthorized model training.</p>
+          </a>
+        </article>
+        <article class="project" data-categories="audio">
+          <a href="lbor/">
+            <div class="plate"><img src="assets/portfolio/plates/lbor.webp" alt="" width="1200" height="700" loading="lazy"></div>
+            <div class="project-top"><span class="venue">FG 2026</span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+            <h3>LBOR</h3>
+            <p data-zh="观察手部与身体运动的几何结构如何帮助识别孤立手语词。">Look at how the geometry of hand and body movements helps distinguish signs in isolated sign language recognition.</p>
+          </a>
+        </article>
       </div>
+      <div class="list-bottom"><button class="more" id="project-toggle" aria-expanded="false" aria-controls="project-grid" type="button">View all 10 projects</button></div>
     </section>
-
-    <section id="experience">
-      <div class="section-head"><p class="section-num" data-i18n="experience.number">01 · Experience</p><div><h2 class="section-title" data-i18n="experience.title">Method development and end-to-end ownership.</h2><p class="section-lede" data-i18n="experience.lede">The through-line is methodological: define the claim, design how it can fail, and carry the strongest result toward a usable system.</p></div></div>
-      <div class="timeline">
-        <article class="timeline-item"><div class="timeline-date" data-i18n-html="experience.phdDate">2023–2027<br>expected</div><div><div class="timeline-title-row"><h3 class="timeline-title" data-i18n="experience.phdTitle">Ph.D. Research · Trustworthy Generative Audio and Music AI</h3><span class="meta">XJTLU</span></div><p data-i18n="experience.phdBody1">Develop membership-inference and auditing methods for generative audio and symbolic-music models, with particular attention to reliable identification at low false-positive rates.</p><p data-i18n="experience.phdBody2">Propose generative-inpainting attacks and perceptually aligned evaluation methods that test both technical effectiveness and what listeners can actually hear.</p></div></article>
-        <article class="timeline-item"><div class="timeline-date">Sep 2025–<br>Aug 2026</div><div><div class="timeline-title-row"><h3 class="timeline-title" data-i18n="experience.pocTitle">Parameterized Score-to-Audio Expressive Rendering</h3><span class="meta" data-i18n="experience.pi">Principal Investigator</span></div><p data-i18n="experience.pocBody1">Lead a PoC of the Suzhou Embodied Intelligence Future Education Concept Verification Center, owning expressive-rendering research, macOS product requirements, evaluation design, and user trials.</p><p data-i18n-html="experience.pocBody2">The system turns one MusicXML score into multiple performance styles and reached <strong>TRL 5</strong> through small-scale validation in a relevant setting.</p><a class="timeline-link" href="https://kaslim.github.io/music-render-alpha/" target="_blank" rel="noopener" data-i18n="experience.pocLink">Explore the interactive PoC →</a></div></article>
-        <article class="timeline-item"><div class="timeline-date">Nov 2020–<br>Jun 2021</div><div><div class="timeline-title-row"><h3 class="timeline-title" data-i18n="experience.internTitle">Audio Processing Intern</h3><span class="meta" data-i18n="experience.changba">Changba</span></div><p data-i18n="experience.internBody">Worked on singing-voice generation and enhancement for online karaoke applications through audio simulation, algorithm testing, and evaluation.</p></div></article>
+    <section class="shell chapter" id="publications" aria-labelledby="pub-heading">
+      <div class="section-top">
+        <h2 id="pub-heading"><span data-zh="学术论文">Publications</span></h2>
+        <p data-zh="共 11 篇论文 · 第一或共同第一作者 5 篇" class="aside">11 publications · 5 as first or co-first author</p>
       </div>
-    </section>
-
-    <section id="education">
-      <div class="section-head"><p class="section-num" data-i18n="education.number">02 · Education</p><div><h2 class="section-title" data-i18n="education.title">Engineering foundations followed by focused doctoral research.</h2><p class="section-lede" data-i18n="education.lede">Training across connected systems, cyber security, and intelligent engineering underpins my current work in trustworthy audio AI.</p></div></div>
-      <div class="education-grid">
-        <article class="education-item"><p class="degree">B.Eng. · 2017–2021</p><h3 data-i18n="education.bupt">Beijing University of Posts and Telecommunications</h3><p data-i18n="education.iot">Internet of Things Engineering</p></article>
-        <article class="education-item"><p class="degree">M.Sc. · 2021–2022</p><h3 data-i18n="education.warwick">University of Warwick</h3><p data-i18n="education.cyber">Cyber Security Engineering</p></article>
-        <article class="education-item"><p class="degree" data-i18n="education.phdDegree">Ph.D. · 2023–2027 expected</p><h3 data-i18n="education.xjtlu">Xi'an Jiaotong-Liverpool University</h3><p data-i18n="education.school">School of Intelligent Engineering</p></article>
-      </div>
-    </section>
-
-    <section id="research">
-      <div class="section-head"><p class="section-num" data-i18n="research.number">03 · Research</p><div><h2 class="section-title" data-i18n="research.title">Selected work across security, perception, and audio understanding.</h2><p class="section-lede" data-i18n="research.lede">Each project pairs a technical mechanism with an evaluation question that makes the contribution falsifiable.</p></div></div>
-      <div class="research-grid">
-        <article class="research-card"><span class="tag" data-i18n="research.lsaTag">ICASSP 2026 · First author</span><h3 data-i18n="research.lsaTitle">Auditing what a music diffusion model remembers</h3><p data-i18n="research.lsaBody">Membership inference determines whether a work was used in model training. I propose a generative-manifold perturbation method and evaluate identification where false positives must remain low.</p><a class="card-link" href="lsa-probe/" data-i18n="research.lsaLink">Explore the interactive method →</a></article>
-        <article class="research-card"><span class="tag" data-i18n="research.maiaTag">ISMIR 2025 · First author</span><h3 data-i18n="research.maiaTitle">MAIA · Music adversarial inpainting attack</h3><p data-i18n="research.maiaBody">MAIA locates critical audio segments and uses generative inpainting to construct white-box and black-box attacks across music information retrieval tasks.</p><a class="card-link" href="maia/" data-i18n="research.maiaLink">Listen to the examples →</a></article>
-        <article class="research-card" hidden data-research-status="archived"><span class="tag">CMMR 2025 · First author</span><h3>Perceptual evaluation that follows the listener</h3><p>A psychoacoustically conditioned representation model evaluates auditory similarity in music adversarial attacks.</p><a class="card-link" href="ipap/">Explore the perceptual model →</a></article>
-        <article class="research-card"><span class="tag" data-i18n="research.tsTag">AAAI Workshop 2026 · First author</span><h3 data-i18n="research.tsTitle">Auditing what a symbolic music model remembers</h3><p data-i18n="research.tsBody">TS-RaMIA turns token-level structural sensitivity into membership evidence, providing an auditable attack pipeline for symbolic music generation models.</p><a class="card-link" href="ts-ramia/" data-i18n="research.tsLink">Explore the interactive attack →</a></article>
-        <article class="research-card"><span class="tag" data-i18n="research.ddscTag">Co-first-author DCASE · ICASSP 2026</span><h3 data-i18n="research.ddscTitle">Data-efficient audio understanding under domain shift</h3><p data-i18n="research.ddscBody">Curriculum-learning methods use uncertainty and multiple training signals to prioritize useful samples when acoustic conditions and data availability change.</p><a class="card-link" href="ddsc/" data-i18n="research.ddscLink">Explore the dynamic curriculum →</a></article>
-      </div>
-    </section>
-
-    <section id="publications">
-      <div class="section-head"><p class="section-num" data-i18n="publications.number">04 · Publications</p><div><h2 class="section-title" data-i18n="publications.title">Five first- or co-first-author papers lead an eleven-publication record.</h2><p class="section-lede" data-i18n="publications.lede">Selected venues include ICASSP, INTERSPEECH, ISMIR, AAAI Workshop, CMMR, FG, and DCASE.</p></div></div>
       <div class="publication-list" id="publication-list">
-        <article class="publication"><span class="venue">ICASSP 2026</span><div><div class="pub-title">Membership Inference Attack Against Music Diffusion Models via Generative Manifold Perturbation.</div><p class="pub-authors"><strong>Yuxuan Liu</strong>, P. Zhang, R. Sang, Z. Li, Y. Tan, Y. Cai, S. Li</p><p class="pub-venue-full">IEEE International Conference on Acoustics, Speech and Signal Processing</p></div></article>
-        <article class="publication"><span class="venue">ISMIR 2025</span><div><div class="pub-title">MAIA: An Inpainting-Based Approach for Music Adversarial Attacks.</div><p class="pub-authors"><strong>Yuxuan Liu</strong>, P. Zhang, R. Sang, Z. Li, S. Li</p><p class="pub-venue-full">International Society for Music Information Retrieval Conference</p></div></article>
-        <article class="publication"><span class="venue">AAAI Workshop 2026</span><div><div class="pub-title">TS-RaMIA: Membership Inference Attacks for Symbolic Music Generation Models.</div><p class="pub-authors"><strong>Yuxuan Liu</strong>, R. Sang, P. Zhang, Z. Li, K. Zhang, S. He, Y. Li, K. Xu, S. Li</p><p class="pub-venue-full">AAAI Conference on Artificial Intelligence Workshop · PMLR 303:1–15</p></div></article>
+        <article class="publication"><span class="venue">ICASSP 2026</span><div><div class="pub-title"><a href="lsa-probe/">Membership Inference Attack Against Music Diffusion Models via Generative Manifold Perturbation.</a></div><p class="pub-authors"><strong>Yuxuan Liu</strong>, P. Zhang, R. Sang, Z. Li, Y. Tan, Y. Cai, S. Li</p><p class="pub-venue-full">IEEE International Conference on Acoustics, Speech and Signal Processing</p></div></article>
+        <article class="publication"><span class="venue">ISMIR 2025</span><div><div class="pub-title"><a href="maia/">MAIA: An Inpainting-Based Approach for Music Adversarial Attacks.</a></div><p class="pub-authors"><strong>Yuxuan Liu</strong>, P. Zhang, R. Sang, Z. Li, S. Li</p><p class="pub-venue-full">International Society for Music Information Retrieval Conference</p></div></article>
+        <article class="publication"><span class="venue">AAAI Workshop 2026</span><div><div class="pub-title"><a href="ts-ramia/">TS-RaMIA: Membership Inference Attacks for Symbolic Music Generation Models.</a></div><p class="pub-authors"><strong>Yuxuan Liu</strong>, R. Sang, P. Zhang, Z. Li, K. Zhang, S. He, Y. Li, K. Xu, S. Li</p><p class="pub-venue-full">AAAI Conference on Artificial Intelligence Workshop · PMLR 303:1–15</p></div></article>
         <article class="publication"><span class="venue">CMMR 2025</span><div><div class="pub-title">Training a Perceptual Model for Evaluating Auditory Similarity in Music Adversarial Attack.</div><p class="pub-authors"><strong>Yuxuan Liu</strong>, R. Sang, P. Zhang, Z. Li, S. Li</p><p class="pub-venue-full">International Symposium on Computer Music Multidisciplinary Research</p></div></article>
         <article class="publication publication-extra"><span class="venue">INTERSPEECH 2026</span><div><div class="pub-title">CoRE: Contrastive Evidence-Aware Rescoring for Multiple-Choice Audio Question Answering.</div><p class="pub-authors">P. Zhang, Z. Li, <strong>Yuxuan Liu</strong>, Y. Cai, Y. Tan, S. Li</p><p class="pub-venue-full">Annual Conference of the International Speech Communication Association</p></div></article>
         <article class="publication publication-extra"><span class="venue">INTERSPEECH 2026</span><div><div class="pub-title">Enhancing Temporal Prediction Consistency for Short-Duration Acoustic Scene Classification via Semantic Adversarial Training.</div><p class="pub-authors">Y. Cai, Y. Tan, P. Zhang, <strong>Yuxuan Liu</strong>, S. Li, X. Shao</p><p class="pub-venue-full">Annual Conference of the International Speech Communication Association</p></div></article>
         <article class="publication publication-extra"><span class="venue">ICASSP 2026</span><div><div class="pub-title"><a href="ddsc/">DDSC: Dynamic Dual-Signal Curriculum for Data-Efficient Acoustic Scene Classification under Domain Shift.</a></div><p class="pub-authors">P. Zhang, <strong>Yuxuan Liu</strong>, R. Sang, Z. Li, Y. Cai, Y. Tan, S. Li</p><p class="pub-venue-full">IEEE International Conference on Acoustics, Speech and Signal Processing</p></div></article>
         <article class="publication publication-extra"><span class="venue">ICASSP 2026</span><div><div class="pub-title"><a href="topseg/">TopSeg: A Multi-Scale Topological Framework for Data-Efficient Heart Sound Segmentation.</a></div><p class="pub-authors">P. Zhang, Z. Li, <strong>Yuxuan Liu</strong>, R. Sang, Y. Cai, Y. Tan, S. Li</p><p class="pub-venue-full">IEEE International Conference on Acoustics, Speech and Signal Processing</p></div></article>
         <article class="publication publication-extra"><span class="venue">FG 2026</span><div><div class="pub-title"><a href="lbor/">LBOR: Laplace–Beltrami Operator Regularization for Robust Skeleton-based Isolated Sign Language Recognition.</a></div><p class="pub-authors">P. Zhang, <strong>Yuxuan Liu</strong>, Z. Li, R. Sang, S. Li</p><p class="pub-venue-full">IEEE International Conference on Automatic Face and Gesture Recognition</p></div></article>
-        <article class="publication publication-extra"><span class="venue">DCASE 2025</span><div><div class="pub-title"><a href="entropy-curriculum/">An Entropy-Guided Curriculum Learning Strategy for Data-Efficient Acoustic Scene Classification under Domain Shift.</a></div><p class="pub-authors" data-i18n-html="publications.entropyAuthors">P. Zhang and <strong>Yuxuan Liu</strong> · co-first authors, with Z. Li, R. Sang, Y. Cai, Y. Tan, S. Li</p><p class="pub-venue-full">Workshop on Detection and Classification of Acoustic Scenes and Events</p></div></article>
+        <article class="publication publication-extra"><span class="venue">DCASE 2025</span><div><div class="pub-title"><a href="entropy-curriculum/">An Entropy-Guided Curriculum Learning Strategy for Data-Efficient Acoustic Scene Classification under Domain Shift.</a></div><p class="pub-authors" data-zh-html="P. Zhang 与 &lt;strong&gt;Yuxuan Liu&lt;/strong&gt; · 共同第一作者，以及 Z. Li、R. Sang、Y. Cai、Y. Tan、S. Li">P. Zhang and <strong>Yuxuan Liu</strong> · co-first authors, with Z. Li, R. Sang, Y. Cai, Y. Tan, S. Li</p><p class="pub-venue-full">Workshop on Detection and Classification of Acoustic Scenes and Events</p></div></article>
         <article class="publication publication-extra"><span class="venue">AAAI Workshop 2026</span><div><div class="pub-title"><a href="sceneguard/">SceneGuard: Training-Time Voice Protection with Scene-Consistent Audible Background Noise.</a></div><p class="pub-authors">R. Sang, <strong>Yuxuan Liu</strong></p><p class="pub-venue-full">AAAI Conference on Artificial Intelligence Workshop</p></div></article>
       </div>
-      <button class="text-button" id="publication-toggle" type="button" aria-expanded="false" aria-controls="publication-list">Show all 11 publications ↓</button>
-      <article class="publication"><span class="venue" data-i18n="publications.cloneblockStatus">Research manuscript</span><div><div class="pub-title"><a href="cloneblock-rt/streaming-manuscript.html">CloneBlock-RT: Streaming Voice Protection Against Zero-Shot Voice Cloning in Live Telephony.</a></div><p class="pub-authors"><strong>Yuxuan Liu</strong>, Kunyang Zhang, Peihong Zhang, Yiqiang Cai, Yizhou Tan, Shengchen Li</p><p class="pub-venue-full" data-i18n="publications.cloneblockNote">Manuscript and technical illustrations · Listed separately from the publication count.</p></div></article>
-    </section>
 
-    <section id="demos">
-      <div class="section-head"><p class="section-num" data-i18n="demos.number">05 · Demos</p><div><h2 class="section-title" data-i18n="demos.title">Research that can be inspected and heard.</h2><p class="section-lede" data-i18n="demos.lede">Ten active research and project pages expose the question, method, evidence, and evaluation boundary; audio examples are included where the underlying work supports them.</p></div></div>
-      <div class="demo-grid">
-        <article class="demo-card"><div class="demo-frame"><img src="assets/portfolio/demo-thumbnails-2026-09/maia.jpg" alt="Current MAIA research page showing its method title and verified regeneration demo" data-i18n-alt="demos.maiaAlt" loading="lazy"><p class="demo-source" data-i18n="demos.currentPage">Current project page</p></div><div class="demo-copy"><h3>MAIA</h3><p data-i18n="demos.maiaBody">Locate influential musical regions and regenerate only those bounded segments.</p><a href="maia/" data-i18n="demos.maiaLink">Open verified audio demo →</a></div></article>
-        <article class="demo-card"><div class="demo-frame"><img src="assets/portfolio/demo-thumbnails-2026-09/lsa-probe.jpg" alt="Current LSA-Probe research page showing the paper title and evidence summary" data-i18n-alt="demos.lsaAlt" loading="lazy"><p class="demo-source" data-i18n="demos.currentPage">Current project page</p></div><div class="demo-copy"><h3>LSA-Probe</h3><p data-i18n="demos.lsaBody">Audit a music diffusion model through local reverse-process stability.</p><a href="lsa-probe/" data-i18n="demos.lsaLink">Open evidence-first audit →</a></div></article>
-        <article class="demo-card"><div class="demo-frame"><img src="assets/portfolio/demo-thumbnails-2026-09/ts-ramia.jpg" alt="Current TS-RaMIA research page showing its evidence-based symbolic music audit" data-i18n-alt="demos.tsAlt" loading="lazy"><p class="demo-source" data-i18n="demos.currentPage">Current project page</p></div><div class="demo-copy"><h3>TS-RaMIA</h3><p data-i18n="demos.tsBody">Use structural-token evidence while controlling evaluation confounders.</p><a href="ts-ramia/" data-i18n="demos.tsLink">Open controlled evidence →</a></div></article>
-        <article class="demo-card"><div class="demo-frame"><img src="cloneblock-rt/assets/perception/cover.svg" alt="Voice protection goal: preserve the recording for people while testing identity changes after cloning" data-i18n-alt="demos.cloneblockAlt" loading="lazy"><p class="demo-source" data-i18n="demos.cloneblockSource">Research story · Listening examples</p></div><div class="demo-copy"><h3>CloneBlock-RT</h3><p data-i18n="demos.cloneblockBody">Hear where speaker scores and human judgments disagree. Explore the complete input–output chain for voice protection.</p><a href="cloneblock-rt/" data-i18n="demos.cloneblockLink">Explore voice protection</a></div></article>
-        <article class="demo-card"><div class="demo-frame"><img src="assets/portfolio/demo-thumbnails-2026-09/music-render-alpha.jpg" alt="Current Music Render Alpha creator application and expressive rendering controls" data-i18n-alt="demos.musicRenderAlt" loading="lazy"><p class="demo-source" data-i18n="demos.currentPage">Current project page</p></div><div class="demo-copy"><h3>Music Render Alpha</h3><p data-i18n="demos.musicRenderBody">Turn one MusicXML score into controllable expressive performances.</p><a href="https://kaslim.github.io/music-render-alpha/" target="_blank" rel="noopener" data-i18n="demos.musicRenderLink">Open creator-facing PoC →</a></div></article>
-        <article class="demo-card"><div class="demo-frame"><img src="assets/portfolio/demo-thumbnails-2026-09/ddsc.jpg" alt="Current DDSC page showing its dynamic dual-signal curriculum" data-i18n-alt="demos.ddscAlt" loading="lazy"><p class="demo-source" data-i18n="demos.currentPage">Current project page</p></div><div class="demo-copy"><h3>DDSC</h3><p data-i18n="demos.ddscBody">Change sample priorities as learning moves from invariance to potential.</p><a href="ddsc/" data-i18n="demos.ddscLink">Inspect the dynamic curriculum →</a></div></article>
-        <article class="demo-card"><div class="demo-frame"><img src="assets/portfolio/demo-thumbnails-2026-09/entropy-curriculum.jpg" alt="Current entropy-guided curriculum page showing staged learning from device uncertainty" data-i18n-alt="demos.entropyAlt" loading="lazy"><p class="demo-source" data-i18n="demos.currentPage">Current project page</p></div><div class="demo-copy"><h3 data-i18n="demos.entropyTitle">Entropy-guided curriculum</h3><p data-i18n="demos.entropyBody">Begin with examples that reveal the acoustic scene rather than the recorder.</p><a href="entropy-curriculum/" data-i18n="demos.entropyLink">Inspect the staged curriculum →</a></div></article>
-        <article class="demo-card"><div class="demo-frame"><img src="assets/portfolio/demo-thumbnails-2026-09/topseg.jpg" alt="Current TopSeg page showing three temporal scales for heart-sound segmentation" data-i18n-alt="demos.topsegAlt" loading="lazy"><p class="demo-source" data-i18n="demos.currentPage">Current project page</p></div><div class="demo-copy"><h3>TopSeg</h3><p data-i18n="demos.topsegBody">Represent heart-sound structure across physiological time scales.</p><a href="topseg/" data-i18n="demos.topsegLink">Inspect the topological method →</a></div></article>
-        <article class="demo-card"><div class="demo-frame"><img src="assets/portfolio/demo-thumbnails-2026-09/sceneguard.jpg" alt="Current SceneGuard page showing scene-consistent audible voice protection" data-i18n-alt="demos.sceneguardAlt" loading="lazy"><p class="demo-source" data-i18n="demos.currentPage">Current project page</p></div><div class="demo-copy"><h3>SceneGuard</h3><p data-i18n="demos.sceneguardBody">Protect public speech with audible background sound that fits the scene.</p><a href="sceneguard/" data-i18n="demos.sceneguardLink">Inspect the protection pipeline →</a></div></article>
-        <article class="demo-card"><div class="demo-frame"><img src="assets/portfolio/demo-thumbnails-2026-09/lbor.jpg" alt="Current LBOR page showing class-specific graph geometry for sign recognition" data-i18n-alt="demos.lborAlt" loading="lazy"><p class="demo-source" data-i18n="demos.currentPage">Current project page</p></div><div class="demo-copy"><h3>LBOR</h3><p data-i18n="demos.lborBody">Regularize each class into a connected feature-space region.</p><a href="lbor/" data-i18n="demos.lborLink">Inspect the geometry method →</a></div></article>
-        <article class="demo-card" hidden data-demo-status="archived"><div class="demo-copy"><h3>IPAP</h3><p>Archived research demonstration retained for direct access.</p><a href="ipap/">Open archived page →</a></div></article>
+      <div class="list-bottom"><button class="more" id="publication-toggle" type="button" aria-expanded="false" aria-controls="publication-list">View all 11 publications</button></div>
+      <div class="manuscript">
+      <article class="publication"><span class="venue" data-zh="研究手稿">Research manuscript</span><div><div class="pub-title"><a href="cloneblock-rt/streaming-manuscript.html">CloneBlock-RT: Streaming Voice Protection Against Zero-Shot Voice Cloning in Live Telephony.</a></div><p class="pub-authors"><strong>Yuxuan Liu</strong>, Kunyang Zhang, Peihong Zhang, Yiqiang Cai, Yizhou Tan, Shengchen Li</p><p class="pub-venue-full" data-zh="论文原文与技术示意图 · 单独列出，不计入已发表论文统计。">Manuscript and technical illustrations · Listed separately from the publication count.</p></div></article>
       </div>
     </section>
-
-    <section id="skills">
-      <div class="section-head"><p class="section-num" data-i18n="skills.number">06 · Toolkit</p><div><h2 class="section-title" data-i18n="skills.title">Research depth with an engineering path to delivery.</h2><p class="section-lede" data-i18n="skills.lede">The toolchain supports reproducible experiments, audio evaluation, research prototypes, and product-oriented iteration.</p></div></div>
+    <section id="experience" class="shell chapter">
+      <div class="section-top"><h2 data-zh="科研与工作经历">Experience</h2><p data-zh="中国 · 苏州" class="aside">Suzhou, China</p></div>
+      <div class="timeline">
+        <article><time data-zh="2023–至今">2023–Present</time><div>
+          <h3 data-zh="可信音频人工智能博士研究">PhD research in trustworthy audio AI</h3>
+          <p data-zh="我研究如何在低误报率下识别参与过音乐模型训练的样本，也关注声音克隆保护，以及音频质量指标与人耳听感之间的差异。">I develop privacy audits for generative music models, with a focus on detecting training examples at low false positive rates. I also study voice protection and how closely audio quality metrics reflect human listening judgments.</p>
+        </div><span data-zh="利物浦大学">University of Liverpool</span></article>
+        <article><time>2025.09–2026.08</time><div>
+          <h3 data-zh="从乐谱到音频的表现力渲染">Expressive score-to-audio rendering</h3>
+          <p data-zh="主持苏州市具身智能未来教育概念验证中心支持的项目，将同一份 MusicXML 乐谱渲染为不同演奏风格。负责模型集成、macOS 应用需求、听音评测与用户试用，项目达到 TRL 5。">I led a Suzhou-funded prototype that turns a MusicXML score into different piano performances. I coordinated model integration, the macOS app, listening tests and user trials. The project reached TRL 5.</p>
+          <a href="https://kaslim.github.io/music-render-alpha/" target="_blank" rel="noopener">Music Render Alpha <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </div><span data-zh="项目负责人">Principal investigator</span></article>
+        <article><time>2020.11–2021.06</time><div>
+          <h3 data-zh="音频处理实习生">Audio processing intern</h3>
+          <p data-zh="参与唱吧 App 的歌声打分校验与最终渲染音效评测，记录问题并支持产品迭代。">I tested vocal scoring and evaluated rendered audio effects for the Changba karaoke app, reporting discrepancies to the product team.</p>
+        </div><span data-zh="唱吧">Changba</span></article>
+      </div>
+      <div id="education" class="education">
+        <h3 data-zh="教育背景">Education</h3>
+        <div>
+          <article><time data-zh="2023–2027（预计）">2023–2027 (expected)</time><h4 data-zh="利物浦大学">University of Liverpool</h4><p data-zh="在读博士 · 苏州西交利物浦大学联合培养">PhD candidate · Based at Xi’an Jiaotong-Liverpool University, Suzhou</p></article>
+          <article><time>2021–2022</time><h4 data-zh="华威大学">University of Warwick</h4><p data-zh="网络安全工程硕士">MSc in Cyber Security Engineering</p></article>
+          <article><time>2017–2021</time><h4 data-zh="北京邮电大学">Beijing University of Posts and Telecommunications</h4><p data-zh="物联网工程学士">BEng in Internet of Things Engineering</p></article>
+        </div>
+      </div>
+      <details id="skills" class="toolbox">
+        <summary data-zh="研究工具与技能">Research tools &amp; skills</summary>
       <div class="skills-grid">
-        <article class="skill"><h3 data-i18n="skills.genTitle">Generative Audio</h3><p data-i18n="skills.genBody">Diffusion models, music and speech generation, symbolic music modeling, MusicXML workflows</p></article>
-        <article class="skill"><h3 data-i18n="skills.trustTitle">Trustworthy AI</h3><p data-i18n="skills.trustBody">Membership inference, model privacy, copyright auditing, provenance, adversarial robustness</p></article>
-        <article class="skill"><h3 data-i18n="skills.audioTitle">Audio Intelligence</h3><p data-i18n="skills.audioBody">Music information retrieval, audio signal processing, acoustic scene classification, perceptual evaluation</p></article>
-        <article class="skill"><h3 data-i18n="skills.mlTitle">Machine Learning</h3><p data-i18n="skills.mlBody">Python, PyTorch, C/C++, MATLAB, experimental design, statistical analysis</p></article>
-        <article class="skill"><h3 data-i18n="skills.agentTitle">Agent Toolchain</h3><p data-i18n="skills.agentBody">Codex, Cursor, and Claude Code for implementation, debugging, prototype iteration, and document automation</p></article>
-        <article class="skill"><h3 data-i18n="skills.commTitle">Research Communication</h3><p data-i18n="skills.commBody">Academic writing, peer-reviewed publication, user-trial design, technical presentation</p></article>
+        <article class="skill"><h3 data-zh="生成式音频">Generative Audio</h3><p data-zh="扩散模型、音乐与语音生成、符号音乐建模、MusicXML 工作流">Diffusion models, music and speech generation, symbolic music modeling, MusicXML workflows</p></article>
+        <article class="skill"><h3 data-zh="可信人工智能">Trustworthy AI</h3><p data-zh="成员推断、模型隐私、版权审计、数据来源追踪、对抗鲁棒性">Membership inference, model privacy, copyright auditing, provenance, adversarial robustness</p></article>
+        <article class="skill"><h3 data-zh="音频智能">Audio Intelligence</h3><p data-zh="音乐信息检索、音频信号处理、声场景分类、感知评测">Music information retrieval, audio signal processing, acoustic scene classification, perceptual evaluation</p></article>
+        <article class="skill"><h3 data-zh="机器学习">Machine Learning</h3><p data-zh="Python、PyTorch、C/C++、MATLAB、实验设计、统计分析">Python, PyTorch, C/C++, MATLAB, experimental design, statistical analysis</p></article>
+        <article class="skill"><h3 data-zh="Agent 工具链">Agent Toolchain</h3><p data-zh="使用 Codex、Cursor 与 Claude Code 进行实现、调试、原型迭代与文档自动化">Codex, Cursor, and Claude Code for implementation, debugging, prototype iteration, and document automation</p></article>
+        <article class="skill"><h3 data-zh="科研表达">Research Communication</h3><p data-zh="学术写作、同行评审论文发表、用户试验设计、技术演示">Academic writing, peer-reviewed publication, user-trial design, technical presentation</p></article>
       </div>
-    </section>
-
-    <section id="background">
-      <div class="section-head"><p class="section-num" data-i18n="background.number">07 · Background</p><div><h2 class="section-title" data-i18n="background.title">Quick answers for recruiters and collaborators.</h2></div></div>
+      </details>
+      <details id="background" class="toolbox">
+        <summary data-zh="关于我的研究与求职">Questions about my work</summary>
       <div class="faq">
-        <details><summary data-i18n="background.q1">What roles is Yuxuan targeting?</summary><p data-i18n="background.a1">Machine-learning scientist and engineer roles in audio understanding, music intelligence, generative audio, and trustworthy AI.</p></details>
-        <details><summary data-i18n="background.q2">When is Yuxuan available to start?</summary><p data-i18n="background.a2">He expects to complete his Ph.D. in March 2027 and is targeting 2027 graduate or early-career hiring timelines.</p></details>
-        <details><summary data-i18n="background.q3">What is the core research contribution?</summary><p data-i18n="background.a3">Methods for auditing generative audio models, attacking and evaluating music systems, and aligning technical metrics with auditory perception.</p></details>
-        <details><summary data-i18n="background.q4">Does the work include product ownership?</summary><p data-i18n="background.a4">Yes. He is Principal Investigator for a MusicXML-to-audio PoC that reached TRL 5 and includes model, app, evaluation, and user-trial ownership.</p></details>
-        <details><summary data-i18n="background.q5">Does Yuxuan have industry audio experience?</summary><p data-i18n="background.a5">Yes. At Changba he worked on singing-voice generation and enhancement through audio simulation, algorithm testing, and evaluation.</p></details>
-        <details><summary data-i18n="background.q6">Where can I find the complete publication record?</summary><p data-i18n-html="background.a6">The selected list appears on this page and the complete record is linked through <a href="https://scholar.google.com/citations?user=00WQZLYAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p></details>
+        <details><summary data-zh="刘宇轩正在寻找哪些岗位？">What roles is Yuxuan targeting?</summary><p data-zh="面向音频理解、音乐智能、生成式音频与可信人工智能的机器学习科学家和工程师岗位。">Machine-learning scientist and engineer roles in audio understanding, music intelligence, generative audio, and trustworthy AI.</p></details>
+        <details><summary data-zh="刘宇轩何时可以入职？">When is Yuxuan available to start?</summary><p data-zh="预计于 2027 年 3 月完成博士学位，目标为 2027 届校招或早期职业阶段岗位。">He expects to complete his Ph.D. in March 2027 and is targeting 2027 graduate or early-career hiring timelines.</p></details>
+        <details><summary data-zh="核心研究贡献是什么？">What is the core research contribution?</summary><p data-zh="开发生成式音频模型审计方法、音乐系统攻击与评测方法，并让技术指标更贴近真实听觉感知。">Methods for auditing generative audio models, attacking and evaluating music systems, and aligning technical metrics with auditory perception.</p></details>
+        <details><summary data-zh="是否包含产品负责人经验？">Does the work include product ownership?</summary><p data-zh="是。作为 MusicXML 到音频 PoC 的项目负责人，他负责模型、应用、评测与用户试验，项目达到 TRL 5。">Yes. He is Principal Investigator for a MusicXML-to-audio PoC that reached TRL 5 and includes model, app, evaluation, and user-trial ownership.</p></details>
+        <details><summary data-zh="是否有音频行业经验？">Does Yuxuan have industry audio experience?</summary><p data-zh="有。我曾在唱吧实习八个月，参与歌声打分校验和音效评测。">Yes. During an eight-month internship at Changba, I tested vocal scoring and evaluated audio effects.</p></details>
+        <details><summary data-zh="在哪里查看完整论文列表？">Where can I find the complete publication record?</summary><p data-zh-html="本页展示代表性论文，完整记录可在 &lt;a href=&quot;https://scholar.google.com/citations?user=00WQZLYAAAAJ&quot;&gt;Google Scholar&lt;/a&gt; 查看。">The selected list appears on this page and the complete record is linked through <a href="https://scholar.google.com/citations?user=00WQZLYAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p></details>
       </div>
+      </details>
     </section>
-
-    <section id="contact">
-      <div class="contact-panel"><div><p class="section-num" data-i18n="contact.number">08 · Contact</p><h2 data-i18n="contact.title">Let’s build audio systems whose claims hold up.</h2><p data-i18n="contact.body">Available from March 2027 for research scientist and machine-learning engineer roles in Singapore and internationally.</p></div><div class="contact-links"><a href="mailto:yuxuan.liu2204@student.xjtlu.edu.cn" data-i18n="contact.email">Email</a><a href="https://scholar.google.com/citations?user=00WQZLYAAAAJ" target="_blank" rel="noopener">Google Scholar</a><a href="https://github.com/kaslim" target="_blank" rel="noopener">GitHub</a><a href="assets/Yuxuan_Liu_CV.pdf" target="_blank" rel="noopener" data-i18n="contact.resume">Resume</a></div></div>
-    </section>
-
-    <footer><p class="ethos" data-i18n="footer.ethos">Methods that listen carefully and claims that can be tested.</p><p>© 2026 Yuxuan Liu</p></footer>
   </main>
+  <footer id="contact">
+    <div class="shell">
+      <div class="foot-main"><div>
+        <h2 data-zh="联系我">Get in touch</h2>
+        <p data-zh="预计 2027 年 3 月起可入职，正在寻找新加坡及其他地区的研究科学家与机器学习工程师岗位。">I’m looking for research scientist and machine learning engineer roles from March 2027, in Singapore and internationally.</p>
+      </div><div class="social"><a href="mailto:yuxuan.liu2204@student.xjtlu.edu.cn"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg><span data-zh="邮箱">Email</span></a><a href="https://scholar.google.com/citations?user=00WQZLYAAAAJ" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M2 9l10-5 10 5-10 5z M6 11v5q6 6 12 0v-5 M22 9v7"/></svg>Google Scholar</a><a href="https://github.com/kaslim" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="currentColor"><path d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.57.1.78-.25.78-.55v-2.2c-3.2.7-3.88-1.35-3.88-1.35-.52-1.34-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.27-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.3-.51-1.47.11-3.05 0 0 .97-.31 3.16 1.18a10.98 10.98 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.05a4.46 4.46 0 0 1 1.18 3.08c0 4.42-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.2c0 .3.2.66.79.55A11.5 11.5 0 0 0 12 .8Z"/></svg>GitHub</a></div></div>
+      <div class="foot-base"><small>© 2026 Yuxuan Liu</small><a href="#top"><span data-zh="回到顶部">Back to top</span> <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></div>
+    </div>
+  </footer>
 </body>
 </html>
