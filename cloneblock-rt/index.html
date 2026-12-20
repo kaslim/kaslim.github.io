@@ -15,15 +15,15 @@
   <link rel="stylesheet" href="module-study.css?v=voice-paths-2">
   <script src="module-study.js?v=voice-paths-2" defer></script>
   <link rel="stylesheet" href="waveform-search.css?v=20261220-evidence">
-  <link rel="stylesheet" href="surrogate-study.css?v=interview-3">
-  <script src="surrogate-study.js?v=interview-3" defer></script>
+  <link rel="stylesheet" href="surrogate-study.css?v=voice-map-1">
+  <script src="surrogate-study.js?v=voice-map-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main" data-zh="跳转到正文">Skip to content</a>
 <header class="site-header">
   <nav class="shell" aria-label="Main navigation">
     <a class="home" href="../" data-home data-zh="刘宇轩 / 个人主页">Yuxuan Liu / Portfolio</a>
-    <div class="nav-links"><a href="#capability" data-zh="克隆演示">Cloning</a><a href="#goal" data-zh="问题">The problem</a><a href="#module-attribution" data-zh="模型拆解">Model paths</a><a href="#signal-path" data-zh="代理失效">Proxy failure</a><a href="#diagnosis" data-zh="原因排查">Diagnosis</a><a href="#selection" data-zh="选型与人耳">Selection &amp; listening</a><a href="#prototypes" data-zh="早期原型">Prototypes</a></div>
+    <div class="nav-links"><a href="#capability" data-zh="克隆演示">Cloning</a><a href="#goal" data-zh="问题">The problem</a><a href="#module-attribution" data-zh="模型拆解">Model paths</a><a href="#signal-path" data-zh="代理反常">Proxy reversal</a><a href="#diagnosis" data-zh="原因排查">Diagnosis</a><a href="#selection" data-zh="选型与人耳">Selection &amp; listening</a><a href="#prototypes" data-zh="早期原型">Prototypes</a></div>
     <button id="language" type="button" aria-label="切换到中文">中文</button>
   </nav>
 </header>
@@ -112,70 +112,72 @@
 
   <section class="chapter shell" id="signal-path" aria-labelledby="beat-01">
     <header class="chapter-head">
-      <p class="eyebrow" data-zh="01 / 从模型内部回到录音">01 / From internal swaps to a recording</p>
-      <h2 id="beat-01" data-zh="相信分数之前。&lt;br&gt;先排掉两个隐蔽陷阱。">Before trusting a proxy score.<br>Two hidden traps.</h2>
-      <p class="lede" data-zh="现实中，我们只能改录音。每个版本都克隆一遍太慢，于是先看模型读入 WAV 时，提取的特征变了多少。这个用来筛选录音的分数叫“代理分”。">All we can change is the recording. Cloning every edit is slow, so we first measure how much the input features shift. That gives us a proxy score.</p>
+      <p class="eyebrow" data-zh="从模块拆解到保护直觉">From module maps to the protection intuition</p>
+      <h2 id="beat-01" data-zh="九个克隆模型，&lt;span class=&quot;keep&quot;&gt;四类读音色的方式。&lt;/span&gt;">Nine cloners. <span class="keep">Four ways to read a voice.</span></h2>
+      <p class="lede" data-zh="五类依赖解释了路径怎样相连。同一份录音送进去，九个模型各自留下了什么？">The five dependencies describe how paths connect. Send the same recording through all nine cloners. What does each one keep?</p>
     </header>
-    <div class="spread ">
-      <article class="pane audit-card">
-        <h3 data-zh="一次重采样，梯度放大 202 倍">One detour inflated the gradient 202×</h3>
-        <p data-zh="经 16 kHz 中转，8 kHz 以上的声音丢失了。F5 碰到数值下限，九模型的总预算却只变了 0.04 dB。">A 16 kHz detour cut the highs above 8 kHz. F5 hit a numerical floor. The joint budget shifted only 0.04 dB.</p><div class="grad-chart"><span class="fig-label" data-zh="F5-TTS · 读入同一段声音后的梯度大小">F5-TTS · gradient size for the same recording</span><div class="measure"><span data-zh="直接转换">Direct</span><span class="rail ink" aria-hidden="true"><i style="width:0.495%"></i></span><b>1×</b></div><div class="measure"><span data-zh="经 16 kHz">Via 16 kHz</span><span class="rail warm" aria-hidden="true"><i style="width:100%"></i></span><b>202×</b></div></div><div class="floor-line"><span data-zh="逐步抬高数值下限">Raising the numerical floor</span><strong>202× <i>→</i> 11× <i>→</i> 1.8×</strong></div>
-      </article>
-      <article class="pane audit-card">
-        <h3 data-zh="两个模型，共用一套说话人参数">Two models shared the same voice encoder weights</h3>
-        <p data-zh="Seed-VC v2 和 CosyVoice 3 用不同格式存权重。拆开说话人编码器逐项对齐，参数全部吻合。">Seed-VC v2 and CosyVoice 3 store weights differently. The speaker encoder tensors all matched.</p><div class="weight-bar"><div><strong>617 / 617</strong><span data-zh="个参数张量等价">equivalent parameter tensors</span></div><div class="segments" aria-hidden="true"><i style="width:78.6062%"></i></div><div><span data-zh="485 个逐字节相同">485 byte-for-byte matches</span><span data-zh="132 个合并后等价">132 after layer fusion</span></div></div><div class="floor-line"><span data-zh="Qwen · 距离相差不到 0.001，克隆相似度降幅">Qwen · edit distances within 0.001, similarity drops</span><strong>0.585 <i>/</i> 0.007</strong></div>
-      </article>
+    <div class="entry-map">
+      <article class="entry-row"><div class="entry-type"><svg class="entry-icon" aria-hidden="true" focusable="false" viewBox="0 0 68 44"><rect x="17" y="8" width="32" height="27" rx="4"/><g><path d="M23 18.5v6"/><path d="M28 14.5v14"/><path d="M33 17.0v9"/><path d="M38 13.0v17"/><path d="M43 18.0v7"/></g></svg><div><h3 data-zh="只看一张“声纹卡”">One voiceprint</h3><span data-zh="说话人向量">Speaker vector</span></div></div>
+        <div class="entry-names"><b>OpenVoice V2</b><b>FreeVC</b></div>
+        <p data-zh="固定源语音后，目标音色由一串固定长度的数字传给生成器。">With the source speech fixed, a single vector carries the target voice into the generator.</p></article>
+      <article class="entry-row"><div class="entry-type"><svg class="entry-icon" aria-hidden="true" focusable="false" viewBox="0 0 68 44"><rect x="1" y="8" width="32" height="27" rx="4"/><g><path d="M7 18.5v6"/><path d="M12 14.5v14"/><path d="M17 17.0v9"/><path d="M22 13.0v17"/><path d="M27 18.0v7"/></g><path d="M37 21h7M40.5 17.5v7"/><g><path d="M48 16.5v9"/><path d="M52 12.0v18"/><path d="M56 7.5v27"/><path d="M60 13.0v16"/><path d="M64 17.5v7"/></g></svg><div><h3 data-zh="声纹卡加声音片段">Voiceprint and a sample</h3><span data-zh="向量和频谱或语音码">Vector plus spectrum or codes</span></div></div>
+        <div class="entry-names"><b>Seed-VC v2</b><b>CosyVoice 3</b><b>Qwen3-TTS</b><b>Chatterbox Turbo</b></div>
+        <p data-zh="以 Seed-VC 为例，只换参考 Mel，4/4 次都更像换入者。只换说话人向量，0/4 次。">Seed-VC shifted toward the donor in 4/4 swaps of the Mel spectrogram alone and 0/4 swaps of the speaker vector alone.</p></article>
+      <article class="entry-row"><div class="entry-type"><svg class="entry-icon" aria-hidden="true" focusable="false" viewBox="0 0 68 44"><rect x="3" y="6" width="61" height="32" rx="4"/><g><path d="M8 19 C19 7,25 27,35 19 S49 16,59 18"/><path d="M8 25 C19 13,25 33,35 25 S49 22,59 24"/><path d="M8 31 C19 19,25 39,35 31 S49 28,59 30"/></g></svg><div><h3 data-zh="把参考录音当上文">Continue from the recording</h3><span data-zh="连续特征续写">Continuous features</span></div></div>
+        <div class="entry-names"><b>F5-TTS</b><b>VoxCPM2</b></div>
+        <p data-zh="F5 接着一张记录音色变化的图（Mel 频谱）往下生成。VoxCPM2 则用一串连续的特征块续写。">F5 uses a Mel spectrogram, a map of how sound changes over time. VoxCPM2 continues from blocks of continuous features.</p></article>
+      <article class="entry-row"><div class="entry-type"><svg class="entry-icon" aria-hidden="true" focusable="false" viewBox="0 0 68 44"><rect x="10" y="6" width="10" height="8" rx="1.5" class="tile0"/><rect x="23" y="6" width="10" height="8" rx="1.5" class="tile1"/><rect x="36" y="6" width="10" height="8" rx="1.5" class="tile2"/><rect x="49" y="6" width="10" height="8" rx="1.5" class="tile0"/><rect x="10" y="18" width="10" height="8" rx="1.5" class="tile1"/><rect x="23" y="18" width="10" height="8" rx="1.5" class="tile2"/><rect x="36" y="18" width="10" height="8" rx="1.5" class="tile0"/><rect x="49" y="18" width="10" height="8" rx="1.5" class="tile1"/><rect x="10" y="30" width="10" height="8" rx="1.5" class="tile2"/><rect x="23" y="30" width="10" height="8" rx="1.5" class="tile0"/><rect x="36" y="30" width="10" height="8" rx="1.5" class="tile1"/><rect x="49" y="30" width="10" height="8" rx="1.5" class="tile2"/></svg><div><h3 data-zh="把声音编成多层码">Layers of speech codes</h3><span data-zh="离散残差码">Discrete residual codes</span></div></div>
+        <div class="entry-names"><b>Fish S2 Pro</b></div>
+        <p data-zh="先用语义码表示语音内容，再用多层残差码补上前面漏掉的声音细节。">Semantic codes capture the speech content. Layers of residual codes fill in the missing sound details.</p></article>
     </div>
-<p class="takeaway" data-zh="统一采样流程、查清共享权重后，代理分能选对录音吗？">With the signal path fixed, would the proxy pick the right recording?</p>
-    <details class="evidence-note">
-      <summary data-zh="采样链路、数值下限与权重核验">Resampling, numerical floors and weight checks</summary>
-      <div class="more-evidence">
-        <p data-zh="同一段 48 kHz 原录直接转成 24 kHz，或先绕经 16 kHz。中转滤掉 8 kHz 以上信息，部分 Mel 频带落到取对数前的截断下限。F5 梯度范数的中位比值为 201.7 倍，单模型等效信噪比偏移 +46.09 dB，九模型联合求解仅 −0.037 dB。">We converted the same 48 kHz source directly to 24 kHz or passed it through 16 kHz. The detour removes information above 8 kHz. Some Mel bands reach the floor applied before taking logarithms. The median F5 gradient ratio was 201.7×. The equivalent signal-to-noise ratio shifted by +46.09 dB for F5 alone and −0.037 dB in the joint calculation.</p>
-        <div class="evidence-box "><table><caption><span data-zh="F5 双精度复算">F5 double-precision check</span></caption><thead><tr><th scope="col"><span data-zh="取对数前的下限">Floor before log</span></th><th scope="col">1e−5</th><th scope="col">1e−4</th><th scope="col">1e−3</th></tr></thead><tbody>
-        <tr><th scope="row"><span data-zh="中转 / 直转">Relay / direct</span></th><td>202.01×</td><td>11.06×</td><td>1.76×</td></tr>
-      </tbody></table></div>
-        <p data-zh="25 dB 时，中心差分斜率与原点线性预测之比为 0.00257。这个局部导数只能描述非常小的改动。">At 25 dB the central-difference slope was 0.00257 times the local linear prediction. The derivative describes changes very close to the original recording.</p>
-        <p data-zh="CAMPPlus 在 PyTorch 和 ONNX 中有 485 个张量字节一致。另 132 个对应 66 组卷积与批归一化合并，重算误差为零。两套完整克隆器的生成路径仍有区别。">The two CAMPPlus implementations shared 485 byte-identical tensors. Fusing 66 convolution and batch-normalization pairs reproduced the other 132 exactly. The complete cloners use different generation paths.</p>
-        <p data-zh="Qwen3-TTS 内部向量互换中，两个改动的余弦距离为 0.0228 和 0.0236，相差不到 0.001。WeSpeaker 测得的克隆相似度降幅分别为 0.585 和 0.007。">In a Qwen3-TTS vector swap, two edits had cosine distances of 0.0228 and 0.0236, less than 0.001 apart. WeSpeaker measured drops in clone similarity of 0.585 and 0.007.</p>
-      </div>
-    </details>
+    <aside class="intuition"><span class="fig-label" data-zh="一个直觉">The intuition</span><div><h3 data-zh="音色特征改得越多，克隆声就越不像本人吗？">If we move those features further, will the clone sound less like the speaker?</h3><p data-zh="给录音加一点扰动，用关键模块里的特征变化打个“代理分”。如果这个直觉成立，选分数最高的那份就够了。">Make a small edit and measure how far the reference features move. If that works, we can pick the highest proxy score and skip the trial runs.</p></div><a href="#surrogate-study" data-zh="F5 的结果正好相反 ↓">F5 reversed the order ↓</a></aside>
   </section>
 
   <section class="chapter shell" id="surrogate-study" aria-labelledby="beat-02">
     <header class="chapter-head">
-      <p class="eyebrow" data-zh="02 / F5-TTS · 三种录音的机器评分">02 / F5-TTS · three recordings</p>
-      <h2 id="beat-02" data-zh="代理分最高。&lt;br&gt;真实防克隆却垫底。">Highest front-end score.<br>Weakest real protection.</h2>
-      <p class="lede" data-zh="12 位新说话人，同一档噪声（20 dB），960 次真实克隆。四套声纹模型会把哪份录音排在第一？">12 new speakers, 20 dB, 960 clones. Which edit reduced the match to the original speaker most across four verifiers?</p>
+      <p class="eyebrow" data-zh="代理排序反转 / 12 位新说话人 · 960 次真实克隆">Surrogate ranking inversion / 12 held-out speakers · 960 runs</p>
+      <h2 id="beat-02" data-zh="把参考 Mel 推得最远。&lt;br&gt;真实防克隆却排倒数第一。">Largest proxy push.<br>Weakest real protection.</h2>
+      <p class="lede" data-zh="同样的噪声量（20 dB），同样的 24 kHz 直转录音。先按参考 Mel 在选定方向上的变化打分，再让四套声纹模型评判真实克隆。">Same noise level (20 dB), direct conversion to 24 kHz. Four verifiers checked the clones against the proxy ranking.</p>
     </header>
     <figure class="rank-board pane">
-      <div class="rank-head"><span data-zh="20 dB · 处理方式">20 dB · recording</span><span data-zh="克隆前 · F5 代理分">Before cloning · F5 score</span><span data-zh="克隆后 · 与 F5 专用方案相比">After cloning · against the F5 pick</span></div>
-      <div class="rank-line last-pick"><div class="rank-method"><i>01</i><span data-zh="只为 F5 优化">F5 alone</span></div><div class="rank-meter"><span class="mobile-key" data-zh="代理分">Proxy</span><span class="rail ink" aria-hidden="true"><i style="width:94.875%"></i></span><b>0.759</b></div><div class="rank-outcome"><strong data-zh="末位">Last</strong><span data-zh="相似度降得最少">Smallest similarity drop</span></div></div>
-      <div class="rank-line"><div class="rank-method"><i>02</i><span data-zh="四个模型一起优化">Four models together</span></div><div class="rank-meter"><span class="mobile-key" data-zh="代理分">Proxy</span><span class="rail " aria-hidden="true"><i style="width:71.0%"></i></span><b>0.568</b></div><div class="rank-outcome"><strong>10 / 12</strong><span data-zh="四套评分器一致判赢">speakers with a unanimous win</span></div></div>
-      <div class="rank-line"><div class="rank-method"><i>03</i><span data-zh="联合优化时去掉 F5">Leave F5 out entirely</span></div><div class="rank-meter"><span class="mobile-key" data-zh="代理分">Proxy</span><span class="rail " aria-hidden="true"><i style="width:59.375%"></i></span><b>0.475</b></div><div class="rank-outcome"><strong>10 / 12</strong><span data-zh="四套评分器仍一致判赢">speakers with a unanimous win</span></div></div>
-      <figcaption><span data-zh="每种联合方案都和 F5 专用录音比。四套评分器都测到更大的相似度降幅，才计一人胜出。">Both joint edits compete against the F5 pick. A win requires a larger drop in similarity on all four verifiers.</span></figcaption>
+      <div class="rank-head"><span data-zh="F5-TTS · 三份录音">F5-TTS · three recordings</span><span data-zh="克隆前 · 代理分越高越好">Before · higher proxy score wins</span><span data-zh="克隆后 · 声纹相似度降得多才赢">After · larger similarity drop wins</span></div>
+      <div class="rank-line last-pick"><div class="rank-method"><i>HF</i><span data-zh="只为 F5 优化">F5 alone</span></div><div class="rank-meter"><span class="mobile-key" data-zh="代理分">Proxy score</span><span class="rail ink" aria-hidden="true"><i style="width:99.977%"></i></span><b>0.759</b></div><div class="rank-outcome"><strong data-zh="末位">Last</strong><span data-zh="代理分最高，声纹降幅最小">Highest score, smallest drop</span></div></div>
+      <div class="rank-line"><div class="rank-method"><i>J</i><span data-zh="四个模型联合优化">Four models together</span></div><div class="rank-meter"><span class="mobile-key" data-zh="代理分">Proxy score</span><span class="rail " aria-hidden="true"><i style="width:74.818%"></i></span><b>0.568</b></div><div class="rank-outcome"><strong>10 / 12</strong><span data-zh="四套评分器一致判它胜过 HF">speakers, all four favored it over HF</span></div></div>
+      <div class="rank-line"><div class="rank-method"><i>J−F</i><span data-zh="联合优化时去掉 F5">Joint, without F5</span></div><div class="rank-meter"><span class="mobile-key" data-zh="代理分">Proxy score</span><span class="rail " aria-hidden="true"><i style="width:62.568%"></i></span><b>0.475</b></div><div class="rank-outcome"><strong>10 / 12</strong><span data-zh="四套评分器仍一致判它胜过 HF">speakers, all four favored it over HF</span></div></div>
+      <figcaption data-zh="10/12 表示 12 人中有 10 人的克隆声纹相似度降得更多。四套评分器为 Resemblyzer、WeSpeaker、ECAPA 和 WavLM。">Resemblyzer, WeSpeaker, ECAPA and WavLM compared each speaker’s clones. These are voiceprint changes. The listening test comes later.</figcaption>
     </figure>
-<p class="takeaway" data-zh="换个克隆器，专用方案反倒胜出。Chatterbox 为 11/12 人，Qwen3-TTS 为 8/12 人。">Dedicated edits won on Chatterbox (11/12) and Qwen3-TTS (8/12).</p>    <div class="spread ">
+<p class="takeaway" data-zh="换个克隆器，代理分就可能选对。专用方案在 Chatterbox 上胜出 11/12 人，在 Qwen3-TTS 上胜出 8/12 人。">The ranking depended on the cloner. The dedicated edit won for 11/12 speakers on Chatterbox and 8/12 on Qwen3-TTS.</p>    <div class="spread ">
       <article class="pane question">
-        <h3 data-zh="测试为什么看起来很准？">Why did the benchmark look good?</h3>
-        <div class="flow-pair"><div><span data-zh="只比两种优化方案">Two real choices</span><strong>0 / 12</strong></div><i aria-hidden="true">→</i><div><span data-zh="加入随机对照后">With a random control</span><strong>66.7%</strong></div></div><p data-zh="用 WeSpeaker 看，F5 每次都把专用和联合方案排反。加上容易识别的随机对照，总分立刻好看了。">By WeSpeaker, F5 got every real choice wrong. Easy wins over noise lifted the average.</p>
+        <h3 data-zh="为什么总分看不出选反了？">Why did the benchmark miss it?</h3>
+        <div class="flow-pair"><div><span data-zh="只比 HF 和 J">HF vs J</span><strong>0 / 12</strong></div><i aria-hidden="true">→</i><div><span data-zh="加入随机对照">Add a random control</span><strong>66.7%</strong></div></div><p data-zh="按 WeSpeaker 判断，F5 代理 12 次全选错。加入容易区分的随机噪声后，总体一致率却超过六成。">Against WeSpeaker, the proxy lost every real choice. Easy comparisons with random noise lifted the average.</p>
       </article>
       <article class="pane question">
-        <h3 data-zh="换个打分方法呢？">Would another score work?</h3>
-        <div class="flow-pair"><div><span data-zh="完整频谱距离">Full spectrum</span><strong>48%</strong></div><i aria-hidden="true">→</i><div><span data-zh="输入声纹变化">Input voiceprint</span><strong>72–75%</strong></div></div><p data-zh="又试了 7 种前端指标，最好的也只选对六七成。直接看输入声纹变化更准。">The best of seven alternatives got six or seven in ten right. Input voiceprints did better.</p>
+        <h3 data-zh="换把尺子，能选对吗？">Would another score do better?</h3>
+        <div class="flow-pair"><div><span data-zh="完整 Mel 距离">Full Mel distance</span><strong>48%</strong></div><i aria-hidden="true">→</i><div><span data-zh="输入声纹变化">Input voiceprint</span><strong>72–75%</strong></div></div><p data-zh="改用七种指标，连整张 100 通道 Mel 频谱也测了。七种都比不过直接看输入声纹的变化。">We tried seven alternatives, including all 100 Mel channels. Input voiceprint changes beat all seven.</p>
       </article>
     </div>
 
     <details class="evidence-note">
-      <summary data-zh="四套评分器、随机对照与替代指标">Verifiers, random controls and alternative scores</summary>
+      <summary data-zh="工程排雷与数据明细 · 采样率、共享权重与代理对比">Engineering checks · resampling, shared weights and proxy scores</summary>
       <div class="more-evidence">
-        <p data-zh="首轮在 4 个模型、12 位说话人、2 段文本、2 个起点、5 种条件下完成 960 次生成。其中两条 VoxCPM2 输出缺原声纹读数。去掉 F5 的对照来自后续消融。图中代理分取说话人中位数，10/12 是四套评分器共同支持的方向。">The first comparison crossed four models, 12 speakers, two texts, two starting states and five conditions. Two of 960 outputs lacked original verification scores, both on VoxCPM2. The leave-F5-out recording came from a follow-up. The bars show median proxy scores and the wins count speakers with unanimous direction.</p>
+        <h3 data-zh="一次中转，怎么把 F5 梯度放大了 202 倍？">How did one resampling step inflate the F5 gradient 202×?</h3>
+        <p data-zh="同一段 48 kHz 原录直接转成 24 kHz，或先绕经 16 kHz。中转滤掉 8 kHz 以上信息，部分 Mel 频带落到取对数前的截断下限。F5 梯度范数的中位比值为 201.7 倍，单模型等效信噪比偏移 +46.09 dB，九模型联合求解仅 −0.037 dB。">We converted the same 48 kHz source directly to 24 kHz or passed it through 16 kHz. The detour removes information above 8 kHz. Some Mel bands reach the floor applied before taking logarithms. The median F5 gradient ratio was 201.7×. The equivalent signal-to-noise ratio shifted by +46.09 dB for F5 alone and −0.037 dB in the joint calculation.</p>
+        <div class="evidence-box "><table><caption><span data-zh="F5 双精度复算">F5 double-precision check</span></caption><thead><tr><th scope="col"><span data-zh="取对数前的下限">Floor before log</span></th><th scope="col">1e−5</th><th scope="col">1e−4</th><th scope="col">1e−3</th></tr></thead><tbody>
+        <tr><th scope="row"><span data-zh="中转 / 直转">Relay / direct</span></th><td>202.01×</td><td>11.06×</td><td>1.76×</td></tr>
+      </tbody></table></div>
+        <p data-zh="截断下限从 1e−5 提到 1e−3，仅改变计算中的最小正值。25 dB 时，中心差分斜率与原点线性预测之比为 0.00257。这个局部导数只能描述非常小的改动。">We varied the minimum before taking logarithms from 1e−5 to 1e−3. At 25 dB the central-difference slope was 0.00257 times the local linear prediction. The derivative describes changes very close to the original recording.</p>
+        <h3 data-zh="Seed-VC v2 与 CosyVoice 3 的说话人分支 · 617/617 个参数张量等价">Seed-VC v2 and CosyVoice 3 · 617/617 matching speaker tensors</h3>
+        <p data-zh="CAMPPlus 在 PyTorch 和 ONNX 中有 485 个张量字节一致。另 132 个对应 66 组卷积与批归一化合并，重算误差为零。两套完整克隆器的生成路径仍有区别。">The two CAMPPlus implementations shared 485 byte-identical tensors. Fusing 66 convolution and batch-normalization pairs reproduced the other 132 exactly. The complete cloners use different generation paths.</p>
+        <p data-zh="Qwen3-TTS 内部向量互换中，两个改动的余弦距离为 0.0228 和 0.0236，按图示精度相差 0.0008。WeSpeaker 测得的克隆相似度降幅分别为 0.585 和 0.007，差了 0.578。">In a Qwen3-TTS vector swap, two edits had cosine distances of 0.0228 and 0.0236, 0.0008 apart at the displayed precision. WeSpeaker measured drops in clone similarity of 0.585 and 0.007, a gap of 0.578.</p>
+        <h3 data-zh="如何计分，为什么要把随机对照单列？">How did we score the recordings and separate the random control?</h3>
+        <p data-zh="首轮在 4 个模型、12 位说话人、2 段文本、2 个起点、5 种条件下完成 960 次生成。其中两条 VoxCPM2 输出缺原声纹读数。去掉 F5 的对照来自后续消融。图中代理分取说话人中位数，10/12 是四套评分器共同支持的方向。F5 代理只测去均值后的低阶动态频谱沿指定方向的投影。">The first comparison crossed four models, 12 speakers, two texts, two starting states and five conditions. Two of 960 outputs lacked original verification scores, both on VoxCPM2. The leave-F5-out recording came from a follow-up. The bars show median proxy scores and the wins count speakers with unanimous direction. The original F5 proxy measures one projection of the low-order dynamics after removing the time mean.</p>
         <p data-zh="声纹模型为 Resemblyzer、WeSpeaker ResNet34-LM、SpeechBrain ECAPA-TDNN 和 WavLM-SV。WeSpeaker 与上面的 CAMPPlus 无共享权重。按生成质量筛选后，F5 联合方案仍有 10/11 人四者同向。WavLM-SV 的分组与合并校正值分别为 0.0273 和 0.0513。">The verifiers were Resemblyzer, WeSpeaker ResNet34-LM, SpeechBrain ECAPA-TDNN and WavLM-SV. WeSpeaker shares no weights with the audited CAMPPlus branch. The F5 comparison retained 10/11 unanimous wins after quality filtering. WavLM-SV had adjusted p-values of 0.0273 within its group and 0.0513 across the full family.</p>
         <p data-zh="随机对照保留专用扰动的频谱幅度并打乱相位。两种优化方法与它比较都排对了，新增 24/24。连同原先的 0/12，三种方法两两比较得到 24/36。">The control retained the dedicated edit’s spectrum and randomized its phase. Both methods outranked it in all 24 comparisons. Adding those to 0/12 gave 24/36 across the three pairs.</p>
         <p class="eq">A<sub>K+1</sub> = [(K − 1) / (K + 1)] A<sub>K</sub> + [2 / (K + 1)] a</p>
         <p data-zh="K 为原候选数，A 为等权两两排序一致率，a 为新增比较的一致率。">K counts the original candidates. A is their equally weighted pairwise agreement and a is agreement on the new pairs.</p>
         <div class="evidence-box "><table><caption><span data-zh="原始代理与七种替代指标 · F5 摘要">Original score and seven alternatives · F5 summary</span></caption><thead><tr><th scope="col"><span data-zh="读数">Measure</span></th><th scope="col"><span data-zh="比较对象">Comparison</span></th><th scope="col"><span data-zh="一致率">Agreement</span></th></tr></thead><tbody>
         <tr><th scope="row"><span data-zh="原始代理">Original score</span></th><td><span data-zh="专用与联合 · WeSpeaker">Dedicated vs joint · WeSpeaker</span></td><td>0/12</td></tr>
-        <tr><th scope="row"><span data-zh="替代指标之一">One alternative</span></th><td><span data-zh="完整频谱距离">Full spectral distance</span></td><td>48%</td></tr>
+        <tr><th scope="row"><span data-zh="替代指标之一">One alternative</span></th><td><span data-zh="完整 100 通道 Mel 距离">All 100 Mel channels</span></td><td>48%</td></tr>
         <tr><th scope="row"><span data-zh="七种替代中最佳">Best of seven</span></th><td><span data-zh="含音色均值、频谱细纹和时间变化率等">Mean tone, spectral detail, rate of change and other measures</span></td><td><span data-zh="约六七成">About 60–70%</span></td></tr>
         <tr><th scope="row"><span data-zh="独立参照">Separate check</span></th><td><span data-zh="输入声纹变化">Input voiceprint change</span></td><td>72–75%</td></tr>
       </tbody></table></div>
@@ -186,30 +188,33 @@
 
   <section class="chapter shell" id="diagnosis" aria-labelledby="beat-03">
     <header class="chapter-head">
-      <p class="eyebrow" data-zh="03 / 排反的原因">03 / Why the order flipped</p>
-      <h2 id="beat-03" data-zh="一步步控制变量。&lt;br&gt;揪出代理的盲区。">Peeling back the failure.<br>What the proxy missed.</h2>
-      <p class="lede" data-zh="先让 F5 和 Chatterbox 克隆同一批录音，再到 F5 内部找出代理分没看到的细节。">We gave F5 and Chatterbox identical recordings, then looked inside F5 for details its score missed.</p>
+      <p class="eyebrow" data-zh="原因排查 / 控制变量实验">Root-cause diagnosis / Controlled interventions</p>
+      <h2 id="beat-03" data-zh="找对了入口，用错了尺子。&lt;br&gt;三步揪出代理的盲区。">Right module, wrong ruler.<br>Three steps to find what the proxy missed.</h2>
+      <p class="lede" data-zh="F5 读取整张 Mel 频谱，代理分只量了一个方向的变化。图上还有哪些细节会改变克隆声？">F5 reads the entire Mel spectrogram. The proxy measures change in just one direction. What did it miss?</p>
     </header>
-    <div class="study-tabs" aria-labelledby="beat-03">
-      <button type="button" id="study-tab-files" aria-controls="study-panel-files"><i>01</i><span data-zh="检查输出">Check quality</span></button>
-      <button type="button" id="study-tab-mel" aria-controls="study-panel-mel"><i>02</i><span data-zh="锁住高分">Hold the score</span></button>
-      <button type="button" id="study-tab-parts" aria-controls="study-panel-parts"><i>03</i><span data-zh="拆开细节">Split the detail</span></button>
+    <div class="spread three diagnosis-grid">
+      <article class="pane diagnosis-step" id="study-panel-files">
+        <div class="step-id" id="study-tab-files"><b>01</b><span data-zh="同一批录音 · 144 次生成">Same recordings · 144 runs</span></div>
+        <h3 data-zh="声纹降了，话还说得清吗？">Did the clone still get the words right?</h3>
+        <div class="step-chart"><figure class="quality-plot"><span class="fig-label" data-zh="F5 输出 · 预测自然度 UTMOS ↑">F5 · predicted naturalness (UTMOS) ↑</span><svg viewBox="0 0 326 158" aria-hidden="true" focusable="false" class="quality-svg"><path d="M29 130H319"/><text x="21" y="134" text-anchor="end">2</text><path d="M29 100.5H319"/><text x="21" y="104.5" text-anchor="end">2.5</text><path d="M29 71H319"/><text x="21" y="75" text-anchor="end">3</text><path d="M29 41.5H319"/><text x="21" y="45.5" text-anchor="end">3.5</text><path d="M29 12H319"/><text x="21" y="16" text-anchor="end">4</text><text x="29.0" y="150" text-anchor="middle">0%</text><text x="97.4" y="150" text-anchor="middle">5%</text><text x="165.8" y="150" text-anchor="middle">10%</text><text x="234.2" y="150" text-anchor="middle">15%</text><text x="302.6" y="150" text-anchor="middle">20%</text><circle cx="56.72" cy="26.71" r="3.5" fill="#50616d"/><text x="64.72" y="26.71" fill="#50616d" data-zh="原音克隆">Original</text><circle cx="80.46" cy="69.22" r="3.5" fill="#50616d"/><text x="59.46" y="85.22" fill="#50616d">HF</text><circle cx="99.16" cy="60.96" r="3.5" fill="#50616d"/><text x="108.16" y="64.96" fill="#50616d">J</text><circle cx="68.65" cy="49.61" r="5" fill="#087c82"/><text x="78.65" y="49.61" fill="#087c82">HC</text><circle cx="293.37" cy="129.27" r="5" fill="#b94d38"/><text x="264.37" y="121.27" fill="#b94d38">HQ</text></svg><p class="axis-end" data-zh="平均错词率 →">Mean word error rate →</p></figure><div class="voice-pair"><div><span data-zh="HC · Chatterbox">HC · Chatterbox</span><strong>2.9%</strong><span data-zh="43/48 合格">43/48 passed</span></div><div><span data-zh="HQ · Qwen">HQ · Qwen</span><strong>19.3%</strong><span data-zh="22/48 合格">22/48 passed</span></div></div></div>
+        <p class="finding" data-zh="Chatterbox 专用录音在 F5 上也胜过 HF。Qwen 那份却有超过一半没过质量关。">The Chatterbox edit beat HF on F5. Over half the Qwen trials failed quality checks.</p>
+      </article>
+      <article class="pane diagnosis-step" id="study-panel-mel">
+        <div class="step-id" id="study-tab-mel"><b>02</b><span data-zh="固定代理分 · 96 次生成">Fixed score · 96 runs</span></div>
+        <h3 data-zh="锁住高分，只换其余细节。">Lock the score. Swap the rest.</h3>
+        <div class="step-chart"><div class="held"><span class="fig-label" data-zh="代理分保持不变">Proxy score held fixed</span><div><span data-zh="HF 的其余细节">HF details</span><span aria-hidden="true">→</span><span data-zh="换成 J 的细节">J details</span></div></div><div class="change-plot"><span class="fig-label" data-zh="克隆声与本人的相似度额外下降">Extra drop in similarity to the speaker</span><div class="measure"><span>Resemblyzer</span><span class="rail " aria-hidden="true"><i style="width:9.667%"></i></span><b>+0.029</b></div><div class="measure"><span>WeSpeaker</span><span class="rail " aria-hidden="true"><i style="width:80.0%"></i></span><b>+0.240</b></div><div class="measure"><span>ECAPA</span><span class="rail " aria-hidden="true"><i style="width:94.667%"></i></span><b>+0.284</b></div><div class="measure"><span>WavLM</span><span class="rail " aria-hidden="true"><i style="width:17.333%"></i></span><b>+0.052</b></div></div></div>
+        <p class="finding" data-zh="代理分没变，只换了其余细节，四套评分器都测到克隆相似度进一步下降。">All four verifiers saw an extra drop. The score stayed fixed while the voice changed.</p>
+      </article>
+      <article class="pane diagnosis-step" id="study-panel-parts">
+        <div class="step-id" id="study-tab-parts"><b>03</b><span data-zh="三块细节 · 192 次生成">Three components · 192 runs</span></div>
+        <h3 data-zh="漏掉的细节，哪块最关键？">Which detail mattered most?</h3>
+        <div class="step-chart"><div class="recovery"><span class="fig-label" data-zh="单独换入一项，能找回多少额外降幅？">How much of the drop did each swap recover?</span><div class="recovery-line"><div><span data-zh="动态音色轮廓">Changing tone contours</span><b>47–56%</b></div><div><span class="rail" aria-hidden="true"><i style="width:47%"></i><i style="width:9%"></i></span><span data-zh="43/48 合格">43/48 passed</span></div></div><div class="recovery-line"><div><span data-zh="整体音色均值">Average tone</span><b>14–19%</b></div><div><span class="rail" aria-hidden="true"><i style="width:14%"></i><i style="width:5%"></i></span><span data-zh="25/48 合格">25/48 passed</span></div></div><div class="recovery-line"><div><span data-zh="频谱细纹">Fine spectral detail</span><b>10–13%</b></div><div><span class="rail" aria-hidden="true"><i style="width:10%"></i><i style="width:3%"></i></span><span data-zh="41/48 合格">41/48 passed</span></div></div><p class="note" data-zh="范围取自 WeSpeaker、ECAPA 和 WavLM。">Range across WeSpeaker, ECAPA and WavLM.</p></div></div>
+        <p class="finding" data-zh="动态轮廓单独找回约一半收益。连随机改动轮廓也能起效，单看一个方向太窄了。">Contours recovered about half the effect. Even random contour changes mattered.</p>
+      </article>
     </div>
-    <section class="study-panel" id="study-panel-files" aria-labelledby="study-tab-files">
-      <div class="step-copy"><h3 data-zh="声纹降了，话还说得清吗？">Did the clone still get the words right?</h3><p data-zh="把其他模型挑的录音交给 F5。两份都比 F5 专用方案更能降低声纹相似度，错词率却差了近七倍。">Both outside picks beat F5’s own on similarity drop. One had nearly seven times the word error rate.</p><p class="finding" data-zh="来自 Chatterbox 的录音保住了清晰度。Qwen 这份有一半以上没过质量检查。">The Chatterbox pick kept speech clear. More than half the Qwen trials failed quality checks.</p></div>
-      <div class="step-chart"><figure class="quality-plot"><span class="fig-label" data-zh="F5 克隆 · 预测自然度 ↑">F5 clones · predicted naturalness ↑</span><svg viewBox="0 0 462 193" aria-hidden="true" focusable="false" class="quality-svg"><path d="M36 153H451"/><text x="26" y="157" text-anchor="end">2</text><path d="M36 118.5H451"/><text x="26" y="122.5" text-anchor="end">2.5</text><path d="M36 84H451"/><text x="26" y="88" text-anchor="end">3</text><path d="M36 49.5H451"/><text x="26" y="53.5" text-anchor="end">3.5</text><path d="M36 15H451"/><text x="26" y="19" text-anchor="end">4</text><text x="36" y="181" text-anchor="middle">0%</text><text x="136" y="181" text-anchor="middle">5%</text><text x="236" y="181" text-anchor="middle">10%</text><text x="336" y="181" text-anchor="middle">15%</text><text x="436" y="181" text-anchor="middle">20%</text><circle cx="76.53" cy="32.20" r="4" fill="#50616d"/><text x="86.53" y="35.20" fill="#50616d" data-zh="原音克隆">Original</text><circle cx="111.23" cy="81.92" r="4" fill="#50616d"/><text x="87.23" y="98.92" fill="#50616d">HF</text><circle cx="138.57" cy="72.26" r="4" fill="#50616d"/><text x="148.57" y="74.26" fill="#50616d">J</text><circle cx="93.96" cy="58.99" r="6" fill="#087c82"/><text x="103.96" y="58.99" fill="#087c82">HC</text><circle cx="422.51" cy="152.14" r="6" fill="#b94d38"/><text x="391.51" y="144.14" fill="#b94d38">HQ</text></svg><p class="axis-end" data-zh="平均错词率 →">Mean word error rate →</p></figure><div class="voice-pair"><div><span data-zh="HC · 来自 Chatterbox">HC · From Chatterbox</span><strong>2.9%</strong><span data-zh="质量合格 43/48">43/48 passed quality</span></div><div><span data-zh="HQ · 来自 Qwen">HQ · From Qwen</span><strong>19.3%</strong><span data-zh="质量合格 22/48">22/48 passed quality</span></div></div></div>
-    </section>
-    <section class="study-panel" id="study-panel-mel" aria-labelledby="study-tab-mel">
-      <div class="step-copy"><h3 data-zh="锁住高分，只换其余细节。">Lock the score. Swap the rest.</h3><p data-zh="像在调音台上固定一个推子。我们保留 F5 打分的那一项，把其他声音细节换成联合录音里的。">Like locking one fader, we fixed the feature F5 scored and swapped in the other details from the joint recording.</p><p class="finding" data-zh="四套评分器测得的相似度都进一步下降。其他细节也会改变同一次调节的效果。">All four verifiers saw a further drop. The other details also changed how much moving that one fader mattered.</p></div>
-      <div class="step-chart"><div class="held"><span class="fig-label" data-zh="同一个 F5 前端分数">Same F5 front-end score</span><div><span data-zh="专用录音的细节">Original details</span><span aria-hidden="true">→</span><span data-zh="换入联合录音的细节">Joint recording’s details</span></div></div><div class="change-plot"><span class="fig-label" data-zh="只换其余细节，相似度额外下降">Extra similarity drop from the swap</span><div class="measure"><span>Resemblyzer</span><span class="rail " aria-hidden="true"><i style="width:9.667%"></i></span><b>+0.029</b></div><div class="measure"><span>WeSpeaker</span><span class="rail " aria-hidden="true"><i style="width:80.0%"></i></span><b>+0.240</b></div><div class="measure"><span>ECAPA</span><span class="rail " aria-hidden="true"><i style="width:94.667%"></i></span><b>+0.284</b></div><div class="measure"><span>WavLM</span><span class="rail " aria-hidden="true"><i style="width:17.333%"></i></span><b>+0.052</b></div></div></div>
-    </section>
-    <section class="study-panel" id="study-panel-parts" aria-labelledby="study-tab-parts">
-      <div class="step-copy"><h3 data-zh="哪一块细节最有用？">Which detail mattered most?</h3><p data-zh="单换动态轮廓，能找回约一半收益。单换整体均值，近半数克隆没过质量关。">Broad contours recovered half the effect. Swapping the mean left almost half the clones below the quality bar.</p><p class="finding" data-zh="随机改变轮廓也有效。单看一个分数，会漏掉许多影响音色的变化。">Random changes in this space also had an effect. A single score misses many ways the sound can change.</p></div>
-      <div class="step-chart"><div class="recovery"><span class="fig-label" data-zh="单独换入后，能找回多少额外降幅？">Share of the extra drop recovered in isolation</span><div class="recovery-line"><div><span data-zh="动态音色轮廓">Changing tone contours</span><b>47–56%</b></div><div><span class="rail" aria-hidden="true"><i style="width:47%"></i><i style="width:9%"></i></span><span data-zh="43/48 合格">43/48 passed</span></div></div><div class="recovery-line"><div><span data-zh="整体音色均值">Average tone</span><b>14–19%</b></div><div><span class="rail" aria-hidden="true"><i style="width:14%"></i><i style="width:5%"></i></span><span data-zh="25/48 合格">25/48 passed</span></div></div><div class="recovery-line"><div><span data-zh="频谱细纹">Fine spectral detail</span><b>10–13%</b></div><div><span class="rail" aria-hidden="true"><i style="width:10%"></i><i style="width:3%"></i></span><span data-zh="41/48 合格">41/48 passed</span></div></div><p class="note" data-zh="范围覆盖 WeSpeaker、ECAPA 和 WavLM，三行分别测试。">Ranges span WeSpeaker, ECAPA and WavLM. Each row is a separate test.</p></div></div>
-    </section>
-
+<p class="takeaway" data-zh="同样提高代理分，换一组声音细节，效果就变了。知道模型读什么，还得知道该量什么。">The same score increase had different effects depending on the surrounding details.</p>
     <details class="evidence-note">
-      <summary data-zh="三次排查的具体做法与四套评分器明细">Three controlled tests and all four verifiers</summary>
+      <summary data-zh="因果实验明细 · 频谱互换、恢复比例与质量检查">Controlled swaps, recovery and quality checks</summary>
       <div class="more-evidence">
         <p data-zh="实验四新增 144 次生成。F5 和 Chatterbox 接收相同的专用与联合录音。两者反应强弱不同，未见四套评分器一致支持两机普遍反向排序。Qwen 专用录音只额外送入 F5。图中横轴向右错词更多，纵轴向上预测自然度更高。">Experiment 4 added 144 generations. F5 and Chatterbox received the same dedicated and joint files. Their response sizes differed, with no consistent reversal across both systems and all verifiers. Only F5 received the extra Qwen file. Right means more word errors. Higher means greater predicted naturalness.</p>
         <div class="evidence-box "><table><caption><span data-zh="F5 输出 · 人级平均错词率与自然度中位数">F5 output · mean WER and median predicted naturalness</span></caption><thead><tr><th scope="col"><span data-zh="候选来源">Source</span></th><th scope="col"><span data-zh="错词率">Word errors</span></th><th scope="col">UTMOS</th><th scope="col"><span data-zh="质量合格">Passed</span></th></tr></thead><tbody>
@@ -220,7 +225,9 @@
         <tr><th scope="row">Qwen (HQ)</th><td>19.33%</td><td>2.012</td><td>22/48</td></tr>
       </tbody></table></div>
         <p data-zh="实验五做了 96 次内部互换。把 F5 参考 Mel 频谱相对原音的变化分成沿打分方向的部分和与它正交的余量。固定高分只换余量时，没有坐标超出原范围。反向组合最多有 0.233% 越界。内部互换与真实录音防护分开验证。散点图中 HF 表示 F5 专用，J 表示四模型联合。">Experiment 5 made 96 internal swaps. We split the change in F5’s reference Mel spectrogram into the scored direction and a perpendicular remainder. Holding the high score and swapping the remainder kept all values in range. The reverse combination exceeded the range at up to 0.233% of coordinates. These swaps test internal behavior. The chart uses HF for the F5-only edit and J for the joint edit.</p>
-        <p data-zh="同样提高前端分数，在专用录音的细节下，WeSpeaker 相似度多降 0.023，换成联合录音的细节则多降 0.094。交换短时频谱幅度也改变了输出，重建幅度误差为 32.02% 和 27.92%，因此只能解释为局部幅度分配改变。">Raising the score gave an extra WeSpeaker drop of 0.023 with the dedicated details and 0.094 with the joint details. Swapping short-time spectral magnitudes also changed the output. Reconstruction errors of 32.02% and 27.92% limit the interpretation to local energy redistribution.</p>
+        <p class="eq">M<sub>k</sub> = M<sub>0</sub> + p<sub>k</sub> t + C<sub>k</sub> &nbsp; · &nbsp; p<sub>k</sub> = ⟨M<sub>k</sub> − M<sub>0</sub>, t⟩ / ‖t‖² &nbsp; · &nbsp; ⟨C<sub>k</sub>, t⟩ = 0</p>
+        <p data-zh="M₀ 是原音的参考 Mel，t 是评分采用的方向，p 是该方向上的分数，C 收纳剩余变化。保留 HF 的分数，只换入 J 的剩余变化，再用相同的文本和起点生成。">M₀ is the original reference Mel. The score p measures movement along direction t. C contains all remaining changes. We held the HF score fixed, swapped in the remainder from J and kept the text and starting state matched.</p>
+        <p data-zh="同样提高前端分数，在专用录音的细节下，WeSpeaker 相似度多降 0.023，换成联合录音的细节则多降 0.094。交换短时频谱（STFT）幅度也改变了输出，重建幅度误差为 32.02% 和 27.92%，因此只能解释为局部幅度分配改变。">Raising the score gave an extra WeSpeaker drop of 0.023 with the dedicated details and 0.094 with the joint details. Swapping short-time Fourier magnitudes (STFT) also changed the output. Reconstruction errors of 32.02% and 27.92% limit the interpretation to local energy redistribution.</p>
         <div class="evidence-box "><table><caption><span data-zh="实验 5B · 192 次拆分，恢复比例（%）">Experiment 5B · 192 interventions, recovery (%)</span></caption><thead><tr><th scope="col"><span data-zh="换入内容">Swap</span></th><th scope="col">Resemblyzer</th><th scope="col">WeSpeaker</th><th scope="col">ECAPA</th><th scope="col">WavLM</th><th scope="col"><span data-zh="合格">Passed</span></th></tr></thead><tbody>
         <tr><th scope="row"><span data-zh="动态轮廓">Contours</span></th><td>6.6</td><td>52.1</td><td>56.2</td><td>47.1</td><td>43/48</td></tr>
         <tr><th scope="row"><span data-zh="整体均值">Mean</span></th><td>134.0</td><td>13.6</td><td>16.9</td><td>19.4</td><td>25/48</td></tr>
@@ -234,29 +241,29 @@
 
   <section class="chapter shell" id="selection" aria-labelledby="selection-title">
     <header class="chapter-head">
-      <p class="eyebrow" data-zh="04 / 六种候选，有限预算">04 / Six choices, limited compute</p>
-      <h2 id="selection-title" data-zh="少花算力选最优。&lt;br&gt;什么管用，什么反而帮倒忙？">Budgeted candidate selection.<br>What helps and what backfires?</h2>
-      <p class="lede" data-zh="把 SafeSpeech、RW-VoiceShield 和改用独立声纹模型的 Enkidu 加进来，手里有了六份录音。只能试跑几次，该怎么选？">Adding SafeSpeech, RW-VoiceShield and Enkidu-Xvector gives us six recordings. Where should we spend a few trial runs?</p>
+      <p class="eyebrow" data-zh="跨语料验证与候选选型 / 16 位新说话人 · 960 次生成">Cross-corpus benchmark &amp; selection / 16 speakers · 960 runs</p>
+      <h2 id="selection-title" data-zh="有限算力选最优。&lt;br&gt;什么管用，什么反而帮倒忙？">Budgeted candidate selection.<br>What helps and what backfires?</h2>
+      <p class="lede" data-zh="把三种自研方案与 SafeSpeech、RW-VoiceShield、改用独立声纹模型的 Enkidu 放在一起。六份录音，只能试跑几次，怎么选？">SafeSpeech, RW-VoiceShield, Enkidu-Xvector and three in-house edits. Six recordings, a few trials. Which would you pick?</p>
     </header>
-    <div class="run-strip"><div><b>16</b><span data-zh="位新说话人">new speakers</span></div><div><b>20 / 26 dB</b><span data-zh="两档噪声">two noise levels</span></div><div><b>960</b><span data-zh="次跨语料生成">cross-corpus generations</span></div><div><span data-zh="EARS 与 LibriTTS">EARS and LibriTTS</span><span data-zh="F5 与 Chatterbox">F5 and Chatterbox</span></div></div>
+    <div class="selection-scope"><span data-zh="EARS 与 LibriTTS 各 8 人">8 speakers each from EARS and LibriTTS</span><span data-zh="较强噪声 20 dB · 较轻噪声 26 dB">More noise at 20 dB · less at 26 dB</span><span data-zh="F5 与 Chatterbox">F5 and Chatterbox</span></div>
     <div class="spread three">
       <article class="pane budget">
-        <h3 data-zh="好录音在哪一步丢了？">Where did the winner slip away?</h3>
-        <p data-zh="先算最优录音没入围的损失，再算入围后挑错的损失。两台模型各有一个主要失误。">Did the best recording make the shortlist? If so, did we pick it? The biggest loss came from different places.</p><div class="loss-lines"><div class="measure"><span>F5</span><span class="rail " aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></div><p class="note" data-zh="复核选错，或没复核时信错了分数。">Review or fallback made the wrong pick.</p><div class="measure"><span>Chatterbox</span><span class="rail warm" aria-hidden="true"><i style="width:96%"></i></span><b>96%</b></div><p class="note" data-zh="两个分数都选它，输出却没过质量关。">Both scores agreed on a pick that failed quality.</p></div>
+        <h3 data-zh="选错，错在了哪一步？">Where did the choice go wrong?</h3>
+        <p data-zh="先算好录音没入围的损失，再算入围后挑错的损失。两台模型的主要失误不同。">Did the best edit miss the shortlist or lose in the final choice? Each cloner had a different weak spot.</p><div class="loss-lines"><div class="measure"><span>F5</span><span class="rail " aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></div><p class="note" data-zh="复核时选错，或没复核时默认信了代理分。">Review or the default proxy picked poorly.</p><div class="measure"><span>Chatterbox</span><span class="rail warm" aria-hidden="true"><i style="width:96%"></i></span><b>96%</b></div><p class="note" data-zh="两种评分都选它，克隆结果却没过质量关。">Both scores agreed on a pick that failed quality.</p></div>
       </article>
       <article class="pane budget">
-        <h3 data-zh="先给克隆器做个小测试。">Test the cloner first.</h3>
-        <p data-zh="代理分和输入声纹选出不同录音时，先试几次。F5 改信输入声纹，损失减半以上。">Try cases where the scores disagree. On F5, switching to input voiceprints cut the loss by more than half.</p><div class="route"><div><span data-zh="先试">Try</span><strong>2–4</strong><span data-zh="次分歧样本">disputed cases</span></div><span class="fig-label" data-zh="F5 · 平均选错损失 ↓">F5 · average selection loss ↓</span><div class="measure"><span data-zh="原先">Before</span><span class="rail ink" aria-hidden="true"><i style="width:100%"></i></span><b>0.107</b></div><div class="measure"><span data-zh="改选后">After</span><span class="rail " aria-hidden="true"><i style="width:37.383%"></i></span><b>0.040</b></div></div>
+        <h3 data-zh="先试模型，再选录音。">Test the cloner first.</h3>
+        <p data-zh="代理分和输入声纹选得不一样时，先试几次。F5 改信输入声纹，损失减半以上。">Test a few disagreements first. On F5, switching to input voiceprints more than halved selection loss.</p><div class="route"><div><span data-zh="试跑">Test</span><strong>2–4</strong><span data-zh="次，判断该信谁">disputed cases</span></div><span class="fig-label" data-zh="F5 · 平均选错损失 ↓">F5 · average selection loss ↓</span><div class="measure"><span data-zh="原先">Before</span><span class="rail ink" aria-hidden="true"><i style="width:100%"></i></span><b>0.107</b></div><div class="measure"><span data-zh="改选后">After</span><span class="rail " aria-hidden="true"><i style="width:37.383%"></i></span><b>0.040</b></div></div>
       </article>
       <article class="pane budget">
-        <h3 data-zh="换句话，失败就换了样。">A new sentence changed the failures.</h3>
-        <p data-zh="Chatterbox 按第一句的质量换选 19 次。换句后，一次也没救回，反倒多了 8 次失败。">We changed 19 Chatterbox picks after one trial sentence. No failures were prevented. Eight new ones appeared.</p><div class="miss"><div><span data-zh="在试跑中失败">Failed the check</span><span data-zh="换句后也失败">Failed again</span></div><div><b>21</b><i>→</i><b>0</b></div><div><span data-zh="试跑提前发现">Flagged early</span><span data-zh="新句实际失败">Failed on new text</span></div><div><b>0</b><i>→</i><b>8</b></div></div>
+        <h3 data-zh="多查一句，反而选错。">One extra check backfired.</h3>
+        <p data-zh="Chatterbox 按试跑结果换选 19 次。换句后，没救回一次，反而新增 8 次失败。">We switched 19 Chatterbox picks after one test sentence. We prevented no failures and introduced eight.</p><div class="miss"><div><span data-zh="在试跑中失败">Failed the check</span><span data-zh="换句后也失败">Failed again</span></div><div><b>21</b><i>→</i><b>0</b></div><div><span data-zh="试跑提前发现">Flagged early</span><span data-zh="新句实际失败">Failed on new text</span></div><div><b>0</b><i>→</i><b>8</b></div></div>
       </article>
     </div>
-<p class="takeaway" data-zh="换了句子和随机起点，第一句的质量检查没能提前发现第二句的失败。">A single test sentence was a poor warning for errors on the next one.</p>    <aside class="tool-band"><div><b>RW-VoiceShield · 26 dB</b><p data-zh="只把改动加回原录音。质量分接近原音，声纹降幅也变小了。&lt;a href=&quot;#perception&quot;&gt;听者会接受吗？↓&lt;/a&gt;">Quality scores approached the original. Voiceprints changed less. <a href="#perception">Would you share it? ↓</a></p></div><div><strong>3.89 / 4.15</strong><span data-zh="UTMOS 处理 / 原音">UTMOS edit / original</span></div><div><strong>0.973</strong><span data-zh="可懂度 STOI">Intelligibility · STOI</span></div><div><strong>0.09–0.10</strong><span data-zh="声纹相似度降幅">Similarity drop</span></div></aside>
+<p class="takeaway" data-zh="换了文本和随机起点，两轮出错的录音完全不同。只试一句，没能预警下一句的质量问题。">One trial sentence missed every failure on the next. Both the text and the random starting state changed.</p>    <aside class="tool-band"><div><b>RW-VoiceShield · 26 dB</b><p data-zh="预测音质接近原音，声纹降幅也变小了。&lt;a href=&quot;#perception&quot;&gt;听者会接受吗？↓&lt;/a&gt;">Quality scores approached the original. Voiceprints changed less. <a href="#perception">Would you share it? ↓</a></p></div><div><strong>3.89 / 4.15</strong><span data-zh="UTMOS 对比">UTMOS vs original</span></div><div><strong>0.973</strong><span data-zh="可懂度 STOI">Intelligibility · STOI</span></div><div><strong>0.09–0.10</strong><span data-zh="声纹相似度降幅">Similarity drop</span></div></aside>
 
     <details class="evidence-note">
-      <summary data-zh="候选池、选错损失与跨句复核">Candidate pools, selection loss and the sentence check</summary>
+      <summary data-zh="开源适配、两类候选池与选型损失">Open-source adaptations, candidate pools and selection loss</summary>
       <div class="more-evidence">
         <div class="evidence-box "><table><caption><span data-zh="两种选型任务">Two selection tasks</span></caption><thead><tr><th scope="col"><span data-zh="候选池">Pool</span></th><th scope="col"><span data-zh="候选录音来源">Candidate recordings</span></th></tr></thead><tbody>
         <tr><th scope="row"><span data-zh="A · 六种混合">A · All six</span></th><td><span data-zh="F5 专用、Chatterbox 专用、四模型联合，加上池 B 的三种方法">F5-only, Chatterbox-only, joint and the three methods in Pool B</span></td></tr>
@@ -266,7 +273,8 @@
         <p data-zh="SafeSpeech 使用单条英文适配版。Enkidu-Xvector 换用独立编码器，避免与评测器共用权重。原始强度保留方法自己的改动幅度，匹配档则把残差调整到相同能量。两种设置分别看。">SafeSpeech used a single-utterance English adaptation. Enkidu-Xvector used a separate encoder to avoid evaluation-weight overlap. Native strength retains the method’s own edit level. Matched strength rescales the residual to a common energy budget. The two settings are separate comparisons.</p>
         <p data-zh="选错损失是候选池最优得分与实际选择得分的差。先算全池最优到入围最优的差，再算入围最优到最终选择的差。90% 和 96% 表示损失来源的占比。输入排序排除当次终评的评分器，试跑预算只计算额外生成。">Loss is the gap between the best available score and the chosen one. One part arises when the best candidate misses the shortlist. The other arises between the best shortlisted and final choices. The percentages refer to shares of loss. Input ranking excludes the final verifier. The budget counts extra generations only.</p>
         <p data-zh="CTAV 先比两张榜单。前端代理和独立输入声纹选出不同录音时，优先复核分歧最大的样本。四模块消融中，先用少量样本决定默认信哪张榜，F5 的平均选错损失从 0.107 降至 0.040。">CTAV compares the proxy ranking with the independent input voiceprint ranking. If the winners differ, it reviews the largest disagreements first. In the four-part ablation, a few trial runs to select the default ranking reduced average F5 loss from 0.107 to 0.040.</p>
-        <div class="evidence-box "><table><caption><span data-zh="诊断结果摘要">Diagnostic results</span></caption><thead><tr><th scope="col"><span data-zh="检查">Check</span></th><th scope="col"><span data-zh="观察">Observation</span></th></tr></thead><tbody>
+        <div class="evidence-box "><table><caption><span data-zh="选型与复核 · 已汇总结果">Selection and verification · reported results</span></caption><thead><tr><th scope="col"><span data-zh="检查">Check</span></th><th scope="col"><span data-zh="观察">Observation</span></th></tr></thead><tbody>
+        <tr><th scope="row"><span data-zh="主要损失来源">Main loss source</span></th><td><span data-zh="F5 的复核与默认回退占 90%，Chatterbox 的共识选择占 96%。这两个比例各用对应模型的总损失作分母。">Review and fallback accounted for 90% of F5 loss. Consensus decisions accounted for 96% of Chatterbox loss. Each percentage uses its own model’s total loss.</span></td></tr>
         <tr><th scope="row"><span data-zh="冲突试跑">Disagreement trials</span></th><td><span data-zh="F5 改看输入声纹，Chatterbox 保留前端排序。Qwen 的正向结果来自早先的独立对照。">F5 switched to input voiceprints. Chatterbox kept the proxy. Earlier separate tests favored the dedicated Qwen edit.</span></td></tr>
         <tr><th scope="row"><span data-zh="提前检查质量">Early quality check</span></th><td><span data-zh="试跑失败 21 次，终评失败 8 次，两组重合 0 次。文本和随机起点同时变化。">21 failures at review and 8 at final evaluation, with zero overlap. Both the sentence and starting state changed.</span></td></tr>
         <tr><th scope="row"><span data-zh="不确定性">Uncertainty</span></th><td><span data-zh="重复抽样 4,096 次。此处仅列汇总点估计。">4,096 bootstrap draws. Only summary estimates are shown here.</span></td></tr>
@@ -277,15 +285,15 @@
 
   <section class="chapter shell" id="perception" aria-labelledby="perception-title">
     <header class="chapter-head">
-      <p class="eyebrow" data-zh="05 / 一位听者的先导盲听">05 / One-listener pilot</p>
-      <h2 id="perception-title" data-zh="三个听觉问题。&lt;br&gt;没有任何单一分数&lt;span class=&quot;keep&quot;&gt;能替人耳拍板。&lt;/span&gt;">Three listening questions.<br>No single score speaks for human ears.</h2>
-      <p class="lede" data-zh="听起来还是我吗？自然吗？愿意发出去吗？在同一批录音上，这位听者给出了三种答案。">Does it still sound like me? Does it sound natural? Would I share it? One listener gave very different answers for the same recordings.</p>
+      <p class="eyebrow" data-zh="回归人耳感知 / 评测边界">Back to human perception / Evaluation boundary</p>
+      <h2 id="perception-title" data-zh="三个听觉问题。&lt;br&gt;没有单一分数&lt;span class=&quot;keep&quot;&gt;能替人耳拍板。&lt;/span&gt;">Three listening questions.<br>No single score replaces human ears.</h2>
+      <p class="lede" data-zh="听着还是本人吗？自然吗？愿意发布吗？一位听者对同一批 20 dB 录音，给出了三种不同的答案。">Same speaker? Natural voice? Worth sharing? In the pilot, one listener gave three different answers for the same 20 dB recordings.</p>
     </header>
 <div id="beat-04">
     <div class="spread ">
       <article class="pane pilot-pane">
         <h3 data-zh="输入 · 31 份处理录音">Input · 31 edited recordings</h3>
-        <div class="vote-list"><div class="measure"><span data-zh="仍像本人">Same speaker</span><span class="rail " aria-hidden="true"><i style="width:100.0%"></i></span><b>31 / 31</b></div><div class="measure"><span data-zh="愿意发布">Would share</span><span class="rail " aria-hidden="true"><i style="width:70.968%"></i></span><b>22 / 31</b></div><div class="measure"><span data-zh="自然度至少 4 分">Naturalness ≥ 4/5</span><span class="rail warm" aria-hidden="true"><i style="width:0.0%"></i></span><b>0 / 31</b></div></div><span class="fig-label" data-zh="20 dB 内，哪项分数更能区分听者评价？">Which scores tracked judgments at 20 dB?</span><div class="quality-readers"><div><b>UTMOS</b><span data-zh="整体降 1.16 分，同档难区分">Dropped 1.16 overall, weak within tier</span><strong>0.470</strong></div><div><b>DNSMOS BAK</b><span data-zh="凭背景干净度区分自然度">Background quality tracked naturalness</span><strong>0.793</strong></div><div><b>STOI</b><span data-zh="可懂度最能预测发布意愿">Clarity tracked willingness to share</span><strong>0.798</strong></div></div>
+        <div class="vote-list"><div class="measure"><span data-zh="仍像本人">Same speaker</span><span class="rail " aria-hidden="true"><i style="width:100.0%"></i></span><b>31 / 31</b></div><div class="measure"><span data-zh="愿意发布">Would share</span><span class="rail " aria-hidden="true"><i style="width:70.968%"></i></span><b>22 / 31</b></div><div class="measure"><span data-zh="自然度至少 4 分">Naturalness ≥ 4/5</span><span class="rail warm" aria-hidden="true"><i style="width:0.0%"></i></span><b>0 / 31</b></div></div><span class="fig-label" data-zh="同一噪声量下，哪项分数更接近听者判断？">Which scores tracked judgments at 20 dB?</span><div class="quality-readers"><div><b>UTMOS</b><span data-zh="整体降 1.16 分，同档难排序">Dropped 1.16 overall, weak within tier</span><strong>0.470</strong></div><div><b>DNSMOS BAK</b><span data-zh="背景干净度最能区分自然度">Background quality tracked naturalness</span><strong>0.793</strong></div><div><b>STOI</b><span data-zh="可懂度最能区分发布意愿">Clarity tracked willingness to share</span><strong>0.798</strong></div></div>
       </article>
       <article class="pane pilot-pane">
         <h3 data-zh="克隆声 · 34 组合格对照">Output · 34 eligible pairs</h3>
@@ -293,7 +301,7 @@
       </article>
     </div>
 </div>
-<aside class="listening-next"><span class="fig-label" data-zh="收官进行中 · 2026 年 12 月">Ongoing · Dec 2026</span><h3 data-zh="20 人独立盲听，正在回收评分。">Collecting ratings from a 20-listener study.</h3><p data-zh="每人 46 题，一次只听一条待评音频。我们要找的是听者愿意发布、克隆后又听不出本人的同一份录音。">Each listener rates 46 items, one at a time. Can people accept a recording for publication and still hear a different speaker in its clone?</p><div><span data-zh="8 位跨语料说话人">8 speakers across two corpora</span><span data-zh="F5 专用、联合与 RW-VoiceShield">F5-only, joint and RW-VoiceShield</span><span>20 / 26 dB</span><span>F5 · Chatterbox</span></div></aside>
+<aside class="listening-next"><span class="fig-label" data-zh="正在回收数据 · 2026 年 12 月">Data collection in progress · Dec 2026</span><h3 data-zh="20 人独立单条盲听实验进行中。">20 listeners. One clip at a time.</h3><p data-zh="每人 46 题，每次只评一条，不并排对比。我们要检验同一份录音能否让人愿意发布，又让多个克隆器都学不像。">46 clips each, rated separately. Would listeners share a recording that multiple cloners struggle to copy?</p><div><span data-zh="8 位跨语料说话人">8 speakers across two corpora</span><span data-zh="HF / J / RW-VoiceShield">HF / J / RW-VoiceShield</span><span>20 / 26 dB</span><span>F5 · Chatterbox</span></div></aside>
     <details class="evidence-note">
       <summary data-zh="盲听评分标准与两个错位样本">Listening criteria and two mismatches</summary>
       <div class="more-evidence">
@@ -307,11 +315,10 @@
       </div>
     </details>
   </section>
-
   <section class="chapter shell" id="prototypes" aria-labelledby="prototypes-title">
     <header class="chapter-head">
-      <p class="eyebrow" data-zh="前期系统探索与可听原型">Earlier prototypes &amp; audio demos</p>
-      <h2 id="prototypes-title" data-zh="从实时流式到场景伪装。&lt;br&gt;两条平行工程探索。">From real-time streaming<br>to scene masking.</h2>
+      <p class="eyebrow" data-zh="前期原型与音频演示">Earlier prototypes &amp; audio demos</p>
+      <h2 id="prototypes-title" data-zh="从实时流式到场景掩蔽。&lt;br&gt;早期工程探索。">From real-time streaming<br>to scene masking.</h2>
     </header>
     <div class="spread three prototypes">
       <article class="pane ">
@@ -320,7 +327,7 @@
       </article>
       <article class="pane ">
         <h3 data-zh="CloneBlock-SceneGuard">CloneBlock-SceneGuard</h3>
-        <span class="fig-label" data-zh="让背景符合场景">Match the surroundings</span><p data-zh="把扰动藏进自然的背景声，调节它出现的时机和音量。听者能否接受，仍要单独验证。">Place the edit in plausible background sound, then adjust its timing and level. Listener acceptance is still an open question.</p><a href="../sceneguard/" data-zh="查看场景设计 ↗">Scene design ↗</a>
+        <span class="fig-label" data-zh="让背景符合场景">Match the surroundings</span><p data-zh="选与场景相符的背景声，调节时机和音量，试着让听者接受更明显的改动。">Could a familiar background make a stronger edit acceptable? We varied its timing and level to match the scene.</p><a href="../sceneguard/" data-zh="查看场景设计 ↗">Scene design ↗</a>
       </article>
       <article class="pane ">
         <h3 data-zh="OpenVoice">OpenVoice</h3>
@@ -353,7 +360,7 @@
     </details>
   </section>
 
-  <section class="shell resource-end" id="resources" aria-labelledby="resources-title"><h2 id="resources-title" data-zh="论文与代码">Papers and code</h2><div>
+  <section class="shell resource-end" id="resources" aria-labelledby="resources-title"><h2 id="resources-title" data-zh="论文与资料链接">Papers and resources</h2><div>
     <a href="assets/CloneBlock-RT.pdf" data-zh="CloneBlock-RT 手稿 · PDF">CloneBlock-RT manuscript · PDF</a>
     <a href="https://arxiv.org/abs/2511.16114" data-zh="SceneGuard 论文 ↗">SceneGuard paper ↗</a>
     <a href="https://github.com/richael-sang/SceneGuard" data-zh="SceneGuard 代码 ↗">SceneGuard code ↗</a>
