@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="320 29 191 60" width="573" height="180" font-family="Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#00736c" d="M366 34.7H372V41.3H366Z"/>
+<path fill="#00736c" d="M374.1 34.7H380.1V41.3H374.1Z"/>
+<path fill="#00736c" d="M382.2 34.7H388.2V41.3H382.2Z"/>
+<path fill="#00736c" d="M390.3 34.7H396.3V41.3H390.3Z"/>
+<path fill="#00736c" d="M398.4 34.7H404.4V41.3H398.4Z"/>
+<path fill="#d0dddf" d="M406.5 34.7H412.5V41.3H406.5Z"/>
+<path fill="#d0dddf" d="M414.6 34.7H420.6V41.3H414.6Z"/>
+<path fill="#d0dddf" d="M422.7 34.7H428.7V41.3H422.7Z"/>
+<path fill="#d0dddf" d="M430.8 34.7H436.8V41.3H430.8Z"/>
+<path fill="#d0dddf" d="M438.9 34.7H444.9V41.3H438.9Z"/>
+<path fill="#d0dddf" d="M447 34.7H453V41.3H447Z"/>
+<path fill="#d0dddf" d="M455.1 34.7H461.1V41.3H455.1Z"/>
+<path fill="#d0dddf" d="M366 49.2H372V55.8H366Z"/>
+<path fill="#d0dddf" d="M374.1 49.2H380.1V55.8H374.1Z"/>
+<path fill="#d0dddf" d="M382.2 49.2H388.2V55.8H382.2Z"/>
+<path fill="#d0dddf" d="M390.3 49.2H396.3V55.8H390.3Z"/>
+<path fill="#d0dddf" d="M398.4 49.2H404.4V55.8H398.4Z"/>
+<path fill="#d0dddf" d="M406.5 49.2H412.5V55.8H406.5Z"/>
+<path fill="#d0dddf" d="M414.6 49.2H420.6V55.8H414.6Z"/>
+<path fill="#d0dddf" d="M422.7 49.2H428.7V55.8H422.7Z"/>
+<path fill="#d0dddf" d="M430.8 49.2H436.8V55.8H430.8Z"/>
+<path fill="#d0dddf" d="M438.9 49.2H444.9V55.8H438.9Z"/>
+<path fill="#d0dddf" d="M447 49.2H453V55.8H447Z"/>
+<path fill="#d0dddf" d="M455.1 49.2H461.1V55.8H455.1Z"/>
+<path fill="#00736c" d="M366 63.7H372V70.3H366Z"/>
+<path fill="#00736c" d="M374.1 63.7H380.1V70.3H374.1Z"/>
+<path fill="#00736c" d="M382.2 63.7H388.2V70.3H382.2Z"/>
+<path fill="#00736c" d="M390.3 63.7H396.3V70.3H390.3Z"/>
+<path fill="#00736c" d="M398.4 63.7H404.4V70.3H398.4Z"/>
+<path fill="#00736c" d="M406.5 63.7H412.5V70.3H406.5Z"/>
+<path fill="#00736c" d="M414.6 63.7H420.6V70.3H414.6Z"/>
+<path fill="#00736c" d="M422.7 63.7H428.7V70.3H422.7Z"/>
+<path fill="#00736c" d="M430.8 63.7H436.8V70.3H430.8Z"/>
+<path fill="#00736c" d="M438.9 63.7H444.9V70.3H438.9Z"/>
+<path fill="#00736c" d="M447 63.7H453V70.3H447Z"/>
+<path fill="#00736c" d="M455.1 63.7H461.1V70.3H455.1Z"/>
+<path fill="#00736c" d="M366 78.2H372V84.8H366Z"/>
+<path fill="#00736c" d="M374.1 78.2H380.1V84.8H374.1Z"/>
+<path fill="#00736c" d="M382.2 78.2H388.2V84.8H382.2Z"/>
+<path fill="#00736c" d="M390.3 78.2H396.3V84.8H390.3Z"/>
+<path fill="#00736c" d="M398.4 78.2H404.4V84.8H398.4Z"/>
+<path fill="#00736c" d="M406.5 78.2H412.5V84.8H406.5Z"/>
+<path fill="#00736c" d="M414.6 78.2H420.6V84.8H414.6Z"/>
+<path fill="#00736c" d="M422.7 78.2H428.7V84.8H422.7Z"/>
+<path fill="#00736c" d="M430.8 78.2H436.8V84.8H430.8Z"/>
+<path fill="#00736c" d="M438.9 78.2H444.9V84.8H438.9Z"/>
+<path fill="#00736c" d="M447 78.2H453V84.8H447Z"/>
+<path fill="#00736c" d="M455.1 78.2H461.1V84.8H455.1Z"/>
+<text x="337.36" y="40.2" font-size="8.19" fill="#152f45" text-anchor="middle">H − M</text>
+<text x="498.36" y="40.2" font-size="8.3" fill="#00736c" text-anchor="middle" font-weight="700">5/12</text>
+<text x="336.77" y="54.7" font-size="8.19" fill="#b34416" text-anchor="middle" font-weight="700">H − J</text>
+<text x="498.36" y="54.7" font-size="8.3" fill="#b34416" text-anchor="middle" font-weight="700">0/12</text>
+<text x="336.35" y="69.2" font-size="8.19" fill="#152f45" text-anchor="middle">H − P</text>
+<text x="495.63" y="69.2" font-size="8.3" fill="#00736c" text-anchor="middle" font-weight="700">12/12</text>
+<text x="334.56" y="83.7" font-size="8.19" fill="#152f45" text-anchor="middle">J − P</text>
+<text x="495.63" y="83.7" font-size="8.3" fill="#00736c" text-anchor="middle" font-weight="700">12/12</text>
+</svg>

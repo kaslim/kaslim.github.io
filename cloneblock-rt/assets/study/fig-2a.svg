@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 29 170 130" width="510" height="390" font-family="Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<path fill="none" stroke="#495f6d" stroke-width="0.6" d="M53 33L 53 142"/>
+<path fill="none" stroke="#d0dddf" stroke-width="0.6" d="M85.5 33L 85.5 142"/>
+<path fill="none" stroke="#d0dddf" stroke-width="0.6" d="M118 33L 118 142"/>
+<path fill="none" stroke="#b34416" stroke-width="1.55" d="M53 38L 127.9 38"/>
+<path fill="none" stroke="#00736c" stroke-width="1.55" d="M53 50.3L 54.97 50.3"/>
+<path fill="none" stroke="#00736c" stroke-width="1.55" d="M53 62.6L 53.06 62.6"/>
+<path fill="none" stroke="#00736c" stroke-width="1.55" d="M53 74.9L 53.03 74.9"/>
+<path fill="none" stroke="#00736c" stroke-width="1.55" d="M53 87.2L 53 87.2"/>
+<path fill="none" stroke="#00736c" stroke-width="1.55" d="M53 99.5L 52.87 99.5"/>
+<path fill="none" stroke="#00736c" stroke-width="1.55" d="M53 111.8L 51.99 111.8"/>
+<path fill="none" stroke="#00736c" stroke-width="1.55" d="M53 124.1L 47.42 124.1"/>
+<path fill="none" stroke="#00736c" stroke-width="1.55" d="M53 136.4L 45.31 136.4"/>
+<path fill="#b34416" stroke="#b34416" stroke-width="1.1" d="M127.9 40.1C 128.46 40.1 128.99 39.88 129.39 39.48C 129.78 39.09 130 38.56 130 38C 130 37.44 129.78 36.91 129.39 36.52C 128.99 36.12 128.46 35.9 127.9 35.9C 127.35 35.9 126.81 36.12 126.42 36.52C 126.02 36.91 125.8 37.44 125.8 38C 125.8 38.56 126.02 39.09 126.42 39.48C 126.81 39.88 127.35 40.1 127.9 40.1"/>
+<path fill="#00736c" stroke="#00736c" stroke-width="1.1" d="M54.97 52.4C 55.53 52.4 56.06 52.18 56.45 51.78C 56.85 51.39 57.07 50.86 57.07 50.3C 57.07 49.74 56.85 49.21 56.45 48.82C 56.06 48.42 55.53 48.2 54.97 48.2C 54.41 48.2 53.88 48.42 53.48 48.82C 53.09 49.21 52.87 49.74 52.87 50.3C 52.87 50.86 53.09 51.39 53.48 51.78C 53.88 52.18 54.41 52.4 54.97 52.4"/>
+<path fill="#00736c" stroke="#00736c" stroke-width="1.1" d="M53.06 64.7C 53.61 64.7 54.15 64.48 54.54 64.08C 54.93 63.69 55.16 63.16 55.16 62.6C 55.16 62.04 54.93 61.51 54.54 61.12C 54.15 60.72 53.61 60.5 53.06 60.5C 52.5 60.5 51.96 60.72 51.57 61.12C 51.18 61.51 50.96 62.04 50.96 62.6C 50.96 63.16 51.18 63.69 51.57 64.08C 51.96 64.48 52.5 64.7 53.06 64.7"/>
+<path fill="#00736c" stroke="#00736c" stroke-width="1.1" d="M53.03 77C 53.59 77 54.12 76.78 54.52 76.38C 54.91 75.99 55.13 75.46 55.13 74.9C 55.13 74.34 54.91 73.81 54.52 73.42C 54.12 73.02 53.59 72.8 53.03 72.8C 52.48 72.8 51.94 73.02 51.55 73.42C 51.15 73.81 50.93 74.34 50.93 74.9C 50.93 75.46 51.15 75.99 51.55 76.38C 51.94 76.78 52.48 77 53.03 77"/>
+<path fill="#00736c" stroke="#00736c" stroke-width="1.1" d="M53 89.3C 53.56 89.3 54.09 89.08 54.49 88.68C 54.88 88.29 55.1 87.76 55.1 87.2C 55.1 86.64 54.88 86.11 54.49 85.72C 54.09 85.32 53.56 85.1 53 85.1C 52.45 85.1 51.91 85.32 51.52 85.72C 51.13 86.11 50.9 86.64 50.9 87.2C 50.9 87.76 51.13 88.29 51.52 88.68C 51.91 89.08 52.45 89.3 53 89.3"/>
+<path fill="#00736c" stroke="#00736c" stroke-width="1.1" d="M52.87 101.6C 53.43 101.6 53.96 101.38 54.35 100.98C 54.75 100.59 54.97 100.06 54.97 99.5C 54.97 98.94 54.75 98.41 54.35 98.02C 53.96 97.62 53.43 97.4 52.87 97.4C 52.31 97.4 51.78 97.62 51.39 98.02C 50.99 98.41 50.77 98.94 50.77 99.5C 50.77 100.06 50.99 100.59 51.39 100.98C 51.78 101.38 52.31 101.6 52.87 101.6"/>
+<path fill="#00736c" stroke="#00736c" stroke-width="1.1" d="M51.99 113.9C 52.55 113.9 53.08 113.68 53.48 113.28C 53.87 112.89 54.09 112.36 54.09 111.8C 54.09 111.24 53.87 110.71 53.48 110.32C 53.08 109.92 52.55 109.7 51.99 109.7C 51.44 109.7 50.9 109.92 50.51 110.32C 50.11 110.71 49.89 111.24 49.89 111.8C 49.89 112.36 50.11 112.89 50.51 113.28C 50.9 113.68 51.44 113.9 51.99 113.9"/>
+<path fill="#00736c" stroke="#00736c" stroke-width="1.1" d="M47.42 126.2C 47.98 126.2 48.51 125.98 48.91 125.58C 49.3 125.19 49.52 124.66 49.52 124.1C 49.52 123.54 49.3 123.01 48.91 122.62C 48.51 122.22 47.98 122 47.42 122C 46.87 122 46.33 122.22 45.94 122.62C 45.54 123.01 45.32 123.54 45.32 124.1C 45.32 124.66 45.54 125.19 45.94 125.58C 46.33 125.98 46.87 126.2 47.42 126.2"/>
+<path fill="#00736c" stroke="#00736c" stroke-width="1.1" d="M45.31 138.5C 45.87 138.5 46.4 138.28 46.8 137.88C 47.19 137.49 47.41 136.96 47.41 136.4C 47.41 135.84 47.19 135.31 46.8 134.92C 46.4 134.52 45.87 134.3 45.31 134.3C 44.75 134.3 44.22 134.52 43.83 134.92C 43.43 135.31 43.21 135.84 43.21 136.4C 43.21 136.96 43.43 137.49 43.83 137.88C 44.22 138.28 44.75 138.5 45.31 138.5"/>
+<text x="52.99" y="155.2" font-size="7.98" fill="#495f6d" text-anchor="middle">1</text>
+<text x="85.47" y="155.2" font-size="7.98" fill="#495f6d" text-anchor="middle">10</text>
+<text x="117.96" y="155.2" font-size="7.98" fill="#495f6d" text-anchor="middle">100</text>
+<text x="8.45" y="40.2" font-size="8.3" fill="#152f45" text-anchor="middle" font-weight="700">F5</text>
+<text x="154.84" y="40.2" font-size="8.19" fill="#b34416" text-anchor="middle" font-weight="700">201.7</text>
+<text x="12.23" y="52.5" font-size="8.3" fill="#152f45" text-anchor="middle">Chat</text>
+<text x="158.4" y="52.5" font-size="8.19" fill="#00736c" text-anchor="middle">1.15</text>
+<text x="10.04" y="64.8" font-size="8.3" fill="#152f45" text-anchor="middle">Vox</text>
+<text x="158.4" y="64.8" font-size="8.19" fill="#00736c" text-anchor="middle">1.00</text>
+<text x="12.88" y="77.1" font-size="8.3" fill="#152f45" text-anchor="middle">Seed</text>
+<text x="158.4" y="77.1" font-size="8.19" fill="#00736c" text-anchor="middle">1.00</text>
+<text x="16.84" y="89.4" font-size="8.3" fill="#152f45" text-anchor="middle">FreeVC</text>
+<text x="158.4" y="89.4" font-size="8.19" fill="#00736c" text-anchor="middle">1.00</text>
+<text x="12.57" y="101.7" font-size="8.3" fill="#152f45" text-anchor="middle">Cosy</text>
+<text x="158.4" y="101.7" font-size="8.19" fill="#00736c" text-anchor="middle">0.99</text>
+<text x="10.65" y="114" font-size="8.3" fill="#152f45" text-anchor="middle">Fish</text>
+<text x="158.4" y="114" font-size="8.19" fill="#00736c" text-anchor="middle">0.93</text>
+<text x="14.27" y="126.3" font-size="8.3" fill="#152f45" text-anchor="middle">Qwen</text>
+<text x="158.4" y="126.3" font-size="8.19" fill="#00736c" text-anchor="middle">0.67</text>
+<text x="8.75" y="138.6" font-size="8.3" fill="#152f45" text-anchor="middle">OV</text>
+<text x="158.4" y="138.6" font-size="8.19" fill="#00736c" text-anchor="middle">0.58</text>
+</svg>

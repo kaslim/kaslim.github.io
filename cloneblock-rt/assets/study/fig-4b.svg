@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="276 31 235 111" width="705" height="333" font-family="Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#ddefed" d="M362 49H397V70H362Z"/>
+<path fill="#d0e9e8" d="M362 118H397V139H362Z"/>
+<path fill="#056b65" d="M399 49H434V70H399Z"/>
+<path fill="#9fd1d0" d="M399 72H434V93H399Z"/>
+<path fill="#c8e6e4" d="M399 95H434V116H399Z"/>
+<path fill="#d3ebe9" d="M399 118H434V139H399Z"/>
+<path fill="#06605f" d="M436 49H471V70H436Z"/>
+<path fill="#66b2b2" d="M436 72H471V93H436Z"/>
+<path fill="#bee2e0" d="M436 95H471V116H436Z"/>
+<path fill="#d0e9e8" d="M436 118H471V139H436Z"/>
+<path fill="#197b77" d="M473 49H508V70H473Z"/>
+<path fill="#8dc7c7" d="M473 72H508V93H473Z"/>
+<path fill="#b1dbd9" d="M473 95H508V116H473Z"/>
+<path fill="#cae7e5" d="M473 118H508V139H473Z"/>
+<path fill="#fdf1ea" stroke="#b34416" stroke-width="1" d="M362 72H397V93H362Z"/>
+<path fill="#fdf1ea" stroke="#b34416" stroke-width="1" d="M362 95H397V116H362Z"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M362 78L 368 72"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M362 84L 374 72"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M362 90L 380 72"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M365 93L 386 72"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M371 93L 392 72"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M377 93L 397 73"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M383 93L 397 79"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M389 93L 397 85"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M395 93L 397 91"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M362 101L 368 95"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M362 107L 374 95"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M362 113L 380 95"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M365 116L 386 95"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M371 116L 392 95"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M377 116L 397 96"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M383 116L 397 102"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M389 116L 397 108"/>
+<path fill="none" stroke="#e4b29b" stroke-width="0.85" d="M395 116L 397 114"/>
+<path fill="none" stroke="#b34416" stroke-width="1.05" d="M362 72L362 93 397 93 397 72Z"/>
+<path fill="none" stroke="#b34416" stroke-width="1.05" d="M362 95L362 116 397 116 397 95Z"/>
+<text x="379.5" y="42.48" font-size="8.93" fill="#152f45" text-anchor="middle" font-weight="700">R</text>
+<text x="356" y="61.08" font-size="7.7" fill="#132c42" text-anchor="end">(43/48)</text>
+<text x="379.46" y="61.7" font-size="8.61" fill="#152f45" text-anchor="middle" font-weight="700">6.6</text>
+<text x="356" y="84.08" font-size="7.7" fill="#132c42" text-anchor="end">(39/48)</text>
+<text x="379.58" y="84.7" font-size="8.45" fill="#b34416" text-anchor="middle" font-weight="700">93.2*</text>
+<text x="356" y="107.08" font-size="7.7" fill="#132c42" text-anchor="end">(25/48)</text>
+<text x="379.6" y="107.7" font-size="8.45" fill="#b34416" text-anchor="middle" font-weight="700">134.0*</text>
+<text x="356" y="130.08" font-size="7.7" fill="#132c42" text-anchor="end">(41/48)</text>
+<text x="379.45" y="130.7" font-size="8.61" fill="#152f45" text-anchor="middle" font-weight="700">11.1</text>
+<text x="416.5" y="42.48" font-size="8.93" fill="#152f45" text-anchor="middle" font-weight="700">W</text>
+<text x="416.45" y="61.7" font-size="8.61" fill="#ffffff" text-anchor="middle" font-weight="700">52.1</text>
+<text x="416.45" y="84.7" font-size="8.61" fill="#152f45" text-anchor="middle" font-weight="700">21.9</text>
+<text x="416.45" y="107.7" font-size="8.61" fill="#152f45" text-anchor="middle" font-weight="700">13.6</text>
+<text x="416.45" y="130.7" font-size="8.61" fill="#152f45" text-anchor="middle" font-weight="700">10.0</text>
+<text x="453.5" y="42.48" font-size="8.93" fill="#152f45" text-anchor="middle" font-weight="700">E</text>
+<text x="453.45" y="61.7" font-size="8.61" fill="#ffffff" text-anchor="middle" font-weight="700">56.2</text>
+<text x="453.45" y="84.7" font-size="8.61" fill="#152f45" text-anchor="middle" font-weight="700">30.7</text>
+<text x="453.45" y="107.7" font-size="8.61" fill="#152f45" text-anchor="middle" font-weight="700">16.9</text>
+<text x="453.45" y="130.7" font-size="8.61" fill="#152f45" text-anchor="middle" font-weight="700">11.1</text>
+<text x="490.5" y="42.48" font-size="8.93" fill="#152f45" text-anchor="middle" font-weight="700">L</text>
+<text x="490.45" y="61.7" font-size="8.61" fill="#ffffff" text-anchor="middle" font-weight="700">47.1</text>
+<text x="490.45" y="84.7" font-size="8.61" fill="#152f45" text-anchor="middle" font-weight="700">24.6</text>
+<text x="490.45" y="107.7" font-size="8.61" fill="#152f45" text-anchor="middle" font-weight="700">19.4</text>
+<text x="490.45" y="130.7" font-size="8.61" fill="#152f45" text-anchor="middle" font-weight="700">13.0</text>
+<text x="282" y="62" font-size="9" fill="#132c42" text-anchor="start" font-weight="700">L⊥</text>
+<text x="282" y="85" font-size="9" fill="#132c42" text-anchor="start" font-weight="700">R⊥</text>
+<text x="282" y="108" font-size="9" fill="#132c42" text-anchor="start" font-weight="700">m</text>
+<text x="282" y="131" font-size="9" fill="#132c42" text-anchor="start" font-weight="700">Hᵈᶜᵗ</text>
+</svg>

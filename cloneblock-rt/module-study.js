@@ -58,7 +58,7 @@
     el('r1-chart-image').alt=model.name+(metric==='A'?' target-similarity drop A':' voice movement D')+' under ECAPA and Resemblyzer; eligible means, executed points and observed ranges';
     buildTable(model);
     const pages=model.report_pages;
-    el('r1-data-status').textContent=zh?`来源：R1 完整实验报告，第 ${pages.results}–${pages.architecture} 页，2026-11-21。此轮未做人耳 / MOS；并非下方旧 OpenVoice 试听的同一实验。`:`Source: R1 complete report, pp. ${pages.results}–${pages.architecture}, 21 Nov 2026. No listening or MOS in this study; separate from the earlier OpenVoice audio below.`;
+    el('r1-data-status').textContent=zh?`来源：R1 模块实验报告，第 ${pages.results}–${pages.architecture} 页。`:`Source: R1 module study, pp. ${pages.results}–${pages.architecture}.`;
     document.dispatchEvent(new CustomEvent('cloneblock:modelchange',{detail:{model:selected}}));
   }
   root.querySelectorAll('[data-r1-model]').forEach(button=>button.addEventListener('click',()=>{
@@ -73,6 +73,6 @@
     dataset=data;render();
   }).catch(()=>{
     root.querySelector('.r1-explorer').setAttribute('aria-busy','false');
-    el('r1-data-status').textContent=isZh()?'交互数据暂未加载；可使用上方“全部九份架构与图表”查看完整静态结果。':'Interactive data could not load. Use “All nine architectures and charts” above for the complete static results.';
+    el('r1-data-status').textContent=isZh()?'交互数据暂未加载；可使用“九模型架构图集”查看完整静态结果。':'Interactive data could not load. Use “All nine architecture diagrams” above for the complete static results.';
   });
 })();
