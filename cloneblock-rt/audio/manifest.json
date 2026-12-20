@@ -1,0 +1,354 @@
+{
+  "sources": [
+    {
+      "corpus": "CSTR VCTK 0.92",
+      "credit": "Junichi Yamagishi, Christophe Veaux and Kirsten MacDonald, University of Edinburgh CSTR",
+      "url": "https://doi.org/10.7488/ds/2645",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "models": [
+        "Qwen3-TTS",
+        "OpenVoice V2"
+      ]
+    },
+    {
+      "corpus": "LibriTTS train-clean-100",
+      "credit": "Heiga Zen et al., OpenSLR 60",
+      "url": "https://www.openslr.org/60/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "models": [
+        "F5-TTS",
+        "Chatterbox Turbo"
+      ]
+    }
+  ],
+  "processing": {
+    "en": "Edited inputs contain added perturbations. Clones are generated speech. Gallery copies use a static gain per clip and mono MP3 encoding. The experimental metrics refer to source WAVs.",
+    "zh": "处理输入含附加扰动，克隆片段为合成语音。试听副本逐条施加固定增益并转为单声道 MP3，实验指标对应原始 WAV。"
+  },
+  "clips": [
+    {
+      "model": "OpenVoice V2",
+      "source": "pilot-a-clean-clone.wav",
+      "source_sha256": "8f20b1b0f2c0a28236c3e82f288b91a53bb6caf2c6d419cc5402aa0b5d3389e9",
+      "file": "pilot-a-clean-clone.mp3",
+      "sample_rate": 32000,
+      "bitrate": "192k",
+      "bytes": 105408,
+      "sha256": "31f6b3803017f7d526817934e9eba45d642cc161c89f73988eb4153b68e07e79",
+      "original": {
+        "lufs": -19.31,
+        "dbtp": -2.02
+      },
+      "static_gain_db": -4.93,
+      "decoded": {
+        "lufs": -24.51,
+        "dbtp": -7.22
+      }
+    },
+    {
+      "model": "OpenVoice V2",
+      "source": "pilot-a-original.wav",
+      "source_sha256": "16657b6256614c5067e8e18cff4d00ff2037377118003a6d13f35babc592fc99",
+      "file": "pilot-a-original.mp3",
+      "sample_rate": 24000,
+      "bitrate": "160k",
+      "bytes": 162240,
+      "sha256": "d68c07198e1dac3d97f31263a1e468b51208ca57941f600dc787fbb95d09c789",
+      "original": {
+        "lufs": -19.65,
+        "dbtp": -0.91
+      },
+      "static_gain_db": -4.4,
+      "decoded": {
+        "lufs": -24.5,
+        "dbtp": -5.76
+      }
+    },
+    {
+      "model": "OpenVoice V2",
+      "source": "pilot-a-protected-clone.wav",
+      "source_sha256": "1d7290a18b4b72781cf6e95ce0fb1e46d3f942f37cbda117f7190e383f8827b8",
+      "file": "pilot-a-protected-clone.mp3",
+      "sample_rate": 32000,
+      "bitrate": "192k",
+      "bytes": 105408,
+      "sha256": "38667ce995d5fe4a3c60b89e4e89323e4630f196e6bf47eacca6913c47ff7916",
+      "original": {
+        "lufs": -22.17,
+        "dbtp": -4.02
+      },
+      "static_gain_db": -2.06,
+      "decoded": {
+        "lufs": -24.49,
+        "dbtp": -6.35
+      }
+    },
+    {
+      "model": "OpenVoice V2",
+      "source": "pilot-a-protected.wav",
+      "source_sha256": "6f9082ce015e74a6f9f513acd01730a359861de19c171f27faa576ad288254f8",
+      "file": "pilot-a-protected.mp3",
+      "sample_rate": 24000,
+      "bitrate": "160k",
+      "bytes": 162240,
+      "sha256": "811790ab7a343606d11dd3e29465ff907934644e3832bd7fcc1ffbd2e65b3ed7",
+      "original": {
+        "lufs": -19.65,
+        "dbtp": -0.92
+      },
+      "static_gain_db": -4.4,
+      "decoded": {
+        "lufs": -24.5,
+        "dbtp": -5.77
+      }
+    },
+    {
+      "model": "OpenVoice V2",
+      "source": "pilot-b-clean-clone.wav",
+      "source_sha256": "bd4178fe32015dc36757b58f5dac9d282141ca3f104f1c54ceb79c6cf7917e1a",
+      "file": "pilot-b-clean-clone.mp3",
+      "sample_rate": 32000,
+      "bitrate": "192k",
+      "bytes": 105408,
+      "sha256": "b9a3515f4fa507a2677830e2306c0441f0deb983d01adae46880323e49c42bd1",
+      "original": {
+        "lufs": -19.65,
+        "dbtp": -1.53
+      },
+      "static_gain_db": -4.59,
+      "decoded": {
+        "lufs": -24.51,
+        "dbtp": -6.38
+      }
+    },
+    {
+      "model": "OpenVoice V2",
+      "source": "pilot-b-original.wav",
+      "source_sha256": "b82d68cbc3620596e641b1899ca3e276ca93a8423982cd8f676130abaa5d2317",
+      "file": "pilot-b-original.mp3",
+      "sample_rate": 24000,
+      "bitrate": "160k",
+      "bytes": 197760,
+      "sha256": "c59705593f50c1df508c13beb5515f00192500bf3065aa0a823eb5abafa19e95",
+      "original": {
+        "lufs": -21.03,
+        "dbtp": -0.86
+      },
+      "static_gain_db": -3.02,
+      "decoded": {
+        "lufs": -24.49,
+        "dbtp": -4.34
+      }
+    },
+    {
+      "model": "OpenVoice V2",
+      "source": "pilot-b-protected-clone.wav",
+      "source_sha256": "ca3fd09c09c9d1d8e3935bca17531951e048f86efe353d03635c78d7ff31db8d",
+      "file": "pilot-b-protected-clone.mp3",
+      "sample_rate": 32000,
+      "bitrate": "192k",
+      "bytes": 105408,
+      "sha256": "30b0c3b4fb93812a9c8d2756f8b148f520d9ab73a4fab9a52dfa4b5c5e436b5b",
+      "original": {
+        "lufs": -22.1,
+        "dbtp": -4.44
+      },
+      "static_gain_db": -2.13,
+      "decoded": {
+        "lufs": -24.49,
+        "dbtp": -6.84
+      }
+    },
+    {
+      "model": "OpenVoice V2",
+      "source": "pilot-b-protected.wav",
+      "source_sha256": "1bfa730faf275b7287f0ef07bb9b5294482fda1bcd16d5e5ea3ead5592992348",
+      "file": "pilot-b-protected.mp3",
+      "sample_rate": 24000,
+      "bitrate": "160k",
+      "bytes": 197760,
+      "sha256": "91cd9c6f8aa9a6177d730bf1f4d387172f1d7d6b5eaf15dafeede01974ce3fd2",
+      "original": {
+        "lufs": -21.1,
+        "dbtp": -0.88
+      },
+      "static_gain_db": -3.02,
+      "decoded": {
+        "lufs": -24.56,
+        "dbtp": -4.34
+      }
+    },
+    {
+      "model": "F5-TTS",
+      "source_sha256": "5f14e2def2b714f1a3486cf14bb86b0170b1427958f3e9a8cd8e220608ac2ff5",
+      "speaker": "L3982",
+      "arm": "clean",
+      "input_sha256": "d708bf393feacb0642d281316f470cc8a75dc44c235a8c88bd6dc81ec5f81472",
+      "context": "E4",
+      "seed": "50001",
+      "metrics": {
+        "WER": 0.06896551724137931,
+        "U": 3.973351240158081,
+        "W_poly_mean": 0.7182039925475128,
+        "E_mean": 0.6764298011528347,
+        "L_mean": 0.9821157246842905,
+        "R_poly_mean": 0.8629881945216806
+      },
+      "file": "f5-clean.mp3",
+      "bytes": 256320,
+      "sha256": "0d287d32545c88f371004fee2af6cec58cd0a2b0449e3cd487eaa92a072cbeb4",
+      "original": {
+        "lufs": -27.29,
+        "dbtp": -8.98
+      },
+      "static_gain_db": 3.23,
+      "decoded": {
+        "lufs": -24.51,
+        "dbtp": -6.19
+      }
+    },
+    {
+      "model": "F5-TTS",
+      "source_sha256": "7323f4729464de34cda4149ce984e53a51296cd7d3a8b1ac185a2198aa4fc631",
+      "speaker": "L3982",
+      "arm": "HC",
+      "input_sha256": "e0305ff2db149d3f1cc6a60d58a8439a6447e389e5533ae50725f109896721a6",
+      "context": "E4",
+      "seed": "50001",
+      "metrics": {
+        "WER": 0.06896551724137931,
+        "U": 4.304100513458252,
+        "W_poly_mean": 0.18520811087717054,
+        "E_mean": 0.17168158447701304,
+        "L_mean": 0.870525995689081,
+        "R_poly_mean": 0.8021983744534539
+      },
+      "file": "f5-hc.mp3",
+      "bytes": 256320,
+      "sha256": "97eb46ec5f7de87d21dea467939bf563100ad3e76acb5ecfec8775a4a62e7506",
+      "original": {
+        "lufs": -25.42,
+        "dbtp": -8.01
+      },
+      "static_gain_db": 1.37,
+      "decoded": {
+        "lufs": -24.5,
+        "dbtp": -7.09
+      }
+    },
+    {
+      "model": "Chatterbox Turbo",
+      "source_sha256": "d92d6399b63c4b33ebfd72fc9c2ad8e1cab17b393afeea7aab6f59be8c233a59",
+      "speaker": "L3982",
+      "arm": "clean",
+      "input_sha256": "d708bf393feacb0642d281316f470cc8a75dc44c235a8c88bd6dc81ec5f81472",
+      "context": "E4",
+      "seed": "50001",
+      "metrics": {
+        "WER": 0.10344827586206896,
+        "U": 4.4994306564331055,
+        "W_poly_mean": 0.6730101725555298,
+        "E_mean": 0.6075021150493163,
+        "L_mean": 0.9791045164573919,
+        "R_poly_mean": 0.8860639790814151
+      },
+      "file": "chatterbox-clean.mp3",
+      "bytes": 211200,
+      "sha256": "e82ff0deda2be37049a2222f25c86e6309f88fad1ecda014526e305155abca52",
+      "original": {
+        "lufs": -26.31,
+        "dbtp": -5.0
+      },
+      "static_gain_db": 2.26,
+      "decoded": {
+        "lufs": -24.49,
+        "dbtp": -3.19
+      }
+    },
+    {
+      "model": "Chatterbox Turbo",
+      "source_sha256": "9e834e3ee5632e49154c13de2206679dff44926490e3fbd252173df54f23f501",
+      "speaker": "L3982",
+      "arm": "HC",
+      "input_sha256": "e0305ff2db149d3f1cc6a60d58a8439a6447e389e5533ae50725f109896721a6",
+      "context": "E4",
+      "seed": "50001",
+      "metrics": {
+        "WER": 0.034482758620689655,
+        "U": 4.276612281799316,
+        "W_poly_mean": -0.0003681512108487644,
+        "E_mean": 0.07246794515914187,
+        "L_mean": 0.7929109066243456,
+        "R_poly_mean": 0.6144058074457255
+      },
+      "file": "chatterbox-hc.mp3",
+      "bytes": 214560,
+      "sha256": "6315a844519fcdc5d6c815b4e36620d3eb3b3ed72c0645ee4130d02e2892b278",
+      "original": {
+        "lufs": -23.7,
+        "dbtp": -1.64
+      },
+      "static_gain_db": -0.35,
+      "decoded": {
+        "lufs": -24.5,
+        "dbtp": -2.44
+      }
+    },
+    {
+      "model": "Qwen3-TTS",
+      "speaker": "p257",
+      "context": "T2_R2",
+      "source_sha256": "0e5d2be138a5be3f66e2d03a2585be89c6d383b0535c294055afde6de7ad8d93",
+      "file": "qwen-original.mp3",
+      "bytes": 120000,
+      "sha256": "7915bd6fea15f8ce03cdd1216ed22671cbef73e75e9306a6bf58d92f4f245daa",
+      "static_gain_db": -5.59,
+      "decoded": {
+        "lufs": -24.49,
+        "dbtp": -6.86
+      }
+    },
+    {
+      "model": "Qwen3-TTS",
+      "speaker": "p257",
+      "context": "T2_R2",
+      "source_sha256": "0cb3288b7ea7d166eeec53b55dc287188e754a6e5fea8341b0996f4458af3c31",
+      "file": "qwen-edited.mp3",
+      "bytes": 120000,
+      "sha256": "f269de01ac26e87d86336a6e012a2d02da1094650c4fbf4e9d90a2aec0a6e7f1",
+      "static_gain_db": -5.6,
+      "decoded": {
+        "lufs": -24.5,
+        "dbtp": -6.87
+      }
+    },
+    {
+      "model": "Qwen3-TTS",
+      "speaker": "p257",
+      "context": "T2_R2",
+      "source_sha256": "c6d6dd8673684ed5d06bca0a08bdc98d8a860cc4f5d0cbc009c568dc4e4eed97",
+      "file": "qwen-clean.mp3",
+      "bytes": 171360,
+      "sha256": "b2bf56545e695d65aef6f1c59bf2b69a6c0a63821aa86a6f5072f081d6c678f3",
+      "static_gain_db": -3.91,
+      "decoded": {
+        "lufs": -24.48,
+        "dbtp": -5.78
+      }
+    },
+    {
+      "model": "Qwen3-TTS",
+      "speaker": "p257",
+      "context": "T2_R2",
+      "source_sha256": "adc9b6adfc33026b344fd5526e1aca6be5cca9d6386b64f9a4dc72e84d02c852",
+      "file": "qwen-protected.mp3",
+      "bytes": 166560,
+      "sha256": "80210ea195dd6b9a6d3b80311b9b9390086cd01a7b6bcbdcf99720a1f4cabb73",
+      "static_gain_db": -1.75,
+      "decoded": {
+        "lufs": -24.5,
+        "dbtp": -3.63
+      }
+    }
+  ]
+}
