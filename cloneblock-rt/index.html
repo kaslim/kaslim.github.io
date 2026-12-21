@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="transfer-design.css?v=paths">
   <link rel="stylesheet" href="design-extensions.css?v=paths">
   <link rel="stylesheet" href="results-summary.css?v=paths">
-  <link rel="stylesheet" href="voice-directions.css?v=3">
+  <link rel="stylesheet" href="voice-directions.css?v=4">
   <script src="transfer-design.js?v=paths-2" defer></script>
   <script src="voice-directions.js?v=2" defer></script>
 </head>
@@ -262,6 +262,77 @@
       <details class="evidence-note td-bounds"><summary data-zh="共同方向在什么条件下可以迁移？">When can a shared direction transfer?</summary><p data-zh="图中两条源方向为单位向量，允许步长为 1。计算须在同一波形坐标中使用方向固定的分数，灰色线段表示两个源方向的凸包。">The illustration uses unit source vectors and a unit step budget. Each score has a fixed sign convention in common waveform coordinates. The grey segment is the convex hull of the two source vectors.</p><div class="td-formula"><span>Δf<sub>i</sub>(d) = a<sub>i</sub>ᵀd + r<sub>i</sub>(d),　|r<sub>i</sub>(d)| ≤ H‖d‖²/2</span><span>max<sub>‖d‖≤ε</sub> min<sub>i</sub> a<sub>i</sub>ᵀd = ε dist(0, conv{a<sub>i</sub>})</span></div><p data-zh="第二式适用于完整欧氏球。原点落入响应凸包时，最优共同一阶收益等于零；这不排除其他字典、其他中心或非线性区域存在解。">The second identity assumes a complete Euclidean ball. If the origin lies in the response convex hull, the best common first-order gain equals zero; this does not rule out solutions in another dictionary, around another center or in a nonlinear region.</p><div class="td-formula"><span>a* = Σ<sub>i</sub> w<sub>i</sub>a<sub>i</sub> + e,　w ∈ Δ,　‖e‖ ≤ ν</span><span>∀i, a<sub>i</sub>ᵀd ≥ t　⇒</span><span>Δf*(d) ≥ t − ν‖d‖ − H*‖d‖²/2</span></div><p class="td-assumption" data-zh="需要相关源任务逐项的线性余量、接收模型覆盖误差及整个声明邻域内的余项界。估计方向还须扣除有依据的拟合误差；经验拟合残差不等于认证界。最差两项均值提高不自动满足逐项前提，正下界也不等于跨过人耳失败门槛。">This requires a per-task source margin, receiver coverage error and remainder bounds throughout the declared neighborhood. Estimated directions require an additional justified fit-error term; empirical residuals are not certified bounds. Improving a lower-tail mean does not establish the per-task premise, and a positive bound does not establish a human failure threshold.</p></details>
       <details class="evidence-note td-bounds"><summary data-zh="30 dB 分析的适用范围">Limits of the 30 dB analysis</summary><div class="td-formula"><span>‖δ‖² ≤ ‖x‖² × 10⁻³</span><span>𝒦<sub>z</sub> = {d : z + d ∈ x + 𝒦<sub>x</sub>}</span><span>V<sub>lin</sub> = min<sub>w∈Δ</sub> h<sub>𝒦z</sub>(Σ<sub>i</sub>w<sub>i</sub>a<sub>i</sub>)　</span><span>h<sub>𝒦</sub>(v) = sup<sub>d∈𝒦</sub> vᵀd,　ρ = sup<sub>d∈𝒦z</sub> ‖d‖</span></div><p data-zh="STRICT30 另含逐点、峰值、480 采样点局部块与固定 mask 约束。所有约束相对原始 x；中心移动不提供新预算。全局能量有余量，不代表某个局部块或方向还能放大。">STRICT30 also constrains pointwise changes, peaks, 480-sample local blocks and a fixed mask. Every constraint remains relative to the original x; moving the center provides no fresh budget. Remaining global energy does not mean a particular block or direction can be amplified.</p><p data-zh="支持函数等式要求非空、紧、凸的增量集合。人耳可接受域不假设凸；对非凸集合，右侧一般只是凸包松弛。只有在整个声明区域有可信余项界时，才可使用 Vtrue ≤ Vrelax + Hρ²/2 等条件性上界，并加入方向估计误差。有限探针不能认证这些全域常数，固定 RNG 也不会让离散生成链自动可微。">The support-function equality requires a nonempty compact convex increment set. Human acceptability is not assumed convex; for a nonconvex set, the right side is generally a convex-hull relaxation. A conditional upper bound such as Vtrue ≤ Vrelax + Hρ²/2 requires trustworthy remainder bounds over the entire declared region, plus direction-estimation error. Finite probes cannot certify those global constants, and fixed RNG does not make a discrete pipeline differentiable.</p><p class="td-assumption" data-zh="当前只能检验局部预测与有限预算下的可达实例，不能宣称整个 30 dB 域无解，也不能把 embedding 上界称为人耳保护上界。">Current experiments can test local predictions and finite-budget reachable instances. They cannot certify impossibility throughout the 30 dB domain or turn an embedding bound into a human protection bound.</p></details>
     </section>
+</section>
+
+<section class="chapter shell" id="plan2" aria-labelledby="plan2-title">
+  <header class="chapter-head">
+    <p class="eyebrow" data-zh="突破 1/√K 能量墙 / 下一阶段优化框架">Beyond the 1/√K wall / Next-stage optimization framework</p>
+    <h2 id="plan2-title" data-zh="原点梯度几乎垂直，&lt;br&gt;就一定找不到共同方向吗？">Nearly orthogonal at the origin.<br>Does a shared direction still exist?</h2>
+    <p class="lede" data-zh="把九个模型简化成九条固定直线，最弱一方的投影最多只有 0.349，约为三分之一。两个模型共用编码器，也只省下 0.40 dB。还有别的路吗？">Give each model a fixed line. Even with a shared encoder in two of the nine models, the weakest projection tops out at 0.349, about a third of the step. That saves just 0.40 dB. Can we do better?</p>
+  </header>
+
+  <div class="plan-steps">
+    <article class="pane">
+      <div class="plan-label"><b>01</b><span data-zh="突破几何死锁">Escape the 1D trap</span></div>
+      <h3 data-zh="从九条线，扩到九个面。">Look beyond a single line.</h3>
+      <p data-zh="给每个模型多找一个有效方向。哪怕原来的九条线互相垂直，九个面也可能共用一条轴。">Nine lines can be perpendicular. Give each a second direction and the nine planes could share an axis.</p>
+      <div class="plan-shift">
+        <span><small data-zh="固定直线">Fixed lines</small>0.349</span>
+        <span aria-hidden="true">→</span>
+        <span><small data-zh="若共用一条轴">With a shared axis</small>1.0</span>
+      </div>
+    </article>
+    <article class="pane">
+      <div class="plan-label"><b>02</b><span data-zh="利用非线性和已有余量">Adapt as the gains change</span></div>
+      <h3 data-zh="每走一步，先看谁落后。">Help the weakest model first.</h3>
+      <p data-zh="换几个起点，每步重算方向。比如，得分 0.91 的模型让出一点余量，先帮只有 0.08 的模型。">Try several starts and update each step. A model at 0.91 could give a little ground to one at 0.08.</p>
+      <div class="plan-shift">
+        <span><small data-zh="波形维度">Waveform dimensions</small>120,000</span>
+        <span aria-hidden="true">→</span>
+        <span><small data-zh="每步求解的权重">Weights per step</small>9</span>
+      </div>
+    </article>
+    <article class="pane">
+      <div class="plan-label"><b>03</b><span data-zh="查明瓶颈，再听效果">Diagnose, then listen</span></div>
+      <h3 data-zh="是分得少，还是互相抵消？">Do the edits cancel out?</h3>
+      <p data-zh="先把每份改动缩到三分之一，再对比单用和叠加的效果。最后试听噪声能否融入语音或场景。">Test each edit at a third of its strength, then mix them. Can speech or room sound mask the noise?</p>
+      <div class="plan-shift">
+        <span><small data-zh="单独测试幅度">Test amplitude</small>1/3</span>
+        <span aria-hidden="true">→</span>
+        <span><small data-zh="待测 · SceneGuard">Next · SceneGuard</small>26 dB</span>
+      </div>
+    </article>
+  </div>
+
+  <p class="plan-status">
+    <strong data-zh="合成几何验证已完成">Synthetic test complete</strong>
+    <span data-zh="12 万维隐式共享曲率算例中，原点起步停在 0.333，共享起点达到全局最优 2.014。待做 26 dB 真实多模型消融与跨架构留出测试。">In a 120,000-dimensional test with hidden shared curvature, starting at zero stalled at 0.333. A shared start reached the global optimum of 2.014. Next come real 26 dB multi-model ablations and tests on held-out architectures.</span>
+  </p>
+  <details class="evidence-note">
+    <summary data-zh="查看三步推理的精确数学公式与验证判据">Mathematical formulation &amp; stopping criteria</summary>
+    <ol class="plan-math">
+      <li>
+        <h4 data-zh="固定方向的共同投影">Shared projection for fixed directions</h4>
+        <div class="plan-equation">α* = min<sub>λ∈Δ</sub> √(λᵀBλ) ≈ 0.3491</div>
+        <p data-zh="B 为单位方向的内积矩阵，Δ 为权重单纯形。这里只保留 Seed-VC v2 与 CosyVoice 3 的 48.67° 夹角，其余设为直角。与完全正交的 1/3 相比，达到同等投影可省 0.40 dB。">B is the unit-direction Gram matrix and Δ the weight simplex. Only Seed-VC v2 and CosyVoice 3 keep their measured angle of 48.67°. All other pairs are orthogonal. Matching the 1/3 baseline saves 0.40 dB.</p>
+      </li>
+      <li>
+        <h4 data-zh="子空间的上下界">Bounds for the estimated subspaces</h4>
+        <div class="plan-equation">min<sub>m</sub> ‖P<sub>m</sub>d₀‖₂ ≤ β* = max<sub>‖d‖=1</sub> min<sub>m</sub> ‖P<sub>m</sub>d‖₂ ≤ √(λ<sub>max</sub>(Σ<sub>m</sub> P<sub>m</sub>) / 9)</div>
+        <p data-zh="用随机反向传播（VJP）估计局部子空间，Pₘ 为正交投影。任一单位方向 d₀ 给出下界，144 × 144 内积矩阵给出谱上界。以 1/3 为基准，从 20 到 26 dB 要求 β* ≥ 0.6651、最大特征值 ≥ 3.981（近似值）。达标仍需实测。">Estimate local projectors Pₘ with randomized reverse-mode VJPs. Any unit d₀ gives a lower bound and a 144 × 144 Gram matrix gives the upper bound. Relative to 1/3, moving from 20 to 26 dB requires β* ≥ 0.6651 and a top eigenvalue ≥ 3.981 (rounded). These are necessary conditions only.</p>
+      </li>
+      <li>
+        <h4 data-zh="保留已有收益的动态步进">Keep the gains already earned</h4>
+        <div class="plan-equation">p<sub>k</sub> = arg max<sub>δₖ+p∈C</sub> [min<sub>m</sub> (f<sub>m</sub>(δₖ) + g<sub>m,k</sub>ᵀp) <span>− pᵀHp / (2τₖ)],</span> <span>r<sub>k</sub> = Δ<sub>act</sub> / Δ<sub>pred</sub></span></div>
+        <p data-zh="25 dB 实测中心差分斜率比为 0.00257。以原声自身为参照时，平滑余弦距离的 Input-SV 梯度在原点为零。从 J、HC 或共享方向的非零点出发，每步保留当前分数 f、重算梯度 g，解九维对偶。预测增益非正时停止，实际与预测增益之比过低时缩步。">The measured slope ratio at 25 dB was 0.00257. Smooth Input-SV cosine distance to the original has zero gradient at zero edit. Start from J, HC or a shared edit. Keep scores f, update gradients g and solve the nine-variable dual. Stop if predicted gain is nonpositive. Backtrack if the gain ratio is too low.</p>
+      </li>
+      <li>
+        <h4 data-zh="从剂量对照到 SceneGuard">From the dose check to SceneGuard</h4>
+        <div class="plan-equation">c = γa, δ = diag(n<sub>s</sub>) Bc, <span>conv{∇<sub>c</sub> f<sub>m</sub>(0)} ∩ T<sub>+</sub>° = ∅</span></div>
+        <p data-zh="对比正交分量单用与叠加的效果，分清剂量和干扰。用正定 H 对听觉敏感频段加权，或固定场景声 nₛ 与调制基 B，约束系数 c 落在凸集内。梯度凸包与原点非负切锥的极锥不相交时，存在共同上升方向。按保留率 ηₛ 估算所需预算，再盲听自然度。">Compare one-third amplitude with combined orthogonal edits. Weight audible changes with positive-definite H or fix the ambience nₛ and basis B and optimize over convex coefficients. Common ascent requires the gradient hull to miss the polar of the nonnegative tangent cone. Use gain retention ηₛ to estimate the extra budget, then test naturalness by ear.</p>
+      </li>
+    </ol>
+  </details>
 </section>
 
 <section class="chapter shell" id="energy" aria-labelledby="energy-title"><header class="chapter-head">

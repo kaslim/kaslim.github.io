@@ -117,6 +117,45 @@
 #transfer-design .td-geometry-layout { align-items:center; }
 #transfer-design .td-geometry-figure svg { max-height:342px; }
 #transfer-design .td-geometry-figure figcaption { max-width:520px; margin-inline:auto; }
+
+/* From fixed directions to a shared edit */
+#plan2 .plan-steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--gap); }
+#plan2 .pane { display:flex; flex-direction:column; }
+#plan2 .plan-label { display:flex; align-items:center; gap:10px; color:var(--teal); font-size:13px; font-weight:600; line-height:1.4; }
+#plan2 .plan-label b { font:600 14px/1 var(--mono); border-right:1px solid var(--line); padding-right:10px; }
+#plan2 h3 { font-size:clamp(21px,1.8vw,26px); margin-top:14px; }
+#plan2 .pane p { margin:9px 0 20px; font-size:15px; line-height:1.55; }
+#plan2 .plan-shift {
+  margin-top:auto; border-top:1px solid var(--line); padding-top:14px;
+  display:grid; grid-template-columns:1fr auto 1fr; gap:8px; align-items:end;
+  font:500 clamp(28px,2.4vw,36px)/1.1 var(--serif);
+}
+#plan2 .plan-shift small { display:block; font:500 13px/1.35 Arial,"PingFang SC",sans-serif; color:var(--muted); margin-bottom:5px; }
+#plan2 .plan-shift span[aria-hidden] { font:400 22px/1.5 Arial,sans-serif; color:var(--muted); }
+#plan2 .plan-shift span:last-child { text-align:right; color:var(--teal); }
+#plan2 .plan-status {
+  display:flex; align-items:baseline; gap:16px; background:var(--pale); border-left:3px solid var(--teal);
+  margin:var(--gap) 0 0; padding:13px 18px; font-size:15px; line-height:1.6; text-wrap:pretty;
+}
+#plan2 .plan-status strong { flex:none; color:var(--teal); }
+#plan2 .plan-math { list-style:none; margin:15px 0 0; padding:0; }
+#plan2 .plan-math li { display:grid; grid-template-columns:minmax(150px,22%) 1fr; gap:5px 24px; border-top:1px solid var(--line); padding:16px 0; }
+#plan2 .plan-math h4 { grid-row:span 2; margin:0; font:600 15px/1.6 Arial,"PingFang SC",sans-serif; color:var(--ink); }
+#plan2 .plan-math p { margin:0; font-size:14px; line-height:1.6; color:var(--muted); text-wrap:pretty; }
+#plan2 .plan-equation { color:var(--teal); font:17px/1.55 "Cambria Math","Times New Roman",serif; overflow-wrap:anywhere; }
+#plan2 .plan-equation span { display:inline-block; }
+#plan2 .plan-equation :is(sub,sup) { font-size:.75em; line-height:0; }
+@media (max-width: 980px) {
+  #plan2 .plan-steps, #plan2 .plan-math li { grid-template-columns:1fr; }
+  #plan2 .plan-steps { gap:12px; }
+  #plan2 h3 { margin-top:8px; }
+  #plan2 .pane p { margin:6px 0 13px; }
+  #plan2 .plan-shift { padding-top:10px; }
+  #plan2 .plan-status { display:block; padding:12px 15px; font-size:14px; }
+  #plan2 .plan-status strong { display:block; margin-bottom:4px; }
+  #plan2 .plan-math h4 { grid-row:auto; }
+}
+
 /* Fixed-energy comparison and listening gallery */
 .energy-scale { padding:20px var(--pad); margin-bottom:var(--gap); }
 .energy-line { display:grid; grid-template-columns:76px 1fr 80px 110px; align-items:center; gap:20px; border-top:1px solid var(--line); margin-top:12px; padding-top:10px; }
