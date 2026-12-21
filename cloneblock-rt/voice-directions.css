@@ -133,11 +133,6 @@
 #plan2 .plan-shift small { display:block; font:500 13px/1.35 Arial,"PingFang SC",sans-serif; color:var(--muted); margin-bottom:5px; }
 #plan2 .plan-shift span[aria-hidden] { font:400 22px/1.5 Arial,sans-serif; color:var(--muted); }
 #plan2 .plan-shift span:last-child { text-align:right; color:var(--teal); }
-#plan2 .plan-status {
-  display:flex; align-items:baseline; gap:16px; background:var(--pale); border-left:3px solid var(--teal);
-  margin:var(--gap) 0 0; padding:13px 18px; font-size:15px; line-height:1.6; text-wrap:pretty;
-}
-#plan2 .plan-status strong { flex:none; color:var(--teal); }
 #plan2 .plan-math { list-style:none; margin:15px 0 0; padding:0; }
 #plan2 .plan-math li { display:grid; grid-template-columns:minmax(150px,22%) 1fr; gap:5px 24px; border-top:1px solid var(--line); padding:16px 0; }
 #plan2 .plan-math h4 { grid-row:span 2; margin:0; font:600 15px/1.6 Arial,"PingFang SC",sans-serif; color:var(--ink); }
@@ -151,8 +146,6 @@
   #plan2 h3 { margin-top:8px; }
   #plan2 .pane p { margin:6px 0 13px; }
   #plan2 .plan-shift { padding-top:10px; }
-  #plan2 .plan-status { display:block; padding:12px 15px; font-size:14px; }
-  #plan2 .plan-status strong { display:block; margin-bottom:4px; }
   #plan2 .plan-math h4 { grid-row:auto; }
 }
 
