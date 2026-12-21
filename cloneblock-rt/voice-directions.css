@@ -139,24 +139,25 @@
 #listen .player-row h4 span { display:block; font-size:12px; font-weight:500; white-space:nowrap; }
 #listen .player-row > div:nth-child(5) label { color:var(--teal); }
 #listen .player-row p.row-note { font-size:14px; color:var(--muted); grid-column:2/-1; margin:0; line-height:1.45; }
-#listen .pair-blurb { margin:0 0 18px; max-width:880px; color:var(--muted); font-size:16px; }
-.two-clones { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:18px; font-size:14px; font-weight:600; }
-.two-clones i { display:none; }
-.two-clones > div:last-child, .pair-readings b { color:var(--teal); }
-.two-clones audio { margin-top:8px; height:40px; }
-.pair-readings { margin:18px 0 0; }
-.pair-readings > div { border-top:1px solid var(--line); display:flex; justify-content:space-between; font-size:15px; padding:8px 0; }
-.pair-readings dd { display:grid; grid-template-columns:57px 48px 57px; text-align:right; margin:0; }
-.pair-readings i { color:var(--muted); text-align:center; font-style:normal; }
-#listen .table-wrap { overflow-x:auto; }
+#listen .row-note strong { color:var(--teal); font-variant-numeric:tabular-nums; margin-right:12px; white-space:nowrap; }
+#listen .row-note > span:first-child { color:var(--ink); font-weight:600; }
+#listen .gallery-hint { margin:14px 0 0; }
+#listen .gallery-credit { margin:20px 0 0; }
+#listen .evidence-box th:first-child { min-width:168px; }
+@media(min-width:1081px) {
+  #listen .player-row { grid-template-columns:108px repeat(4,minmax(0,1fr)); }
+}
 @media(max-width:1090px) {
   .cross-check .step-chart { grid-template-columns:1fr; gap:4px; }
   .cross-check .voice-pair { grid-template-columns:1fr 1fr; }
   .cross-check .voice-pair span:last-child { display:inline; }
   .compass { grid-template-columns:1.2fr minmax(330px,1fr); }
   #angle-readings button { font-size:14px; grid-template-columns:1fr 38px 75px; gap:8px; padding-block:9px; }
+}
+@media(max-width:1080px) {
   #listen .player-row p.row-note { grid-column:1/-1; }
   #listen .player-row h4 span { margin-left:10px; display:inline; }
+  #listen .row-note > span:last-child { display:block; margin-top:4px; }
 }
 @media(max-width:920px) {
   .compass { grid-template-columns:1fr; }
@@ -167,7 +168,6 @@
   .dose-numbers { gap:14px; }
   .range-plot .measure { grid-template-columns:79px 1fr 74px; gap:8px; }
   .range-plot .measure b { font-size:16px; }
-  .chapter .audition-pair { grid-template-columns:1fr; }
 }
 @media(max-width:740px) {
   #signal-path .entry-map,.chapter .sv-pair,.cross-check,.chapter .levels { grid-template-columns:1fr; }
@@ -193,15 +193,12 @@
   .pair-metrics strong { font-size:34px; }
   .dose-numbers strong { font-size:24px; }
   .sv-pair .fig-label,.levels .fig-label { font-size:13px; }
-  .chapter .pane > p,.chapter .cross-check p,#listen .pair-blurb { font-size:14px; }
+  .chapter .pane > p,.chapter .cross-check p { font-size:14px; }
   .chapter .takeaway { font-size:15px; }
   .entry-map .entry-row p { font-size:14px; }
   .ov-head { gap:6px; margin-block:28px 12px; }
   #listen .player-row { gap:12px; }
   #listen .player-row p.row-note { font-size:13px; }
-  .two-clones { gap:10px; font-size:13px; }
-  .pair-readings > div { font-size:14px; }
-  .pair-readings dd { grid-template-columns:48px 30px 48px; }
   .cross-check { gap:16px; }
   .cross-check .step-chart { width:100%; }
   .cross-check .voice-pair strong { display:inline; font-size:21px; }
@@ -210,7 +207,6 @@
   .sv-pair .pane h3,.levels .pane h3 { font-size:22px; }
 }
 @media(max-width:370px) {
-  .two-clones { grid-template-columns:1fr; }
   .angle-facts > div { display:block; }
   .angle-facts p { margin-top:6px; }
   .dose-numbers { flex-wrap:wrap; }

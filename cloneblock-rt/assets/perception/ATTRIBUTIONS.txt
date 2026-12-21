@@ -21,6 +21,10 @@ Nailoong: official Nailoong / Seventh Impression website. Copyright retained by 
 https://www.nailoong.com/business/ipIncubation/
 
 SPEECH CORPORA AND RESEARCH EXAMPLES
+EARS: Julius Richter, Yi-Chiao Wu, Steven Krenn, Simon Welker, Bunlong Lay, Shinji Watanabe, Alexander Richard and Timo Gerkmann (2024). Expressive Anechoic Recordings of Speech, CC BY-NC 4.0. Used in the noncommercial research listening gallery. Reference voice p096 and source speech p060 E1. The gallery includes one reference, three experimental edits and six synthetic voice conversions by Seed-VC v2. The reference and three edits share a fixed playback gain. The synthetic clips were level-matched individually. Full-length mono MP3 copies, 160 kbps. See audio/listening.json for source and playback hashes, gains and ratings.
+https://github.com/facebookresearch/ears_dataset
+https://creativecommons.org/licenses/by-nc/4.0/
+
 VCTK: Junichi Yamagishi, Christophe Veaux, Kirsten MacDonald (2019), CSTR VCTK Corpus version 0.92, University of Edinburgh CSTR. DOI:10.7488/ds/2645. CC BY 4.0. Used in the Enkidu reproduction, OpenVoice pilot cases, and v46 visualizations. Corpus recordings were resampled/canonicalized for the experiments; protected references contain constructed perturbations; cloned outputs are synthetic. These are research examples, not genuine new speech by corpus speakers.
 https://datashare.ed.ac.uk/handle/10283/3443
 LibriTTS: Heiga Zen et al. (2019), LibriTTS: A Corpus Derived from LibriSpeech for Text-to-Speech. OpenSLR SLR60, CC BY 4.0. Used for SafeSpeech G003, speaker5339, utterance5339_14134_000004_000000. Cloned outputs are synthetic.

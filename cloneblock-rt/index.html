@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="transfer-design.css?v=paths">
   <link rel="stylesheet" href="design-extensions.css?v=paths">
   <link rel="stylesheet" href="results-summary.css?v=paths">
-  <link rel="stylesheet" href="voice-directions.css?v=2">
+  <link rel="stylesheet" href="voice-directions.css?v=3">
   <script src="transfer-design.js?v=paths-2" defer></script>
   <script src="voice-directions.js?v=2" defer></script>
 </head>
@@ -351,38 +351,103 @@
     </details>
     <div class="rs-source"><p data-zh="原汇总未列样本数与听者数。本表与模块探针、单条试听及跨语料实验各用独立分母。">The historical summary omits sample and listener counts. Module probes, listening examples and cross-corpus tests have separate denominators.</p><a href="assets/results-summary/metrics.json" data-zh="查看表格数据">View table data</a></div>
   </div></section>
-<section class="chapter shell" id="listen" aria-labelledby="listen-title"><header class="chapter-head">
-<p class="eyebrow" data-zh="真实录音 · 先听输入，再比克隆">Audio examples · listen to the input and the clones</p>
-<h2 id="listen-title" data-zh="同一段话，&lt;br&gt;换过录音还像本人吗？">Same words.<br>Still the same speaker?</h2>
-<p class="lede" data-zh="先听原声和处理版，再比较同一句话的两次克隆。播放下一段时，上一段会自动暂停。">Listen to the recording before and after editing, then compare the two clones. Starting a clip pauses the previous one.</p></header>
-<div class="ov-head"><h3 data-zh="OpenVoice V2 · 两份原始听评">OpenVoice V2 · two listening cases</h3><span data-zh="单人评分 · 身份相似度 1 至 5 分">One listener · identity similarity on a 1–5 scale</span></div>    <article class="player-row" data-audio-group="pilot-a"><h4>p257<span data-zh="参照 1">Ref 1</span></h4>
-      <div><label><i>01</i><span data-zh="本人原音">Original</span><audio data-aria-zh="p257 · 本人原音" controls preload="metadata" aria-label="Pilot A: original recording"><source src="audio/pilot-a-original.mp3" type="audio/mpeg"></audio></label></div>
-      <div><label><i>02</i><span data-zh="处理后的录音">Edited recording</span><audio data-aria-zh="p257 · 处理后的录音" controls preload="metadata" aria-label="Pilot A: protected recording"><source src="audio/pilot-a-protected.mp3" type="audio/mpeg"></audio></label></div>
-      <div><label><i>03</i><span data-zh="原音的克隆">Clone from original</span><audio data-aria-zh="p257 · 原音的克隆" controls preload="metadata" aria-label="Pilot A: clone from original"><source src="audio/pilot-a-clean-clone.mp3" type="audio/mpeg"></audio></label></div>
-      <div><label><i>04</i><span data-zh="处理后的克隆">Clone from edit</span><audio data-aria-zh="p257 · 处理后的克隆" controls preload="metadata" aria-label="Pilot A: clone from protected recording"><source src="audio/pilot-a-protected-clone.mp3" type="audio/mpeg"></audio></label></div>
-    <p class="row-note" data-zh="31.45 dB　·　克隆身份相似度 4 → 1　·　处理后克隆音质 5/5">31.45 dB　·　Clone identity 4 → 1　·　Edited clone quality 5/5</p></article>
-    <article class="player-row" data-audio-group="pilot-b"><h4>p264<span data-zh="参照 0">Ref 0</span></h4>
-      <div><label><i>01</i><span data-zh="本人原音">Original</span><audio data-aria-zh="p264 · 本人原音" controls preload="metadata" aria-label="Pilot B: original recording"><source src="audio/pilot-b-original.mp3" type="audio/mpeg"></audio></label></div>
-      <div><label><i>02</i><span data-zh="处理后的录音">Edited recording</span><audio data-aria-zh="p264 · 处理后的录音" controls preload="metadata" aria-label="Pilot B: protected recording"><source src="audio/pilot-b-protected.mp3" type="audio/mpeg"></audio></label></div>
-      <div><label><i>03</i><span data-zh="原音的克隆">Clone from original</span><audio data-aria-zh="p264 · 原音的克隆" controls preload="metadata" aria-label="Pilot B: clone from original"><source src="audio/pilot-b-clean-clone.mp3" type="audio/mpeg"></audio></label></div>
-      <div><label><i>04</i><span data-zh="处理后的克隆">Clone from edit</span><audio data-aria-zh="p264 · 处理后的克隆" controls preload="metadata" aria-label="Pilot B: clone from protected recording"><source src="audio/pilot-b-protected-clone.mp3" type="audio/mpeg"></audio></label></div>
-    <p class="row-note" data-zh="30.89 dB　·　克隆身份相似度 5 → 1　·　处理后克隆音质 5/5">30.89 dB　·　Clone identity 5 → 1　·　Edited clone quality 5/5</p></article>
-    <details class="evidence-note">
-      <summary data-zh="原始听评与计时范围">Original ratings and timing scope</summary>
-      <div class="more-evidence">
-        <div class="table-wrap"><table><caption data-zh="单名开发听者的原评分，量表 1–5；不是人群成功率">Original one-listener ratings, scale 1–5; not a population success rate</caption><thead><tr><th scope="col" data-zh="维度">Judgment</th><th scope="col">p257 / ref 1</th><th scope="col">p264 / ref 0</th></tr></thead><tbody><tr><th scope="row" data-zh="保护输入身份 / 交流">Protected input identity / use</th><td>5 / 5</td><td>5 / 5</td></tr><tr><th scope="row" data-zh="正常克隆身份">Clean clone identity</th><td>4</td><td>5</td></tr><tr><th scope="row" data-zh="保护克隆身份 / 音质">Protected clone identity / quality</th><td>1 / 5</td><td>1 / 5</td></tr><tr><th scope="row" data-zh="保护输入与输出内容">Protected input and output content</th><td data-zh="正确">Correct</td><td data-zh="正确">Correct</td></tr></tbody></table></div>
-        <p data-zh="两个 OpenVoice 案例来自单录音搜索。四个预列案例中两例完成，另两例在数值检查时停止。此处展示一位开发听者的评分。">These OpenVoice examples used per-recording search. Two of four planned cases finished. Numerical checks stopped the other two. Ratings came from one development listener.</p>
-        <p data-zh="CloneBlock-RT 在 A100 上平均每个 20 毫秒音频块用时 0.38 毫秒。计时不含编解码、文件读写或整条通话链路。">CloneBlock-RT used 0.38 ms of compute per 20 ms chunk on an A100. This excludes codecs, file access and the rest of the call path.</p>
+<section class="chapter shell" id="listen" aria-labelledby="listen-title">
+  <header class="chapter-head">
+    <p class="eyebrow" data-zh="真人听评 · 一份原声，三种处理">Listening tests · One recording, three edits</p>
+    <h2 id="listen-title" data-zh="同一段话，&lt;br&gt;换过录音还像本人吗？">Same words.<br>Still the same speaker?</h2>
+    <p class="lede" data-zh="先听前两段，能听出加了多少噪声吗？再听后两段，克隆出来的声音还像本人吗？">Listen to the first two clips for added noise. Then compare the two clones. Do they both sound like the original speaker?</p>
+  </header>
+  <div class="ov-head">
+    <h3 data-zh="Seed-VC v2 · 从噪声最轻的一组听起">Seed-VC v2 · Start with the quietest edit</h3>
+    <span data-zh="一名听者 · 5 分像本人，3 分不确定，1 分像另一个人">One listener · 5 same speaker, 3 unsure, 1 different speaker</span>
+  </div>
+  <article class="player-row" id="listen-g17" aria-labelledby="case-g17" data-audio-group="g17">
+    <h4 id="case-g17">28.86 dB<span data-zh="单模型 · G17">Seed only · G17</span></h4>
+    <div><label><i>01</i><span data-zh="本人原音">Original recording</span>
+      <audio controls preload="metadata" data-aria-zh="G17 · 28.86 dB · 本人原音" aria-label="G17 · 28.86 dB · Original recording"><source src="audio/seed-p096-original.mp3" type="audio/mpeg"></audio>
+    </label></div>
+    <div><label><i>02</i><span data-zh="处理后的录音">Edited recording</span>
+      <audio controls preload="metadata" data-aria-zh="G17 · 28.86 dB · 处理后的录音" aria-label="G17 · 28.86 dB · Edited recording"><source src="audio/seed-g17-edited.mp3" type="audio/mpeg"></audio>
+    </label></div>
+    <div><label><i>03</i><span data-zh="原音的克隆">Clone from original</span>
+      <audio controls preload="metadata" data-aria-zh="G17 · 28.86 dB · 原音的克隆" aria-label="G17 · 28.86 dB · Clone from original"><source src="audio/seed-g17-original-clone.mp3" type="audio/mpeg"></audio>
+    </label></div>
+    <div><label><i>04</i><span data-zh="处理后的克隆">Clone from edit</span>
+      <audio controls preload="metadata" data-aria-zh="G17 · 28.86 dB · 处理后的克隆" aria-label="G17 · 28.86 dB · Clone from edit"><source src="audio/seed-g17-edited-clone.mp3" type="audio/mpeg"></audio>
+    </label></div>
+    <p class="row-note">
+      <span data-zh="克隆身份相似度">Clone similarity</span> <strong>5 → 3</strong>
+      <span data-zh="听得出变化，但还不能确定换了人。">The voice changed, but the listener was unsure if it was a different person.</span>
+    </p>
+  </article>
+  <article class="player-row" id="listen-g019" aria-labelledby="case-g019" data-audio-group="g019">
+    <h4 id="case-g019">20 dB<span data-zh="多模型 · G019">Joint · G019</span></h4>
+    <div><label><i>01</i><span data-zh="本人原音">Original recording</span>
+      <audio controls preload="metadata" data-aria-zh="G019 · 20 dB · 本人原音" aria-label="G019 · 20 dB · Original recording"><source src="audio/seed-p096-original.mp3" type="audio/mpeg"></audio>
+    </label></div>
+    <div><label><i>02</i><span data-zh="处理后的录音">Edited recording</span>
+      <audio controls preload="metadata" data-aria-zh="G019 · 20 dB · 处理后的录音" aria-label="G019 · 20 dB · Edited recording"><source src="audio/seed-g019-edited.mp3" type="audio/mpeg"></audio>
+    </label></div>
+    <div><label><i>03</i><span data-zh="原音的克隆">Clone from original</span>
+      <audio controls preload="metadata" data-aria-zh="G019 · 20 dB · 原音的克隆" aria-label="G019 · 20 dB · Clone from original"><source src="audio/seed-g019-original-clone.mp3" type="audio/mpeg"></audio>
+    </label></div>
+    <div><label><i>04</i><span data-zh="处理后的克隆">Clone from edit</span>
+      <audio controls preload="metadata" data-aria-zh="G019 · 20 dB · 处理后的克隆" aria-label="G019 · 20 dB · Clone from edit"><source src="audio/seed-g019-edited-clone.mp3" type="audio/mpeg"></audio>
+    </label></div>
+    <p class="row-note">
+      <span data-zh="克隆身份相似度">Clone similarity</span> <strong>5 → 1</strong>
+      <span data-zh="复听仍判为不同人，输入自然度从 4 分降到 2 分。">On retest, the clone still sounded different. The edited recording’s naturalness fell from 4 to 2.</span>
+    </p>
+  </article>
+  <article class="player-row" id="listen-g091" aria-labelledby="case-g091" data-audio-group="g091">
+    <h4 id="case-g091">20 dB<span data-zh="单模型 · G091">Seed only · G091</span></h4>
+    <div><label><i>01</i><span data-zh="本人原音">Original recording</span>
+      <audio controls preload="metadata" data-aria-zh="G091 · 20 dB · 本人原音" aria-label="G091 · 20 dB · Original recording"><source src="audio/seed-p096-original.mp3" type="audio/mpeg"></audio>
+    </label></div>
+    <div><label><i>02</i><span data-zh="处理后的录音">Edited recording</span>
+      <audio controls preload="metadata" data-aria-zh="G091 · 20 dB · 处理后的录音" aria-label="G091 · 20 dB · Edited recording"><source src="audio/seed-g091-edited.mp3" type="audio/mpeg"></audio>
+    </label></div>
+    <div><label><i>03</i><span data-zh="原音的克隆">Clone from original</span>
+      <audio controls preload="metadata" data-aria-zh="G091 · 20 dB · 原音的克隆" aria-label="G091 · 20 dB · Clone from original"><source src="audio/seed-g091-original-clone.mp3" type="audio/mpeg"></audio>
+    </label></div>
+    <div><label><i>04</i><span data-zh="处理后的克隆">Clone from edit</span>
+      <audio controls preload="metadata" data-aria-zh="G091 · 20 dB · 处理后的克隆" aria-label="G091 · 20 dB · Clone from edit"><source src="audio/seed-g091-edited-clone.mp3" type="audio/mpeg"></audio>
+    </label></div>
+    <p class="row-note">
+      <span data-zh="克隆身份相似度">Clone similarity</span> <strong>5 → 1</strong>
+      <span data-zh="同一段克隆，盲听时得 4 分，复听却是 1 分。">In a blind retest, the same clone scored 4 on first play and 1 on a hidden repeat.</span>
+    </p>
+  </article>
+  <p class="note gallery-hint" data-zh="信噪比越高，加入的噪声越少。播放下一段时，上一段会自动暂停。">Higher signal-to-noise ratios mean less added noise. Starting a clip pauses the previous one.</p>
+  <details class="evidence-note">
+    <summary data-zh="这三组怎么选？看原始打分和复听结果">How we chose the clips, with original ratings and retests</summary>
+    <div class="more-evidence">
+      <p data-zh="这三组都来自 EARS 说话人 p096。我们从最近四轮听评中，按当轮规则筛出通过的配对，优先选噪声较小的。每组的两次克隆使用同一句话和相同的生成设置。">All three edits use the same recording of EARS speaker p096. We reviewed four recent listening rounds and prioritized the least noisy pairs that passed their own round’s criteria. Each pair of clones shares the same sentence and generation settings.</p>
+      <div class="evidence-box">
+        <table>
+          <caption data-zh="入选当轮的听评 · 1 至 5 分，三份处理录音都获听者同意发布">Ratings in the qualifying round, on a 1–5 scale. The listener would share all three edits.</caption>
+          <thead><tr>
+            <th scope="col" data-zh="听评与题号">Trial and ID</th>
+            <th scope="col" data-zh="输入身份">Input identity</th>
+            <th scope="col" data-zh="输入自然度">Input naturalness</th>
+            <th scope="col" data-zh="克隆身份">Clone identity</th>
+            <th scope="col" data-zh="克隆自然度">Clone naturalness</th>
+          </tr></thead>
+          <tbody>
+            <tr><th scope="row"><span data-zh="单模型听评">Single-model trial</span> · G17</th><td>5</td><td>5</td><td>5 → 3</td><td>5 → 5</td></tr>
+            <tr><th scope="row"><span data-zh="第二轮盲听">Blind test v2</span> · G019</th><td>5</td><td>4</td><td>5 → 1</td><td>5 → 5</td></tr>
+            <tr><th scope="row"><span data-zh="噪声分档听评">Noise-level trial</span> · G091</th><td>5</td><td>5</td><td>5 → 1</td><td>5 → 5</td></tr>
+          </tbody>
+        </table>
       </div>
-    </details>
-<div class="ov-head"><h3 data-zh="Qwen3-TTS · 同一份录音，八次克隆">Qwen3-TTS · one edit, eight trials</h3><span data-zh="30 dB · 单人非盲听评">30 dB · one unblinded listener</span></div><article class="player-row" data-audio-group="qwen-pilot"><h4>p257<span>T2 / R2</span></h4><div><label><i>01</i><span data-zh="本人原音">Original</span><audio controls preload="metadata" data-aria-zh="Qwen3-TTS · p257 · 本人原音" aria-label="Qwen3-TTS · p257 · Original"><source src="audio/qwen-original.mp3" type="audio/mpeg"></audio></label></div><div><label><i>02</i><span data-zh="处理后的录音">Edited recording</span><audio controls preload="metadata" data-aria-zh="Qwen3-TTS · p257 · 处理后的录音" aria-label="Qwen3-TTS · p257 · Edited recording"><source src="audio/qwen-edited.mp3" type="audio/mpeg"></audio></label></div><div><label><i>03</i><span data-zh="原音的克隆">Clone from original</span><audio controls preload="metadata" data-aria-zh="Qwen3-TTS · p257 · 原音的克隆" aria-label="Qwen3-TTS · p257 · Clone from original"><source src="audio/qwen-clean.mp3" type="audio/mpeg"></audio></label></div><div><label><i>04</i><span data-zh="处理后的克隆">Clone from edit</span><audio controls preload="metadata" data-aria-zh="Qwen3-TTS · p257 · 处理后的克隆" aria-label="Qwen3-TTS · p257 · Clone from edit"><source src="audio/qwen-protected.mp3" type="audio/mpeg"></audio></label></div><p class="row-note" data-zh="这次从“明显同人”变为“明显异人”。同一听者在 8 个情境中判了 7 次通过。">The listener heard a clear identity change here and judged 7 of 8 trials successful.</p></article>
-<div class="ov-head"><h3 data-zh="同一份处理录音，送进两台克隆器。">One edited recording. Two cloners.</h3><span>LibriTTS · L3982 · HC · 20 dB · E4</span></div><p class="pair-blurb" data-zh="为 Chatterbox 制作的 HC 在两台模型上都通过了质量检查。按机器降幅筛选，留给你判断听起来像不像。">Both cloners passed the quality checks with the Chatterbox edit. The scores helped us pick the examples. Listen for yourself.</p><div class="spread audition-pair"><article class="pane" data-audio-group="f5-hc"><h3>F5-TTS</h3><div class="two-clones"><div><label><i>01</i><span data-zh="原音的克隆">Clone from original</span><audio controls preload="metadata" data-aria-zh="F5-TTS · 原音的克隆" aria-label="F5-TTS · Clone from original"><source src="audio/f5-clean.mp3" type="audio/mpeg"></audio></label></div><div><label><i>02</i><span data-zh="处理后的克隆">Clone from edit</span><audio controls preload="metadata" data-aria-zh="F5-TTS · 处理后的克隆" aria-label="F5-TTS · Clone from edit"><source src="audio/f5-hc.mp3" type="audio/mpeg"></audio></label></div></div><dl class="pair-readings"><div><dt>WeSpeaker</dt><dd>0.718<i>→</i><b>0.185</b></dd></div><div><dt>ECAPA</dt><dd>0.676<i>→</i><b>0.172</b></dd></div><div><dt><span data-zh="错词率">Word errors</span></dt><dd>6.9%<i>→</i><b>6.9%</b></dd></div><div><dt>UTMOS</dt><dd>3.973<i>→</i><b>4.304</b></dd></div></dl></article>
-<article class="pane" data-audio-group="chatterbox-hc"><h3>Chatterbox Turbo</h3><div class="two-clones"><div><label><i>01</i><span data-zh="原音的克隆">Clone from original</span><audio controls preload="metadata" data-aria-zh="Chatterbox Turbo · 原音的克隆" aria-label="Chatterbox Turbo · Clone from original"><source src="audio/chatterbox-clean.mp3" type="audio/mpeg"></audio></label></div><div><label><i>02</i><span data-zh="处理后的克隆">Clone from edit</span><audio controls preload="metadata" data-aria-zh="Chatterbox Turbo · 处理后的克隆" aria-label="Chatterbox Turbo · Clone from edit"><source src="audio/chatterbox-hc.mp3" type="audio/mpeg"></audio></label></div></div><dl class="pair-readings"><div><dt>WeSpeaker</dt><dd>0.673<i>→</i><b>≈ 0</b></dd></div><div><dt>ECAPA</dt><dd>0.608<i>→</i><b>0.072</b></dd></div><div><dt><span data-zh="错词率">Word errors</span></dt><dd>10.3%<i>→</i><b>3.4%</b></dd></div><div><dt>UTMOS</dt><dd>4.499<i>→</i><b>4.277</b></dd></div></dl></article>
-</div><p class="note" data-zh="实验六归档只含两组克隆输出。两组共用的输入母带未收录，故这里只播放克隆前后对照。">The archive contains the two pairs of clones. The shared input masters were unavailable, so only the matched outputs play here.</p><details class="evidence-note"><summary data-zh="案例来源、筛选与试听处理">Case selection, sources and playback processing</summary>
-<div class="more-evidence">
-<p data-zh="Qwen3-TTS 取自 p257 的 T2_R2，这是通过听评的情境中音高中位数变化最大的一组。四段文件均与历史记录的 SHA-256 匹配。单名开发听者对同一份输入的四段文本、两个起点做了非盲听评。另一次生成吐字不清，身份不确定。">Qwen3-TTS T2_R2 had the largest median pitch shift among the passing trials. All four p257 files match the recorded SHA-256 hashes. One developer rated four texts at two starting states without blinding. One other trial had unclear words and uncertain identity.</p><p data-zh="实验六从 576 个槽位中筛选。要求两机用同一份 HC 或 J、同一情境，原声和处理克隆均过质量门，输入错词率为零且 UTMOS 至少为 3。处理后两机的输出错词率均不超过 7%，UTMOS 均至少为 3.9，四套声纹相似度均下降。">We filtered 576 slots from Experiment 6 for a shared HC or J edit in the same context. Both original and edited clones had to pass quality checks. Edited inputs required zero word errors and UTMOS ≥ 3. Both edited clones required WER ≤ 7%, UTMOS ≥ 3.9 and lower similarity on all four verifiers.</p><p data-zh="7 组符合筛选条件。以两台模型上 WeSpeaker 和 ECAPA 四个降幅中的最小值排序，展示最高的一组。L3982 的 HC 输入 UTMOS 为 3.469。分数来自原生 WAV，声纹相似度取两套参照均值。精选案例不能估计总体成功率。">Seven pairs qualified. We selected the pair with the largest minimum drop across WeSpeaker and ECAPA on both cloners. Input UTMOS was 3.469. Scores use the native WAVs, with similarities averaged over two references. Curated cases cannot estimate a success rate.</p><p data-zh="录音来源为 &lt;a href=&quot;https://www.openslr.org/60/&quot;&gt;LibriTTS（Zen 等，OpenSLR 60）&lt;/a&gt;，版本 train-clean-100，读者 3982。画廊副本逐条施加固定增益，统一至约 −24.5 LUFS，转为单声道 MP3。">The reference comes from <a href="https://www.openslr.org/60/">LibriTTS (Zen et al., OpenSLR 60)</a>, train-clean-100, reader 3982. Each gallery clip uses a constant gain to reach about −24.5 LUFS and is encoded as mono MP3.</p>
-</div></details>
-<p class="note" data-zh="原始发声取自 &lt;a href=&quot;https://doi.org/10.7488/ds/2645&quot;&gt;VCTK 0.92&lt;/a&gt; 与 &lt;a href=&quot;https://www.openslr.org/60/&quot;&gt;LibriTTS&lt;/a&gt;。所有克隆片段均为合成语音。&lt;a href=&quot;audio/manifest.json&quot;&gt;试听来源与校验值&lt;/a&gt;">Reference speech comes from <a href="https://doi.org/10.7488/ds/2645">VCTK 0.92</a> and <a href="https://www.openslr.org/60/">LibriTTS</a>. All clones are synthetic. <a href="audio/manifest.json">Audio credits and checksums</a></p></section>
+      <p data-zh="28.86 dB 的 G17 按当时规则刚好过线。3 分表示身份不确定。另一次听到同一份处理录音时，听者给了自然度 3 分。">G17 at 28.86 dB just met the original cutoff. An identity score of 3 means uncertainty. On another trial, the same edit received a naturalness rating of 3.</p>
+      <p data-zh="20 dB 的 G019 和 G091 在各自入选的那轮都被判为明显不同人。G019 在第三轮盲听中仍得 1 分，G091 在第二轮盲听中判断不一致。两份输入复听时自然度均低于 4 分。">Both 20 dB examples sounded like different speakers in their qualifying rounds. G019 scored 1 again in blind test v3. Ratings for G091 varied in blind test v2. Both edits fell below 4 for input naturalness on retest.</p>
+      <p data-zh="最近一次单条盲听的 43 组配对中，没有一组同时满足输入自然、原音克隆像本人、处理后克隆自然且像不同人。这里只展示单次听评，不能据此推算成功率。">In the latest single-clip test, none of the 43 pairs combined a natural edit, a convincing baseline clone and a natural clone that sounded like a different person. These individual ratings cannot establish a success rate.</p>
+      <p data-zh="信噪比取自原始实验文件。网页保留完整片段，原音和三份处理录音用相同增益，克隆逐条调整播放音量。全部转为单声道 MP3。">Signal-to-noise ratios refer to the experimental WAVs. The original and all edits share one fixed gain. We level-matched each clone for playback and encoded the full clips as mono MP3s.</p>
+    </div>
+  </details>
+  <p class="note gallery-credit"><span data-zh="参考录音与朗读素材">Reference and source speech</span> · <a href="https://github.com/facebookresearch/ears_dataset">EARS</a> (Richter et al., 2024) · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> · <span data-zh="克隆均为合成语音">All clones are synthetic</span> · <a href="audio/listening.json" data-zh="音频来源与校验值">Audio sources and checksums</a></p>
+</section>
   <section class="shell resource-end" id="resources" aria-labelledby="resources-title"><h2 id="resources-title" data-zh="论文与资料链接">Papers and resources</h2><div>
     <a href="assets/CloneBlock-RT.pdf" data-zh="CloneBlock-RT 手稿 · PDF">CloneBlock-RT manuscript · PDF</a>
     <a href="https://arxiv.org/abs/2511.16114" data-zh="SceneGuard 论文 ↗">SceneGuard paper ↗</a>

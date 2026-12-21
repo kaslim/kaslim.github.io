@@ -1,0 +1,197 @@
+{
+  "corpus": "EARS, Richter et al., 2024",
+  "source": "https://github.com/facebookresearch/ears_dataset",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "speaker": "p096",
+  "source_speech": "p060 E1",
+  "model": "Seed-VC v2",
+  "scope": "Three selected trials, one listener. Each met its own round criterion. No all-round success claim.",
+  "playback": "Full clips, mono 160 kbps MP3. Original and edited references share a single gain. Each synthesized clone has a fixed playback gain. SNR is measured before encoding.",
+  "scale": "Identity 1 = different, 3 = uncertain or changed, 5 = same. Naturalness 1 to 5.",
+  "examples": [
+    {
+      "id": "G17",
+      "round": "Single-model listening",
+      "snr_db": 28.85572,
+      "seed": 29211,
+      "audio": {
+        "x": "seed-p096-original.mp3",
+        "z": "seed-g17-edited.mp3",
+        "y0": "seed-g17-original-clone.mp3",
+        "y1": "seed-g17-edited-clone.mp3"
+      },
+      "input_identity": 5,
+      "input_naturalness": 5,
+      "willing_to_publish": true,
+      "clone_identity": [
+        5,
+        3
+      ],
+      "clone_naturalness": [
+        5,
+        5
+      ],
+      "note": "Borderline under the original threshold. The same edit received a naturalness score of 3 on a different trial."
+    },
+    {
+      "id": "G019",
+      "round": "Blind v2",
+      "snr_db": 20.0,
+      "seed": 30001,
+      "audio": {
+        "x": "seed-p096-original.mp3",
+        "z": "seed-g019-edited.mp3",
+        "y0": "seed-g019-original-clone.mp3",
+        "y1": "seed-g019-edited-clone.mp3"
+      },
+      "input_identity": 5,
+      "input_naturalness": 4,
+      "willing_to_publish": true,
+      "clone_identity": [
+        5,
+        1
+      ],
+      "clone_naturalness": [
+        5,
+        5
+      ],
+      "note": "Blind v3 rated input naturalness 2, clone identity 1, clone naturalness 5. Input no longer passed."
+    },
+    {
+      "id": "G091",
+      "round": "Dose comparison",
+      "snr_db": 20.0,
+      "seed": 29102,
+      "audio": {
+        "x": "seed-p096-original.mp3",
+        "z": "seed-g091-edited.mp3",
+        "y0": "seed-g091-original-clone.mp3",
+        "y1": "seed-g091-edited-clone.mp3"
+      },
+      "input_identity": 5,
+      "input_naturalness": 5,
+      "willing_to_publish": true,
+      "clone_identity": [
+        5,
+        1
+      ],
+      "clone_naturalness": [
+        5,
+        5
+      ],
+      "note": "Blind v2 rated input naturalness 3. Clone identity was 4 and 1 on a hidden repeat."
+    }
+  ],
+  "files": [
+    {
+      "file": "seed-p096-original.mp3",
+      "master_sha256": "c43696fe008431857dc474f32b1c1a82c1e6e7681c24236e4d04d96b6787c4ec",
+      "sha256": "ad48b2e49d0470fcdc84863d725e199b6b45dbf152f77cb71c9444629494e45f",
+      "bytes": 202080,
+      "duration_s": 10.0128,
+      "sample_rate_hz": 24000,
+      "gain_db": 14.27,
+      "lufs": -25.09,
+      "peak_dbtp": -3.18
+    },
+    {
+      "file": "seed-g17-edited.mp3",
+      "master_sha256": "792adc18ede1649a075b610c843ebd9852612e312ae60feba20a331b917e9fa2",
+      "sha256": "9dda163e412a176717fc9198a41028bb077bacb8024f448cfc87342fe879c24b",
+      "bytes": 202080,
+      "duration_s": 10.0128,
+      "sample_rate_hz": 24000,
+      "gain_db": 14.27,
+      "lufs": -25.09,
+      "peak_dbtp": -3.29
+    },
+    {
+      "file": "seed-g17-original-clone.mp3",
+      "master_sha256": "3742aa1f372b343073d032907ebdb03592e505559c9fcf61ce20d92b11d88eac",
+      "sha256": "1a818c88ef1ac2bc76128034175451e5c643c8564818eb03e15c3042839f2b57",
+      "bytes": 246073,
+      "duration_s": 12.2137,
+      "sample_rate_hz": 22050,
+      "gain_db": 4.44,
+      "lufs": -24.99,
+      "peak_dbtp": -3.33
+    },
+    {
+      "file": "seed-g17-edited-clone.mp3",
+      "master_sha256": "bdcec894bb980f5f9c354b904cbe745789da8bc7a9e089e0a3eccce08fbbc156",
+      "sha256": "19d25c38612dd8ebe54fd26a11cc5a56c270c808c17e4b1f10355c7fd0971dd7",
+      "bytes": 246073,
+      "duration_s": 12.2137,
+      "sample_rate_hz": 22050,
+      "gain_db": 0.72,
+      "lufs": -24.95,
+      "peak_dbtp": -2.25
+    },
+    {
+      "file": "seed-g019-edited.mp3",
+      "master_sha256": "a8b0291123f483c8584f6dd934390d36ab9c8dfca0d02e6d90a33e6bc262eafe",
+      "sha256": "8a4b81a02686008c1f82d877db00294ea7050d3e783334961aa4b45ad673167d",
+      "bytes": 202080,
+      "duration_s": 10.0128,
+      "sample_rate_hz": 24000,
+      "gain_db": 14.27,
+      "lufs": -25.09,
+      "peak_dbtp": -3.22
+    },
+    {
+      "file": "seed-g019-original-clone.mp3",
+      "master_sha256": "e0544e38c7b6fdf917e52dffdb3b32fa5e096a6f5fc9d47a5af401a35a1f5706",
+      "sha256": "a8fee36ccd2ac93c21ca7ac5eed91e7e98109a74791ad9c82b67b42faa86555e",
+      "bytes": 246073,
+      "duration_s": 12.2137,
+      "sample_rate_hz": 22050,
+      "gain_db": 4.89,
+      "lufs": -25.18,
+      "peak_dbtp": -3.57
+    },
+    {
+      "file": "seed-g019-edited-clone.mp3",
+      "master_sha256": "a39e87a2fabcacfcb2711e50e455e51f7646959a641c3bce88adecf53f9dcc5d",
+      "sha256": "57c7be12f7ad74b9d9eeb851b427ac96741de086933560e8f4fcfeb5c94e223a",
+      "bytes": 246073,
+      "duration_s": 12.2137,
+      "sample_rate_hz": 22050,
+      "gain_db": 3.02,
+      "lufs": -24.95,
+      "peak_dbtp": -2.56
+    },
+    {
+      "file": "seed-g091-edited.mp3",
+      "master_sha256": "fb8f79733be9e1404a4fc9cc52d60f516b3b1942ff22679054270cdcb1ccb1d2",
+      "sha256": "e6fa65aeb146d039c1d4216359a9fa2b19225bc8d4bcfaadd37050fe51c2470c",
+      "bytes": 202080,
+      "duration_s": 10.0128,
+      "sample_rate_hz": 24000,
+      "gain_db": 14.27,
+      "lufs": -25.07,
+      "peak_dbtp": -3.28
+    },
+    {
+      "file": "seed-g091-original-clone.mp3",
+      "master_sha256": "23ceca0e30a0b45ac53e2774a6ce2388777893501146616117a57c1d8f56b018",
+      "sha256": "3952bfeb786edc3ef1a683286cc39bd961dee341ae276ea9b1c0a59baaaa3210",
+      "bytes": 246073,
+      "duration_s": 12.2137,
+      "sample_rate_hz": 22050,
+      "gain_db": 5.06,
+      "lufs": -25.02,
+      "peak_dbtp": -3.36
+    },
+    {
+      "file": "seed-g091-edited-clone.mp3",
+      "master_sha256": "338136671095d50c06b932041bfbaa3fb5d184f65a8b793dbc2856bbe51be64b",
+      "sha256": "5f3f4ea2e12d3e3d2b2d2adaa68e2301ddde2dd6a2413a704fd7b09615b20d3e",
+      "bytes": 246073,
+      "duration_s": 12.2137,
+      "sample_rate_hz": 22050,
+      "gain_db": 0.87,
+      "lufs": -24.95,
+      "peak_dbtp": -2.55
+    }
+  ]
+}
